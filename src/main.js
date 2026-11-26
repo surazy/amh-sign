@@ -236,6 +236,23 @@ avatarSelect.addEventListener('change', () => loadAvatar(avatarSelect.value));
 if (motionSelect) {
   loadMotion(motionSelect.value);
   motionSelect.addEventListener('change', () => loadMotion(motionSelect.value));
+
+  // Dynamically load all 1,500+ extracted EthSL clips into the dropdown
+  fetch('/ethsl_hamer/manifest.json')
+    .then((r) => r.json())
+    .then((manifest) => {
+      if (!Array.isArray(manifest) || manifest.length === 0) return;
+      const group = document.createElement('optgroup');
+      group.label = `All EthSL Signs (${manifest.length} clips - HaMeR + MANO + Face)`;
+      for (const item of manifest) {
+        const opt = document.createElement('option');
+        opt.value = `/ethsl_hamer/${item.filename}`;
+        opt.textContent = item.label;
+        group.appendChild(opt);
+      }
+      motionSelect.appendChild(group);
+    })
+    .catch(() => {});
 } else {
   loadMotion('/selam_landmarks.json');
 }
