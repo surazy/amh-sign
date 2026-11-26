@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { Face } from 'kalidokit';
 
 const HAND_Y_SCALE = 9 / 16;
 const MAX_HAND_GAP = 18;
@@ -8,8 +9,8 @@ const MAX_FINGER_FLEX_RAD = 1.4;
 const MAX_SPLAY_RAD = 0.15;
 const MAX_WRIST_ROLL_RAD = Math.PI / 6;
 const MIN_THUMB_PALM_DIST = 0.022;
-const TORSO_RADIUS = 0.18;
-const MIN_HAND_DIST = 0.12;
+const TORSO_RADIUS = 0.14;
+const MIN_HAND_DIST = 0.065;
 const IK_SOLVE_ITERS = 3;
 const COCO3D_SHOULDER_M = 0.35;
 const COCO_TO_MP_JOINTS = [
@@ -118,9 +119,13 @@ function extractAvatarRig(vrm) {
     s.restDownPose = pose;
   }
 
+  const shHalf = Math.max(Math.abs(sides.right.shoulderPos.x), Math.abs(sides.left.shoulderPos.x));
+  const torsoRadius = shHalf > 0.05 ? THREE.MathUtils.clamp(shHalf * 0.88, 0.09, 0.145) : TORSO_RADIUS;
+
   return {
     isVrm0,
     torsoCenter,
+    torsoRadius,
     bellyY: hipsPos.y - 0.04,
     neckY: neckPos.y + 0.05,
     chestNormalZ,
@@ -213,8 +218,8 @@ function smoothstep01(edge0, edge1, x) {
 }
 
 /** Converts a 21-point hand into full-3D and depth-damped point arrays for phalanx angle recovery. */
-function buildFingerPointViews(hand, yScale, is2D) {
-  const zScale = is2D ? 0 : 0.45;
+function buildFingerPointViews(hand, yScale, is2D, full3d = false) {
+  const zScale = is2D ? 0 : (full3d ? 1.0 : 0.45);
   const wz = hand[0] ? -hand[0].z : 0;
   const p3 = new Array(21);
   const pz = new Array(21);
@@ -298,8 +303,8 @@ function measureFingerPhalanges(p3, pz, chain, spec, palmMean3, palmFwd, palmLat
   return { flex: [flexProx, flexInter, flexDist], obsLat };
 }
 
-/** Locks wrist forearm twist/roll strictly within ±30 deg using swing-twist decomposition. */
-function lockWristRoll(qHandLocal, sideCache) {
+/** Splits hand X-axis roll between forearm pronation/supination (±95 deg) and wrist twist (±30 deg). */
+function splitForearmAndWristRoll(qHandLocal, sideCache) {
   const q = qHandLocal.clone().normalize();
   if (q.w < 0) q.set(-q.x, -q.y, -q.z, -q.w);
 
@@ -314,9 +319,17 @@ function lockWristRoll(qHandLocal, sideCache) {
   }
   sideCache.prevRawTwist = twistAngle;
 
-  const clampedTwist = THREE.MathUtils.clamp(twistAngle, -MAX_WRIST_ROLL_RAD, MAX_WRIST_ROLL_RAD);
-  const qTwistLocked = new THREE.Quaternion(Math.sin(clampedTwist * 0.5), 0, 0, Math.cos(clampedTwist * 0.5));
-  return q.multiply(qTwist.invert()).multiply(qTwistLocked);
+  const clampedTotal = THREE.MathUtils.clamp(twistAngle, -2.1, 2.1);
+  const forearmRoll = THREE.MathUtils.clamp(clampedTotal * 0.80, -1.65, 1.65);
+  const wristRoll = THREE.MathUtils.clamp(clampedTotal - forearmRoll, -MAX_WRIST_ROLL_RAD, MAX_WRIST_ROLL_RAD);
+
+  const qSwingLeft = qTwist.clone().invert().multiply(q);
+  const qForearmTwist = new THREE.Quaternion(Math.sin(forearmRoll * 0.5), 0, 0, Math.cos(forearmRoll * 0.5));
+  const qWristTwist = new THREE.Quaternion(Math.sin(wristRoll * 0.5), 0, 0, Math.cos(wristRoll * 0.5));
+  return {
+    qForearmTwist,
+    qHand: qWristTwist.multiply(qSwingLeft),
+  };
 }
 
 /** Converts a MediaPipe vector (a -> b) into Avatar Local (VRM scene-local) unit vector. */
@@ -398,8 +411,8 @@ function guardThumbCollision(sideRig, armAxisSign, thumbSideZ, metaY, metaZ, pro
 }
 
 /** Computes per-phalanx flexion [0, 1.4], clamped splay [-0.15, 0.15], and guarded thumb opposition. */
-function computeFingerRotations(hand, prefix, sideSign, armAxisSign, isVrm0, sideRig, prevPose, outPose, handYScale = HAND_Y_SCALE, is2D = false) {
-  const { p3, pz } = buildFingerPointViews(hand, handYScale, is2D);
+function computeFingerRotations(hand, prefix, sideSign, armAxisSign, isVrm0, sideRig, prevPose, outPose, handYScale = HAND_Y_SCALE, is2D = false, full3d = false) {
+  const { p3, pz } = buildFingerPointViews(hand, handYScale, is2D, full3d);
   const hasPalm = Boolean(p3[0] && p3[5] && p3[9] && p3[13] && p3[17]);
   const palmMean3 = hasPalm
     ? [5, 9, 13, 17].reduce((sum, idx) => sum + p3[idx].distanceTo(p3[0]), 0) * 0.25
@@ -571,12 +584,13 @@ function clampWristToTorsoCylinder(rig, sideRig, armAxisSign, W) {
   const S = sideRig.shoulderPos;
   const maxReach = sideRig.upperLen + sideRig.lowerLen;
 
+  const torsoRadius = rig.torsoRadius ?? TORSO_RADIUS;
   if (W.y >= rig.bellyY && W.y <= rig.neckY) {
     const dx = W.x - rig.torsoCenter.x;
     const dz = W.z - rig.torsoCenter.z;
     const r = Math.hypot(dx, dz);
-    if (r < TORSO_RADIUS) {
-      const targetR = TORSO_RADIUS + 2e-3;
+    if (r < torsoRadius) {
+      const targetR = torsoRadius + 0.01;
       const sideX = Math.sign(sideRig.shoulderPos.x) || armAxisSign;
       let nx;
       let nz;
@@ -585,7 +599,9 @@ function clampWristToTorsoCylinder(rig, sideRig, armAxisSign, W) {
         nz = rig.chestNormalZ * 0.89;
       } else {
         nx = Math.abs(dx) < 0.025 ? (dx + sideX * 0.04) / r : dx / r;
-        nz = (dz * rig.chestNormalZ < 0 ? Math.abs(dz) * rig.chestNormalZ : dz) / r;
+        // Always push forward in front of the chest (+Z in VRM1, -Z in VRM0)
+        nz = rig.chestNormalZ * Math.abs(dz) / r;
+        if (Math.abs(nz) < 0.35) nz = rig.chestNormalZ * 0.35;
         const len = Math.hypot(nx, nz) || 1;
         nx /= len;
         nz /= len;
@@ -667,26 +683,30 @@ function enforceDualArmConstraints(rig, rightArm, leftArm) {
   }
 }
 
-/** Writes constrained arm, roll-locked wrist, and 1D curl finger quaternions into outPose. */
-function finalizeSidePose(arm, rig, frameRotInv, handCache, prevPose, outPose, handYScale = HAND_Y_SCALE, is2D = false) {
+/** Writes constrained arm, forearm pronation/supination, wrist, and finger quaternions into outPose. */
+function finalizeSidePose(arm, rig, frameRotInv, handCache, prevPose, outPose, handYScale = HAND_Y_SCALE, is2D = false, full3d = false) {
   if (!arm) return;
   const { prefix, isRight, sideSign, armAxisSign, sideRig, activeHand, qUpper, qLowerGlobal } = arm;
   outPose[`${prefix}Shoulder`] = new THREE.Quaternion();
   outPose[`${prefix}UpperArm`] = qUpper;
-  outPose[`${prefix}LowerArm`] = qUpper.clone().invert().multiply(qLowerGlobal);
+  let qLowerFinalGlobal = qLowerGlobal;
 
   if (activeHand) {
     const basis = computeHandBasis(activeHand, isRight, armAxisSign, frameRotInv, handYScale, is2D, handCache);
     if (basis) {
       const qHandRaw = qLowerGlobal.clone().invert().multiply(basis.quat);
-      outPose[`${prefix}Hand`] = lockWristRoll(qHandRaw, handCache);
+      const { qForearmTwist, qHand } = splitForearmAndWristRoll(qHandRaw, handCache);
+      qLowerFinalGlobal = qLowerGlobal.clone().multiply(qForearmTwist);
+      outPose[`${prefix}Hand`] = qHand;
     } else {
       outPose[`${prefix}Hand`] = prevPose?.[`${prefix}Hand`]?.clone() ?? new THREE.Quaternion();
     }
-    computeFingerRotations(activeHand, prefix, sideSign, armAxisSign, rig.isVrm0, sideRig, prevPose, outPose, handYScale, is2D);
+    outPose[`${prefix}LowerArm`] = qUpper.clone().invert().multiply(qLowerFinalGlobal);
+    computeFingerRotations(activeHand, prefix, sideSign, armAxisSign, rig.isVrm0, sideRig, prevPose, outPose, handYScale, is2D, full3d);
   } else {
     handCache.prevRawTwist = null;
     handCache.prevPalmNormal = null;
+    outPose[`${prefix}LowerArm`] = qUpper.clone().invert().multiply(qLowerFinalGlobal);
     outPose[`${prefix}Hand`] = new THREE.Quaternion();
     for (const [finger, , segs] of FINGER_CHAINS) {
       for (const seg of segs) outPose[`${prefix}${finger}${seg}`] = new THREE.Quaternion();
@@ -817,7 +837,176 @@ function unpackMotionInput(input) {
     mode,
     isMetric3d: input?.coordSpace === 'metric3d',
     heightM: Number(input?.heightM) > 0 ? Number(input.heightM) : 0,
+    width: Number(input?.width) > 0 ? Number(input.width) : 854,
+    height: Number(input?.height) > 0 ? Number(input.height) : 480,
     imgYScale: Number(rawScale) > 0 ? Number(rawScale) : HAND_Y_SCALE,
+  };
+}
+
+/** Expands full 478 array or 42-point sparse dict into fresh MediaPipe FaceMesh landmarks for Kalidokit. */
+function buildFaceLandmarksForKalidokit(frame) {
+  const sparse = frame?.faceSparse;
+  if (sparse && typeof sparse === 'object') {
+    const arr = new Array(478);
+    for (let i = 0; i < 478; i++) arr[i] = { x: 0, y: 0, z: 0 };
+    for (const [k, pt] of Object.entries(sparse)) {
+      const idx = Number(k);
+      if (idx >= 0 && idx < 478 && Array.isArray(pt)) {
+        arr[idx] = { x: Number(pt[0]), y: Number(pt[1]), z: Number(pt[2] ?? 0) };
+      }
+    }
+    return arr;
+  }
+  const full = frame?.face478 ?? frame?.faceLandmarks;
+  if (Array.isArray(full) && full.length >= 478) {
+    return full.map((pt) => (Array.isArray(pt)
+      ? { x: Number(pt[0]), y: Number(pt[1]), z: Number(pt[2] ?? 0) }
+      : { x: Number(pt?.x ?? 0), y: Number(pt?.y ?? 0), z: Number(pt?.z ?? 0) }));
+  }
+  return null;
+}
+
+/** Computes raw brow-to-eye ratio and mouth-open ratio directly from 478 MediaPipe landmarks. */
+function measureFaceRatios(lm, w, h) {
+  const dist2 = (a, b) => Math.hypot((a.x - b.x) * w, (a.y - b.y) * h);
+  const eyeIn = dist2(lm[133], lm[362]);
+  const mOpen = dist2(lm[13], lm[14]);
+  const bW = dist2(lm[35], lm[244]);
+  const bH = (dist2(lm[63], lm[229]) + dist2(lm[105], lm[230]) + dist2(lm[66], lm[231])) / 3;
+  return {
+    browRatio: bW > 1e-4 ? (bH / bW) / 1.15 - 1 : 0,
+    mouthRatio: eyeIn > 1e-4 ? mOpen / eyeIn : 0,
+  };
+}
+
+function medianValue(arr, fallback = 0) {
+  if (!arr.length) return fallback;
+  const s = [...arr].sort((a, b) => a - b);
+  return s[Math.floor(s.length / 2)];
+}
+
+/** Pre-solves all frames with Kalidokit.Face.solve and applies 5-frame temporal smoothing + neutral calibration. */
+function solveFaceSequence(frames, meta) {
+  const w = meta.width;
+  const h = meta.height;
+  const raw = frames.map((frame) => {
+    const lm = buildFaceLandmarksForKalidokit(frame);
+    if (!lm) return null;
+    const ratios = measureFaceRatios(lm, w, h);
+    const solved = Face.solve(lm, {
+      runtime: 'mediapipe',
+      imageSize: { width: w, height: h },
+      blinkSettings: [0.32, 0.55],
+      smoothBlink: true,
+    });
+    if (!solved?.head) return null;
+    return { solved, ...ratios };
+  });
+  const valid = raw.filter(Boolean);
+  if (!valid.length) return { raw, base: null };
+
+  // 5-frame temporal box-smoothing across valid face frames to eliminate 480p eye/brow twitch
+  const smoothed = raw.map((entry, idx) => {
+    if (!entry) return null;
+    let cnt = 0;
+    let hx = 0, hy = 0, hz = 0, el = 0, er = 0, px = 0, py = 0, br = 0, mr = 0;
+    let mA = 0, mE = 0, mI = 0, mO = 0, mU = 0;
+    for (let k = Math.max(0, idx - 2); k <= Math.min(raw.length - 1, idx + 2); k++) {
+      const r = raw[k];
+      if (!r) continue;
+      cnt++;
+      hx += r.solved.head.x; hy += r.solved.head.y; hz += r.solved.head.z;
+      el += Number(r.solved.eye?.l ?? 1); er += Number(r.solved.eye?.r ?? 1);
+      px += Number(r.solved.pupil?.x ?? 0); py += Number(r.solved.pupil?.y ?? 0);
+      br += r.browRatio; mr += r.mouthRatio;
+      mA += Number(r.solved.mouth?.shape?.A ?? 0);
+      mE += Number(r.solved.mouth?.shape?.E ?? 0);
+      mI += Number(r.solved.mouth?.shape?.I ?? 0);
+      mO += Number(r.solved.mouth?.shape?.O ?? 0);
+      mU += Number(r.solved.mouth?.shape?.U ?? 0);
+    }
+    return {
+      hx: hx / cnt, hy: hy / cnt, hz: hz / cnt,
+      el: el / cnt, er: er / cnt, px: px / cnt, py: py / cnt,
+      browRatio: br / cnt, mouthRatio: mr / cnt,
+      mA: mA / cnt, mE: mE / cnt, mI: mI / cnt, mO: mO / cnt, mU: mU / cnt,
+    };
+  });
+
+  const smValid = smoothed.filter(Boolean);
+  return {
+    raw: smoothed,
+    base: {
+      hx: medianValue(smValid.map((r) => r.hx)),
+      hy: medianValue(smValid.map((r) => r.hy)),
+      hz: medianValue(smValid.map((r) => r.hz)),
+      brow: medianValue(smValid.map((r) => r.browRatio)),
+    },
+  };
+}
+
+/** Converts calibrated & smoothed Kalidokit face result into neck/head quaternions and VRM expressions. */
+function buildCalibratedFacePose(entry, base, isVrm0, prevHead, prevExpr) {
+  if (!entry || !base) return null;
+  const rawX = (entry.hx - base.hx * 0.90) * (isVrm0 ? -1 : 1);
+  const rawY = entry.hy - base.hy * 0.55;
+  const rawZ = (entry.hz - base.hz * 0.70) * (isVrm0 ? -1 : 1);
+
+  const hxRaw = THREE.MathUtils.clamp(rawX, -0.55, 0.55);
+  const hyRaw = THREE.MathUtils.clamp(rawY, -0.80, 0.80);
+  const hzRaw = THREE.MathUtils.clamp(rawZ, -0.45, 0.45);
+  const hx = prevHead ? THREE.MathUtils.lerp(prevHead.x, hxRaw, 0.35) : hxRaw;
+  const hy = prevHead ? THREE.MathUtils.lerp(prevHead.y, hyRaw, 0.35) : hyRaw;
+  const hz = prevHead ? THREE.MathUtils.lerp(prevHead.z, hzRaw, 0.35) : hzRaw;
+
+  // Synchronize subtle asymmetric blink noise & apply clean deadband
+  let blinkL = THREE.MathUtils.clamp(1 - entry.el, 0, 1);
+  let blinkR = THREE.MathUtils.clamp(1 - entry.er, 0, 1);
+  if (Math.abs(blinkL - blinkR) < 0.28) {
+    const avgB = 0.5 * (blinkL + blinkR);
+    blinkL = avgB;
+    blinkR = avgB;
+  }
+  blinkL = smoothstep01(0.22, 0.75, blinkL);
+  blinkR = smoothstep01(0.22, 0.75, blinkR);
+
+  // Deadband brow noise around neutral baseline
+  const dBrowRaw = entry.browRatio - base.brow;
+  const dBrow = Math.abs(dBrowRaw) < 0.018 ? 0 : dBrowRaw - Math.sign(dBrowRaw) * 0.018;
+
+  // Gentle damped gaze with deadband so pupils don't twitch
+  const pxRaw = THREE.MathUtils.clamp(entry.px, -1, 1);
+  const pyRaw = THREE.MathUtils.clamp(entry.py, -1, 1);
+  const px = Math.abs(pxRaw) < 0.18 ? 0 : (pxRaw - Math.sign(pxRaw) * 0.18);
+  const py = Math.abs(pyRaw) < 0.18 ? 0 : (pyRaw - Math.sign(pyRaw) * 0.18);
+
+  const mouthOpen = THREE.MathUtils.clamp((entry.mouthRatio - 0.035) / 0.22, 0, 1);
+  const rawExpr = {
+    blinkLeft: blinkL,
+    blinkRight: blinkR,
+    aa: THREE.MathUtils.clamp(Math.max(entry.mA, mouthOpen * 0.85), 0, 1),
+    ee: THREE.MathUtils.clamp(entry.mE, 0, 1),
+    ih: THREE.MathUtils.clamp(entry.mI, 0, 1),
+    oh: THREE.MathUtils.clamp(Math.max(entry.mO, mouthOpen * 0.35), 0, 1),
+    ou: THREE.MathUtils.clamp(entry.mU, 0, 1),
+    surprised: THREE.MathUtils.clamp(dBrow / 0.055, 0, 0.70),
+    angry: THREE.MathUtils.clamp(-dBrow / 0.055, 0, 0.40),
+    lookLeft: Math.max(0, px) * 0.18,
+    lookRight: Math.max(0, -px) * 0.18,
+    lookUp: Math.max(0, py) * 0.18,
+    lookDown: Math.max(0, -py) * 0.18,
+  };
+  const expr = {};
+  for (const [k, v] of Object.entries(rawExpr)) {
+    const rate = k.startsWith('blink') ? 0.55 : (k.startsWith('look') ? 0.20 : 0.45);
+    expr[k] = prevExpr ? THREE.MathUtils.lerp(prevExpr[k] ?? 0, v, rate) : v;
+  }
+
+  return {
+    headVec: { x: hx, y: hy, z: hz },
+    neck: new THREE.Quaternion().setFromEuler(new THREE.Euler(hx * 0.45, hy * 0.45, hz * 0.45, 'XYZ')),
+    head: new THREE.Quaternion().setFromEuler(new THREE.Euler(hx * 0.55, hy * 0.55, hz * 0.55, 'XYZ')),
+    expr,
   };
 }
 
@@ -831,13 +1020,16 @@ export function retargetSequence(input, vrm) {
 
   const sceneQuatInv = (vrm?.scene?.quaternion ?? new THREE.Quaternion()).clone().invert();
   const rig = extractAvatarRig(vrm);
+  const faceSeq = solveFaceSequence(frames, meta);
   const poseStable = [];
   const poseMiss = [];
   const rightCache = { hand: null, age: MAX_HAND_GAP, stablePoints: [], prevRawTwist: null, prevPalmNormal: null };
   const leftCache = { hand: null, age: MAX_HAND_GAP, stablePoints: [], prevRawTwist: null, prevPalmNormal: null };
   let prevPose = null;
+  let prevHeadVec = null;
+  let prevExpr = null;
 
-  return frames.map((frame) => {
+  return frames.map((frame, frameIdx) => {
     const outPose = {};
     let poseInput = frame.pose3d ?? frame.pose;
     let cocoInfo = null;
@@ -859,10 +1051,10 @@ export function retargetSequence(input, vrm) {
     const leftArm = prepareSideArm(pose, lHandRaw, false, rig, frameRotInv, leftCache);
     enforceDualArmConstraints(rig, rightArm, leftArm);
 
-    if (rightArm) finalizeSidePose(rightArm, rig, frameRotInv, rightCache, prevPose, outPose, handYScale, is2D);
+    if (rightArm) finalizeSidePose(rightArm, rig, frameRotInv, rightCache, prevPose, outPose, handYScale, is2D, meta.isMetric3d);
     else setSideRestDownPose('right', rig, rightCache, outPose);
 
-    if (leftArm) finalizeSidePose(leftArm, rig, frameRotInv, leftCache, prevPose, outPose, handYScale, is2D);
+    if (leftArm) finalizeSidePose(leftArm, rig, frameRotInv, leftCache, prevPose, outPose, handYScale, is2D, meta.isMetric3d);
     else setSideRestDownPose('left', rig, leftCache, outPose);
 
     clampAnatomicalWrist(outPose.rightHand);
@@ -877,6 +1069,19 @@ export function retargetSequence(input, vrm) {
         const alpha = isArm ? (angle > 0.55 ? 0.2 : 0.45) : 0.55;
         outPose[bone] = qPrev.clone().slerp(outPose[bone], alpha);
       }
+    }
+
+    const faceRes = buildCalibratedFacePose(faceSeq.raw[frameIdx], faceSeq.base, rig.isVrm0, prevHeadVec, prevExpr);
+    if (faceRes) {
+      outPose.neck = faceRes.neck;
+      outPose.head = faceRes.head;
+      prevHeadVec = faceRes.headVec;
+      prevExpr = faceRes.expr;
+      Object.defineProperty(outPose, '_expr', { value: faceRes.expr, enumerable: false, configurable: true });
+    } else if (prevPose?._expr) {
+      outPose.neck = prevPose.neck?.clone() ?? new THREE.Quaternion();
+      outPose.head = prevPose.head?.clone() ?? new THREE.Quaternion();
+      Object.defineProperty(outPose, '_expr', { value: prevPose._expr, enumerable: false, configurable: true });
     }
 
     prevPose = outPose;
@@ -943,7 +1148,10 @@ function clampAnatomicalWrist(q) {
 /** Returns a merged natural arms-down resting pose map for both arms of a loaded VRM avatar. */
 export function getRestDownPose(vrm) {
   const rig = extractAvatarRig(vrm);
-  const pose = {};
+  const pose = {
+    neck: new THREE.Quaternion(),
+    head: new THREE.Quaternion(),
+  };
   for (const side of ['right', 'left']) {
     for (const [bone, q] of Object.entries(rig.sides[side].restDownPose)) {
       pose[bone] = q.clone();
@@ -952,11 +1160,21 @@ export function getRestDownPose(vrm) {
   return pose;
 }
 
-/** Slerps all bone quaternions between poseA and poseB into outPose without extra allocations. */
+/** Slerps all bone quaternions (and lerps facial expressions) between poseA and poseB into outPose. */
 export function interpolatePose(poseA, poseB, alpha, outPose = {}) {
   for (const bone of Object.keys(poseA)) {
     if (!outPose[bone]) outPose[bone] = new THREE.Quaternion();
     outPose[bone].copy(poseA[bone]).slerp(poseB[bone] ?? poseA[bone], alpha);
+  }
+  if (poseA._expr) {
+    const exprB = poseB?._expr ?? poseA._expr;
+    const outExpr = outPose._expr || {};
+    for (const k of Object.keys(poseA._expr)) {
+      outExpr[k] = THREE.MathUtils.lerp(poseA._expr[k], exprB[k] ?? poseA._expr[k], alpha);
+    }
+    Object.defineProperty(outPose, '_expr', { value: outExpr, enumerable: false, configurable: true });
+  } else if (outPose._expr) {
+    delete outPose._expr;
   }
   return outPose;
 }

@@ -5,7 +5,7 @@ import numpy as np
 from scipy.signal import savgol_filter
 from rtmlib import Wholebody3d, Hand
 
-VIDEO_PATH = "titi.mp4"  # <-- Your local video filename
+VIDEO_PATH = "3PZRau8NEUY_seg009_ልዩ.mp4"  # <-- Your local video filename
 OUTPUT_JSON = os.path.join("public", "selam_landmarks.json")
 CONF_THRESHOLD = 0.35
 MAX_INTERP_GAP = 15

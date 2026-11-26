@@ -5,16 +5,19 @@ import { VRMLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
 import { getRestDownPose, interpolatePose, retargetSequence } from './retarget.js';
 
 const PLAYBACK_FPS = 30;
-const BONE_DAMPING = 0.2;
+const BONE_DAMPING = 0.65;
 const FINGERS = ['Index', 'Middle', 'Ring', 'Little'];
 const SEGMENTS = ['Proximal', 'Intermediate', 'Distal'];
-const HAND_POSE_BONES = new Set(
-  ['left', 'right'].flatMap((side) => [
+const HAND_POSE_BONES = new Set([
+  'neck',
+  'head',
+  ...['left', 'right'].flatMap((side) => [
     ...['Shoulder', 'UpperArm', 'LowerArm', 'Hand'].map((b) => `${side}${b}`),
     ...['Metacarpal', 'Proximal', 'Distal'].map((s) => `${side}Thumb${s}`),
     ...FINGERS.flatMap((f) => SEGMENTS.map((s) => `${side}${f}${s}`)),
-  ])
-);
+  ]),
+]);
+const RESET_EXPR_NAMES = ['aa', 'ee', 'ih', 'oh', 'ou', 'blink', 'blinkLeft', 'blinkRight', 'surprised', 'angry', 'happy', 'lookLeft', 'lookRight', 'lookUp', 'lookDown'];
 
 let currentVrm = null;
 let restDownPose = null;
@@ -77,7 +80,7 @@ function applyBoneRotation(node, rot, damping = 1) {
   else node.quaternion.copy(_targetQuat);
 }
 
-/** Global helper to pose right/left arm and finger bones via VRM normalized bones. */
+/** Global helper to pose arm, finger, head/neck bones and VRM facial expressions. */
 window.applyHandPose = function applyHandPose(boneMap, damping = 1) {
   if (!currentVrm?.humanoid || !boneMap || typeof boneMap !== 'object') return 0;
   let count = 0;
@@ -89,6 +92,12 @@ window.applyHandPose = function applyHandPose(boneMap, damping = 1) {
     count++;
   }
   currentVrm.humanoid.update();
+  if (boneMap._expr && currentVrm.expressionManager) {
+    for (const [exprName, val] of Object.entries(boneMap._expr)) {
+      currentVrm.expressionManager.setValue(exprName, val);
+    }
+    currentVrm.expressionManager.update();
+  }
   return count;
 };
 
@@ -112,6 +121,7 @@ function getTestWavePose(waveAngle = 0) {
 const { renderer, scene, camera, controls } = createScene();
 const statusEl = document.getElementById('status');
 const avatarSelect = document.getElementById('avatar-select');
+const motionSelect = document.getElementById('motion-select');
 const playBtn = document.getElementById('play-sign-btn');
 const slider = document.getElementById('timeline-slider');
 const frameLabel = document.getElementById('frame-label');
@@ -123,6 +133,12 @@ function resetToRestPose() {
   currentVrm.humanoid.resetNormalizedPose();
   if (restDownPose) window.applyHandPose(restDownPose);
   else currentVrm.humanoid.update();
+  if (currentVrm.expressionManager) {
+    for (const name of RESET_EXPR_NAMES) {
+      currentVrm.expressionManager.setValue(name, 0);
+    }
+    currentVrm.expressionManager.update();
+  }
 }
 
 function focusCameraOnVrm(vrm) {
@@ -195,13 +211,34 @@ function loadAvatar(url) {
   });
 }
 
+function loadMotion(url) {
+  statusEl.textContent = `Loading ${url.slice(1)}...`;
+  playing = false;
+  motionFrames = [];
+  slider.disabled = true;
+  playBtn.disabled = true;
+  playBtn.textContent = 'Play Sign';
+  
+  fetch(url)
+    .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+    .then((data) => {
+      rawFrames = data;
+      tryInitMotion();
+    })
+    .catch(() => {
+      statusEl.textContent = `Failed to load ${url}`;
+    });
+}
+
 loadAvatar(avatarSelect.value);
 avatarSelect.addEventListener('change', () => loadAvatar(avatarSelect.value));
 
-fetch('/selam_landmarks.json')
-  .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
-  .then((data) => { rawFrames = data; tryInitMotion(); })
-  .catch(() => { statusEl.textContent = 'Failed to load /selam_landmarks.json'; });
+if (motionSelect) {
+  loadMotion(motionSelect.value);
+  motionSelect.addEventListener('change', () => loadMotion(motionSelect.value));
+} else {
+  loadMotion('/selam_landmarks.json');
+}
 
 document.getElementById('test-pose-btn').addEventListener('click', () => {
   if (!currentVrm) return;

@@ -81,6 +81,31 @@
         <option value="/Seed-san.vrm">Seed-san (Seed-san.vrm)</option>
         <option value="/eva.vrm">Eva (eva.vrm)</option>
       </select>
+      <select id="motion-select" aria-label="Select Sign Motion">
+        <optgroup label="HaMeR + MANO (Peak Hand Accuracy)">
+          <option value="/ethsl_hamer/titi_hamer_landmarks.json">Selam / titi.mp4 (1080p HaMeR + MANO)</option>
+          <option value="/ethsl_hamer/3PZRau8NEUY_seg001_አስቀያሚ_hamer_landmarks.json">አስቀያሚ (HaMeR MANO - seg001)</option>
+          <option value="/ethsl_hamer/3PZRau8NEUY_seg002_ዣንጥላ_hamer_landmarks.json">ዣንጥላ (HaMeR MANO - seg002)</option>
+          <option value="/ethsl_hamer/3PZRau8NEUY_seg003_አይደለሁም_hamer_landmarks.json">አይደለሁም (HaMeR MANO - seg003)</option>
+        </optgroup>
+        <optgroup label="EthSL Dataset Signs (RTMPose)">
+          <option value="/ethsl/3PZRau8NEUY_seg001_አስቀያሚ_landmarks.json">አስቀያሚ (Ugly / seg001)</option>
+          <option value="/ethsl/3PZRau8NEUY_seg002_ዣንጥላ_landmarks.json">ዣንጥላ (Umbrella / seg002)</option>
+          <option value="/ethsl/3PZRau8NEUY_seg003_አይደለሁም_landmarks.json">አይደለሁም (I am not / seg003)</option>
+          <option value="/ethsl/3PZRau8NEUY_seg004_አጎት_landmarks.json">አጎት (Uncle / seg004)</option>
+          <option value="/ethsl/3PZRau8NEUY_seg005_በታች_landmarks.json">በታች (Under / seg005)</option>
+          <option value="/ethsl/3PZRau8NEUY_seg006_መረዳት_landmarks.json">መረዳት (Understand / seg006)</option>
+          <option value="/ethsl/3PZRau8NEUY_seg007_ሥራ_የሌላቸው_landmarks.json">ሥራ የሌላቸው (Unemployed / seg007)</option>
+          <option value="/ethsl/3PZRau8NEUY_seg008_ዩኒፎርም_landmarks.json">ዩኒፎርም (Uniform / seg008)</option>
+          <option value="/ethsl/3PZRau8NEUY_seg009_ልዩ_landmarks.json">ልዩ (Unique / seg009)</option>
+          <option value="/ethsl/3PZRau8NEUY_seg010_አንድነት_landmarks.json">አንድነት (Unity / seg010)</option>
+        </optgroup>
+        <optgroup label="Baseline Landmark Tests">
+          <option value="/selam_landmarks.json">Selam (High-Fidelity RTMLib 3D - 172 frames)</option>
+          <option value="/selam_landmarks2.json">Sign Clip 2 (221 frames)</option>
+          <option value="/selam_landmarks3.json">Sign Clip 3 (246 frames)</option>
+        </optgroup>
+      </select>
       <button id="test-pose-btn" type="button">Test Wave / Pose</button>
       <button id="play-sign-btn" type="button" disabled>Play ስም (Name)</button>
       <label class="timeline-box">

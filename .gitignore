@@ -1,7 +1,55 @@
-node_modules
-dist
-.DS_Store
-.venv
+# Dependencies & Environment
+node_modules/
+dist/
+.venv/
+env/
+venv/
 __pycache__/
-*.task
+*.py[cod]
+*$py.class
 
+# Temporary & Build files
+*.task
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Video files (raw clips)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Heavy Motion & Pipeline output directories
+ethsl_motion_outputs/
+public/ethsl/
+public/ethsl_hamer/
+public/*.mp4
+public/*.webm
+
+# Keep specific sample files in public/ethsl_hamer if needed for repo demo
+!public/ethsl_hamer/titi_hamer_landmarks.json
+!public/ethsl_hamer/3PZRau8NEUY_seg001_አስቀያሚ_hamer_landmarks.json
+!public/ethsl_hamer/3PZRau8NEUY_seg002_ዣንጥላ_hamer_landmarks.json
+!public/ethsl_hamer/3PZRau8NEUY_seg003_አይደለሁም_hamer_landmarks.json
+
+# Model weights & large datasets
+mano_v1_2/
+*.tar.gz
+*.tar
+*.zip
+*.onnx
+*.pkl
+*.pth
+*.pt
+*.npz
+
+# Temporary helper generation scripts (keep core files)
+make_*.py
+patch_*.py
+convert_*.py
+fix_*.py
