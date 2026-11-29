@@ -5,8 +5,8 @@ const HAND_Y_SCALE = 9 / 16;
 const MAX_HAND_GAP = 18;
 const MAX_POSE_GAP = 6;
 const DEADBAND_DIST = 0.005;
-const MAX_FINGER_FLEX_RAD = 1.4;
-const MAX_SPLAY_RAD = 0.15;
+const MAX_FINGER_FLEX_RAD = 1.85;
+const MAX_SPLAY_RAD = 0.45;
 const MAX_WRIST_ROLL_RAD = Math.PI / 6;
 const MIN_THUMB_PALM_DIST = 0.022;
 const TORSO_RADIUS = 0.14;
@@ -217,20 +217,40 @@ function smoothstep01(edge0, edge1, x) {
   return t * t * (3 - 2 * t);
 }
 
-/** Converts a 21-point hand into full-3D and depth-damped point arrays for phalanx angle recovery. */
-function buildFingerPointViews(hand, yScale, is2D, full3d = false) {
-  const zScale = is2D ? 0 : (full3d ? 1.0 : 0.45);
-  const wz = hand[0] ? -hand[0].z : 0;
+function lowPassAlpha(cutoff, dt) {
+  const rate = 2 * Math.PI * cutoff * dt;
+  return rate / (1 + rate);
+}
+
+/** Filters wrist-relative depth with a One Euro filter before measuring finger angles. */
+function buildFingerPointViews(hand, yScale, is2D, full3d, depthState, dt) {
+  const zScale = full3d ? 1 : 0.9;
+  const wz = -(hand[0]?.z ?? 0);
   const p3 = new Array(21);
   const pz = new Array(21);
   for (let i = 0; i < 21; i++) {
     const lm = hand[i];
-    if (!lm) continue;
+    if (!lm) {
+      depthState[i] = undefined;
+      continue;
+    }
     const x = lm.x;
     const y = -lm.y * yScale;
-    const z = -lm.z;
-    p3[i] = new THREE.Vector3(x, y, z);
-    pz[i] = new THREE.Vector3(x, y, is2D ? 0 : wz + (z - wz) * zScale);
+    const rawDepth = -lm.z - wz;
+    let depth = rawDepth;
+    if (!is2D) {
+      const prev = depthState[i];
+      let velocity = 0;
+      if (prev) {
+        const rawVelocity = (rawDepth - prev.rawDepth) / dt;
+        velocity = THREE.MathUtils.lerp(prev.velocity, rawVelocity, lowPassAlpha(1, dt));
+        const cutoff = 4 + 20 * Math.abs(velocity);
+        depth = THREE.MathUtils.lerp(prev.depth, rawDepth, lowPassAlpha(cutoff, dt));
+      }
+      depthState[i] = { rawDepth, velocity, depth };
+    }
+    p3[i] = new THREE.Vector3(x, y, wz + depth);
+    pz[i] = new THREE.Vector3(x, y, is2D ? 0 : wz + depth * zScale);
   }
   return { p3, pz };
 }
@@ -249,7 +269,7 @@ function computeThumbBend(p3, pz, palmMean3) {
   return THREE.MathUtils.clamp(Math.max(tDist, tIp * 0.65), 0, 1);
 }
 
-/** Computes per-phalanx flexion [Prox, Inter, Dist] in [0, 1.4] rad and lateral ray angle. */
+/** Computes per-phalanx flexion [Prox, Inter, Dist] and lateral ray angle. */
 function measureFingerPhalanges(p3, pz, chain, spec, palmMean3, palmFwd, palmLat) {
   const [wrIdx, m, p1, p2, t] = chain;
   if (!p3[wrIdx] || !p3[m] || !p3[p1] || !p3[p2] || !p3[t]) return null;
@@ -410,9 +430,9 @@ function guardThumbCollision(sideRig, armAxisSign, thumbSideZ, metaY, metaZ, pro
   return { qMeta, qProx, qDist };
 }
 
-/** Computes per-phalanx flexion [0, 1.4], clamped splay [-0.15, 0.15], and guarded thumb opposition. */
-function computeFingerRotations(hand, prefix, sideSign, armAxisSign, isVrm0, sideRig, prevPose, outPose, handYScale = HAND_Y_SCALE, is2D = false, full3d = false) {
-  const { p3, pz } = buildFingerPointViews(hand, handYScale, is2D, full3d);
+/** Computes per-phalanx flexion, clamped splay, and guarded thumb opposition. */
+function computeFingerRotations(hand, prefix, sideSign, armAxisSign, isVrm0, sideRig, prevPose, outPose, handYScale, is2D, full3d, depthState, dt) {
+  const { p3, pz } = buildFingerPointViews(hand, handYScale, is2D, full3d, depthState, dt);
   const hasPalm = Boolean(p3[0] && p3[5] && p3[9] && p3[13] && p3[17]);
   const palmMean3 = hasPalm
     ? [5, 9, 13, 17].reduce((sum, idx) => sum + p3[idx].distanceTo(p3[0]), 0) * 0.25
@@ -684,7 +704,7 @@ function enforceDualArmConstraints(rig, rightArm, leftArm) {
 }
 
 /** Writes constrained arm, forearm pronation/supination, wrist, and finger quaternions into outPose. */
-function finalizeSidePose(arm, rig, frameRotInv, handCache, prevPose, outPose, handYScale = HAND_Y_SCALE, is2D = false, full3d = false) {
+function finalizeSidePose(arm, rig, frameRotInv, handCache, prevPose, outPose, handYScale, is2D, full3d, dt) {
   if (!arm) return;
   const { prefix, isRight, sideSign, armAxisSign, sideRig, activeHand, qUpper, qLowerGlobal } = arm;
   outPose[`${prefix}Shoulder`] = new THREE.Quaternion();
@@ -702,7 +722,7 @@ function finalizeSidePose(arm, rig, frameRotInv, handCache, prevPose, outPose, h
       outPose[`${prefix}Hand`] = prevPose?.[`${prefix}Hand`]?.clone() ?? new THREE.Quaternion();
     }
     outPose[`${prefix}LowerArm`] = qUpper.clone().invert().multiply(qLowerFinalGlobal);
-    computeFingerRotations(activeHand, prefix, sideSign, armAxisSign, rig.isVrm0, sideRig, prevPose, outPose, handYScale, is2D, full3d);
+    computeFingerRotations(activeHand, prefix, sideSign, armAxisSign, rig.isVrm0, sideRig, prevPose, outPose, handYScale, is2D, full3d, handCache.fingerDepth, dt);
   } else {
     handCache.prevRawTwist = null;
     handCache.prevPalmNormal = null;
@@ -717,6 +737,7 @@ function finalizeSidePose(arm, rig, frameRotInv, handCache, prevPose, outPose, h
 /** Resets hand cache and emits natural arms-down rest pose when an arm is unrecorded or out of frame. */
 function setSideRestDownPose(prefix, rig, sideCache, outPose) {
   sideCache.hand = null;
+  sideCache.fingerDepth.length = 0;
   sideCache.age = MAX_HAND_GAP;
   sideCache.prevRawTwist = null;
   sideCache.prevPalmNormal = null;
@@ -1016,6 +1037,8 @@ export function retargetSequence(input, vrm) {
   const { frames, mode, imgYScale } = meta;
   const isCoco = mode !== 'mediapipe';
   const is2D = mode === 'coco2d';
+  const fps = Number(input?.fps);
+  const dt = 1 / (Number.isFinite(fps) && fps > 0 ? fps : 30);
   const handYScale = mode === 'coco3d' ? 1 : imgYScale;
 
   const sceneQuatInv = (vrm?.scene?.quaternion ?? new THREE.Quaternion()).clone().invert();
@@ -1023,8 +1046,8 @@ export function retargetSequence(input, vrm) {
   const faceSeq = solveFaceSequence(frames, meta);
   const poseStable = [];
   const poseMiss = [];
-  const rightCache = { hand: null, age: MAX_HAND_GAP, stablePoints: [], prevRawTwist: null, prevPalmNormal: null };
-  const leftCache = { hand: null, age: MAX_HAND_GAP, stablePoints: [], prevRawTwist: null, prevPalmNormal: null };
+  const rightCache = { hand: null, age: MAX_HAND_GAP, stablePoints: [], fingerDepth: [], prevRawTwist: null, prevPalmNormal: null };
+  const leftCache = { hand: null, age: MAX_HAND_GAP, stablePoints: [], fingerDepth: [], prevRawTwist: null, prevPalmNormal: null };
   let prevPose = null;
   let prevHeadVec = null;
   let prevExpr = null;
@@ -1046,15 +1069,18 @@ export function retargetSequence(input, vrm) {
     const rHandRaw = rPts ? stabilizeLandmarks(rPts, 21, rightCache.stablePoints, is2D) : null;
     const lHandRaw = lPts ? stabilizeLandmarks(lPts, 21, leftCache.stablePoints, is2D) : null;
 
+    if (rightCache.age > 0) rightCache.fingerDepth.length = 0;
+    if (leftCache.age > 0) leftCache.fingerDepth.length = 0;
+
     const frameRotInv = computeAvatarFrameRot(pose, sceneQuatInv);
     const rightArm = prepareSideArm(pose, rHandRaw, true, rig, frameRotInv, rightCache);
     const leftArm = prepareSideArm(pose, lHandRaw, false, rig, frameRotInv, leftCache);
     enforceDualArmConstraints(rig, rightArm, leftArm);
 
-    if (rightArm) finalizeSidePose(rightArm, rig, frameRotInv, rightCache, prevPose, outPose, handYScale, is2D, meta.isMetric3d);
+    if (rightArm) finalizeSidePose(rightArm, rig, frameRotInv, rightCache, prevPose, outPose, handYScale, is2D, meta.isMetric3d, dt);
     else setSideRestDownPose('right', rig, rightCache, outPose);
 
-    if (leftArm) finalizeSidePose(leftArm, rig, frameRotInv, leftCache, prevPose, outPose, handYScale, is2D, meta.isMetric3d);
+    if (leftArm) finalizeSidePose(leftArm, rig, frameRotInv, leftCache, prevPose, outPose, handYScale, is2D, meta.isMetric3d, dt);
     else setSideRestDownPose('left', rig, leftCache, outPose);
 
     clampAnatomicalWrist(outPose.rightHand);
@@ -1066,7 +1092,8 @@ export function retargetSequence(input, vrm) {
         if (!qPrev) continue;
         const angle = qPrev.angleTo(outPose[bone]);
         const isArm = bone.endsWith('UpperArm') || bone.endsWith('LowerArm') || bone.endsWith('Hand');
-        const alpha = isArm ? (angle > 0.55 ? 0.2 : 0.45) : 0.55;
+        const isFinger = /(?:Thumb|Index|Middle|Ring|Little)/.test(bone);
+        const alpha = isArm ? (angle > 0.55 ? 0.2 : 0.45) : (isFinger ? 0.85 : 0.55);
         outPose[bone] = qPrev.clone().slerp(outPose[bone], alpha);
       }
     }

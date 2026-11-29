@@ -5,7 +5,8 @@ import { VRMLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
 import { getRestDownPose, interpolatePose, retargetSequence } from './retarget.js';
 
 const PLAYBACK_FPS = 30;
-const BONE_DAMPING = 0.65;
+const BONE_BLEND = 0.65;
+const FINGER_BLEND = 0.75;
 const FINGERS = ['Index', 'Middle', 'Ring', 'Little'];
 const SEGMENTS = ['Proximal', 'Intermediate', 'Distal'];
 const HAND_POSE_BONES = new Set([
@@ -81,14 +82,15 @@ function applyBoneRotation(node, rot, damping = 1) {
 }
 
 /** Global helper to pose arm, finger, head/neck bones and VRM facial expressions. */
-window.applyHandPose = function applyHandPose(boneMap, damping = 1) {
+window.applyHandPose = function applyHandPose(boneMap, damping = 1, fingerBlend = damping) {
   if (!currentVrm?.humanoid || !boneMap || typeof boneMap !== 'object') return 0;
   let count = 0;
   for (const [boneName, rotation] of Object.entries(boneMap)) {
     if (!HAND_POSE_BONES.has(boneName)) continue;
     const node = currentVrm.humanoid.getNormalizedBoneNode(boneName);
     if (!node) continue;
-    applyBoneRotation(node, rotation, damping);
+    const isFinger = /(?:Thumb|Index|Middle|Ring|Little)/.test(boneName);
+    applyBoneRotation(node, rotation, isFinger ? fingerBlend : damping);
     count++;
   }
   currentVrm.humanoid.update();
@@ -122,6 +124,7 @@ const { renderer, scene, camera, controls } = createScene();
 const statusEl = document.getElementById('status');
 const avatarSelect = document.getElementById('avatar-select');
 const motionSelect = document.getElementById('motion-select');
+const searchInput = document.getElementById('search-motion-input');
 const playBtn = document.getElementById('play-sign-btn');
 const slider = document.getElementById('timeline-slider');
 const frameLabel = document.getElementById('frame-label');
@@ -251,8 +254,62 @@ if (motionSelect) {
         group.appendChild(opt);
       }
       motionSelect.appendChild(group);
+
+      // Re-run filter if user already typed in search input before manifest loaded
+      if (searchInput && searchInput.value.trim()) {
+        filterMotions(searchInput.value.trim());
+      }
     })
     .catch(() => {});
+
+  // Live search filtering across all signs
+  function filterMotions(query) {
+    const q = query.toLowerCase().trim();
+    let firstMatchedValue = null;
+    let matchCount = 0;
+
+    const optgroups = motionSelect.querySelectorAll('optgroup');
+    optgroups.forEach((group) => {
+      let groupHasMatch = false;
+      const options = group.querySelectorAll('option');
+      options.forEach((opt) => {
+        const text = opt.textContent.toLowerCase();
+        const val = opt.value.toLowerCase();
+        const matches = !q || text.includes(q) || val.includes(q);
+        opt.hidden = !matches;
+        opt.style.display = matches ? '' : 'none';
+        if (matches) {
+          groupHasMatch = true;
+          matchCount++;
+          if (!firstMatchedValue) firstMatchedValue = opt.value;
+        }
+      });
+      group.style.display = groupHasMatch ? '' : 'none';
+    });
+
+    if (q) {
+      statusEl.textContent = `Search "${query}": ${matchCount} match${matchCount === 1 ? '' : 'es'}`;
+      if (firstMatchedValue && motionSelect.value !== firstMatchedValue && (!motionSelect.selectedOptions[0] || motionSelect.selectedOptions[0].hidden)) {
+        motionSelect.value = firstMatchedValue;
+        loadMotion(firstMatchedValue);
+      }
+    }
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener('input', (e) => filterMotions(e.target.value));
+    searchInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        searchInput.value = '';
+        filterMotions('');
+      } else if (e.key === 'Enter') {
+        // Trigger play immediately on enter
+        if (!playing && motionFrames.length) {
+          playBtn.click();
+        }
+      }
+    });
+  }
 } else {
   loadMotion('/selam_landmarks.json');
 }
@@ -315,7 +372,7 @@ const clock = new THREE.Clock();
         const idxA = Math.floor(playhead);
         const idxB = Math.min(idxA + 1, motionFrames.length - 1);
         const target = interpolatePose(motionFrames[idxA], motionFrames[idxB], playhead - idxA, interpPose);
-        window.applyHandPose(target, BONE_DAMPING);
+        window.applyHandPose(target, BONE_BLEND, FINGER_BLEND);
         updateTimelineUI(idxA);
       }
     }
