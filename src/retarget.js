@@ -34,6 +34,7 @@ const FINGER_SPECS = {
 
 const _vA = new THREE.Vector3();
 const _vB = new THREE.Vector3();
+const _unitX = new THREE.Vector3(1, 0, 0);
 const _xAxis = new THREE.Vector3();
 const _yAxis = new THREE.Vector3();
 const _zAxis = new THREE.Vector3();
@@ -270,7 +271,7 @@ function computeThumbBend(p3, pz, palmMean3) {
 }
 
 /** Computes per-phalanx flexion [Prox, Inter, Dist] and lateral ray angle. */
-function measureFingerPhalanges(p3, pz, chain, spec, palmMean3, palmFwd, palmLat) {
+function measureFingerPhalanges(p3, pz, chain, spec, palmMean3, palmFwd, palmLat, palmNormal) {
   const [wrIdx, m, p1, p2, t] = chain;
   if (!p3[wrIdx] || !p3[m] || !p3[p1] || !p3[p2] || !p3[t]) return null;
 
@@ -320,11 +321,19 @@ function measureFingerPhalanges(p3, pz, chain, spec, palmMean3, palmFwd, palmLat
 
   const fVec = _vMid.subVectors(p3[t], p3[m]);
   const obsLat = Math.atan2(fVec.dot(palmLat), Math.max(1e-6, fVec.dot(palmFwd)));
+  if (palmNormal && s1Len > l1Exp * 0.25 && s2Len > l2Exp * 0.25 && s3Len > openLZ * 0.08) {
+    // Measure each segment independently so a short or splayed straight finger does not curl.
+    const elevation = Math.asin(THREE.MathUtils.clamp(s1.dot(palmNormal) / s1Len, -1, 1));
+    const flex = [elevation, a2Turn, a3Turn].map(angle =>
+      THREE.MathUtils.clamp(angle - 0.06, 0, MAX_FINGER_FLEX_RAD)
+    );
+    return { flex, obsLat };
+  }
   return { flex: [flexProx, flexInter, flexDist], obsLat };
 }
 
-/** Splits hand X-axis roll between forearm pronation/supination (±95 deg) and wrist twist (±30 deg). */
-function splitForearmAndWristRoll(qHandLocal, sideCache) {
+/** Splits hand X-axis roll between forearm pronation/supination and wrist twist. */
+function splitForearmAndWristRoll(qHandLocal, sideCache, metricPalm) {
   const q = qHandLocal.clone().normalize();
   if (q.w < 0) q.set(-q.x, -q.y, -q.z, -q.w);
 
@@ -339,11 +348,21 @@ function splitForearmAndWristRoll(qHandLocal, sideCache) {
   }
   sideCache.prevRawTwist = twistAngle;
 
+  const qSwingLeft = qTwist.clone().invert().multiply(q);
+  if (metricPalm) {
+    // Clamp swing in the same frame used to split roll, before reapplying either twist.
+    clampAnatomicalWrist(qSwingLeft, 1.05);
+    const forearm = THREE.MathUtils.clamp(twistAngle, -1.85, 1.85);
+    const wrist = THREE.MathUtils.clamp(twistAngle - forearm, -MAX_WRIST_ROLL_RAD, MAX_WRIST_ROLL_RAD);
+    return {
+      qForearmTwist: new THREE.Quaternion().setFromAxisAngle(_unitX, forearm),
+      qHand: new THREE.Quaternion().setFromAxisAngle(_unitX, wrist).multiply(qSwingLeft),
+    };
+  }
   const clampedTotal = THREE.MathUtils.clamp(twistAngle, -2.1, 2.1);
   const forearmRoll = THREE.MathUtils.clamp(clampedTotal * 0.80, -1.65, 1.65);
   const wristRoll = THREE.MathUtils.clamp(clampedTotal - forearmRoll, -MAX_WRIST_ROLL_RAD, MAX_WRIST_ROLL_RAD);
 
-  const qSwingLeft = qTwist.clone().invert().multiply(q);
   const qForearmTwist = new THREE.Quaternion(Math.sin(forearmRoll * 0.5), 0, 0, Math.cos(forearmRoll * 0.5));
   const qWristTwist = new THREE.Quaternion(Math.sin(wristRoll * 0.5), 0, 0, Math.cos(wristRoll * 0.5));
   return {
@@ -439,6 +458,7 @@ function computeFingerRotations(hand, prefix, sideSign, armAxisSign, isVrm0, sid
     : 0;
 
   let palmSin = 0;
+  let palmNormal = null;
   const palmFwd = new THREE.Vector3(0, 1, 0);
   const palmLat = new THREE.Vector3(1, 0, 0);
   if (hasPalm && palmMean3 > 1e-6) {
@@ -448,6 +468,7 @@ function computeFingerRotations(hand, prefix, sideSign, armAxisSign, isVrm0, sid
     const l017 = v017.length();
     if (l05 > 1e-6 && l017 > 1e-6) {
       palmSin = _zAxis.crossVectors(v05, v017).length() / (l05 * l017);
+      if (full3d && palmSin > 0.2) palmNormal = _zAxis.clone().normalize().multiplyScalar(sideSign);
     }
     palmFwd.subVectors(p3[9], p3[0]).normalize();
     palmLat.subVectors(p3[17], p3[5]);
@@ -478,7 +499,7 @@ function computeFingerRotations(hand, prefix, sideSign, armAxisSign, isVrm0, sid
   for (let i = 1; i < FINGER_CHAINS.length; i++) {
     const [finger, chain, segs] = FINGER_CHAINS[i];
     const measured = hasPalm && palmMean3 > 1e-6
-      ? measureFingerPhalanges(p3, pz, chain, FINGER_SPECS[finger], palmMean3, palmFwd, palmLat)
+      ? measureFingerPhalanges(p3, pz, chain, FINGER_SPECS[finger], palmMean3, palmFwd, palmLat, palmNormal)
       : null;
     fingerResults.push({ finger, segs, measured });
   }
@@ -715,7 +736,7 @@ function finalizeSidePose(arm, rig, frameRotInv, handCache, prevPose, outPose, h
     const basis = computeHandBasis(activeHand, isRight, armAxisSign, frameRotInv, handYScale, is2D, handCache);
     if (basis) {
       const qHandRaw = qLowerGlobal.clone().invert().multiply(basis.quat);
-      const { qForearmTwist, qHand } = splitForearmAndWristRoll(qHandRaw, handCache);
+      const { qForearmTwist, qHand } = splitForearmAndWristRoll(qHandRaw, handCache, full3d);
       qLowerFinalGlobal = qLowerGlobal.clone().multiply(qForearmTwist);
       outPose[`${prefix}Hand`] = qHand;
     } else {
@@ -1031,6 +1052,28 @@ function buildCalibratedFacePose(entry, base, isVrm0, prevHead, prevExpr) {
   };
 }
 
+const ARM_MOTION_BONES = ['left', 'right'].flatMap(side =>
+  ['UpperArm', 'LowerArm', 'Hand'].map(bone => side + bone)
+);
+
+/** Smooths offline arm tracks with a centered, FPS-scaled binomial window. */
+function smoothArmTracks(poses, dt) {
+  const stride = Math.max(1, Math.round(0.04 / dt));
+  for (const bone of ARM_MOTION_BONES) {
+    const track = poses.map(pose => pose[bone]);
+    for (let i = stride; i < track.length - stride; i++) {
+      const center = track[i];
+      const near = track[i - stride].clone().slerp(track[i + stride], 0.5);
+      if (i < 2 * stride || i >= track.length - 2 * stride) {
+        poses[i][bone] = center.clone().slerp(near, 0.5);
+        continue;
+      }
+      const far = track[i - 2 * stride].clone().slerp(track[i + 2 * stride], 0.5);
+      poses[i][bone] = center.clone().slerp(near.slerp(far, 0.2), 0.625);
+    }
+  }
+}
+
 /** Precomputes stabilized, roll-locked, collision-guarded bone quaternions for every frame. */
 export function retargetSequence(input, vrm) {
   const meta = unpackMotionInput(input);
@@ -1052,7 +1095,7 @@ export function retargetSequence(input, vrm) {
   let prevHeadVec = null;
   let prevExpr = null;
 
-  return frames.map((frame, frameIdx) => {
+  const poses = frames.map((frame, frameIdx) => {
     const outPose = {};
     let poseInput = frame.pose3d ?? frame.pose;
     let cocoInfo = null;
@@ -1083,15 +1126,17 @@ export function retargetSequence(input, vrm) {
     if (leftArm) finalizeSidePose(leftArm, rig, frameRotInv, leftCache, prevPose, outPose, handYScale, is2D, meta.isMetric3d, dt);
     else setSideRestDownPose('left', rig, leftCache, outPose);
 
-    clampAnatomicalWrist(outPose.rightHand);
-    clampAnatomicalWrist(outPose.leftHand);
+    if (!meta.isMetric3d) {
+      clampAnatomicalWrist(outPose.rightHand);
+      clampAnatomicalWrist(outPose.leftHand);
+    }
 
     if (prevPose) {
       for (const bone of Object.keys(outPose)) {
         const qPrev = prevPose[bone];
         if (!qPrev) continue;
         const angle = qPrev.angleTo(outPose[bone]);
-        const isArm = bone.endsWith('UpperArm') || bone.endsWith('LowerArm') || bone.endsWith('Hand');
+        const isArm = ARM_MOTION_BONES.includes(bone);
         const isFinger = /(?:Thumb|Index|Middle|Ring|Little)/.test(bone);
         const alpha = isArm ? (angle > 0.55 ? 0.2 : 0.45) : (isFinger ? 0.85 : 0.55);
         outPose[bone] = qPrev.clone().slerp(outPose[bone], alpha);
@@ -1114,6 +1159,8 @@ export function retargetSequence(input, vrm) {
     prevPose = outPose;
     return outPose;
   });
+  if (meta.isMetric3d) smoothArmTracks(poses, dt);
+  return poses;
 }
 
 const MAX_WRIST_Y_DEV = 0.68;
@@ -1121,7 +1168,7 @@ const MAX_WRIST_Z_FLEX = 1.25;
 const MAX_WRIST_TWIST_X = 0.5236;
 
 /** Enforces anatomical wrist twist (<=30 deg) and YZ flexion/deviation limits via swing-twist decomposition. */
-function clampAnatomicalWrist(q) {
+function clampAnatomicalWrist(q, maxYDeviation = MAX_WRIST_Y_DEV) {
   if (!q) return q;
   const txMag = Math.hypot(q.x, q.w);
   let twX = 0;
@@ -1157,7 +1204,7 @@ function clampAnatomicalWrist(q) {
     const swAng = 2 * Math.atan2(s, swAbsW);
     const ay = swAng * (sy / s);
     const az = swAng * (sz / s);
-    const ellip = Math.hypot(ay / MAX_WRIST_Y_DEV, az / MAX_WRIST_Z_FLEX);
+    const ellip = Math.hypot(ay / maxYDeviation, az / MAX_WRIST_Z_FLEX);
     if (ellip > 1) {
       const cay = ay / ellip;
       const caz = az / ellip;
