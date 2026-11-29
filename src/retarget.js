@@ -25,6 +25,16 @@ const FINGER_CHAINS = [
   ['Little', [0, 17, 18, 19, 20], ['Proximal', 'Intermediate', 'Distal']],
 ];
 
+// MANO hand_pose joint ordering (15 joints):
+// Index (0-2), Middle (3-5), Pinky (6-8), Ring (9-11), Thumb (12-14).
+const MANO_VRM_JOINT_MAP = [
+  ['IndexProximal', 0], ['IndexIntermediate', 1], ['IndexDistal', 2],
+  ['MiddleProximal', 3], ['MiddleIntermediate', 4], ['MiddleDistal', 5],
+  ['LittleProximal', 6], ['LittleIntermediate', 7], ['LittleDistal', 8],
+  ['RingProximal', 9], ['RingIntermediate', 10], ['RingDistal', 11],
+  ['ThumbMetacarpal', 12], ['ThumbProximal', 13], ['ThumbDistal', 14],
+];
+
 const FINGER_SPECS = {
   Index:  { openRatio: 0.72, flareBase: 0.14, restRel: -0.07 },
   Middle: { openRatio: 0.76, flareBase: 0.06, restRel: -0.02 },
@@ -724,8 +734,39 @@ function enforceDualArmConstraints(rig, rightArm, leftArm) {
   }
 }
 
+/** Maps 15 MANO axis-angle rotations ([15, 3] or flat 45) directly to VRM finger quaternions. */
+const _manoAxis = new THREE.Vector3();
+function applyManoFingerRotations(manoAA, prefix, isVrm0, outPose) {
+  const isNested = Array.isArray(manoAA[0]);
+  for (const [vrmSuffix, jointIdx] of MANO_VRM_JOINT_MAP) {
+    let rx, ry, rz;
+    if (isNested) {
+      const v = manoAA[jointIdx];
+      rx = Number(v?.[0] ?? 0);
+      ry = Number(v?.[1] ?? 0);
+      rz = Number(v?.[2] ?? 0);
+    } else {
+      const base = jointIdx * 3;
+      rx = Number(manoAA[base] ?? 0);
+      ry = Number(manoAA[base + 1] ?? 0);
+      rz = Number(manoAA[base + 2] ?? 0);
+    }
+    if (isVrm0) {
+      rx = -rx;
+      rz = -rz;
+    }
+    const angle = Math.hypot(rx, ry, rz);
+    const q = new THREE.Quaternion();
+    if (Number.isFinite(angle) && angle > 1e-6) {
+      _manoAxis.set(rx / angle, ry / angle, rz / angle);
+      q.setFromAxisAngle(_manoAxis, angle);
+    }
+    outPose[`${prefix}${vrmSuffix}`] = q;
+  }
+}
+
 /** Writes constrained arm, forearm pronation/supination, wrist, and finger quaternions into outPose. */
-function finalizeSidePose(arm, rig, frameRotInv, handCache, prevPose, outPose, handYScale, is2D, full3d, dt) {
+function finalizeSidePose(arm, rig, frameRotInv, handCache, prevPose, outPose, handYScale, is2D, full3d, dt, manoAA = null) {
   if (!arm) return;
   const { prefix, isRight, sideSign, armAxisSign, sideRig, activeHand, qUpper, qLowerGlobal } = arm;
   outPose[`${prefix}Shoulder`] = new THREE.Quaternion();
@@ -743,7 +784,12 @@ function finalizeSidePose(arm, rig, frameRotInv, handCache, prevPose, outPose, h
       outPose[`${prefix}Hand`] = prevPose?.[`${prefix}Hand`]?.clone() ?? new THREE.Quaternion();
     }
     outPose[`${prefix}LowerArm`] = qUpper.clone().invert().multiply(qLowerFinalGlobal);
-    computeFingerRotations(activeHand, prefix, sideSign, armAxisSign, rig.isVrm0, sideRig, prevPose, outPose, handYScale, is2D, full3d, handCache.fingerDepth, dt);
+    const hasMano = Array.isArray(manoAA) && (manoAA.length === 15 || manoAA.length === 45);
+    if (hasMano) {
+      applyManoFingerRotations(manoAA, prefix, rig.isVrm0, outPose);
+    } else {
+      computeFingerRotations(activeHand, prefix, sideSign, armAxisSign, rig.isVrm0, sideRig, prevPose, outPose, handYScale, is2D, full3d, handCache.fingerDepth, dt);
+    }
   } else {
     handCache.prevRawTwist = null;
     handCache.prevPalmNormal = null;
@@ -1120,10 +1166,13 @@ export function retargetSequence(input, vrm) {
     const leftArm = prepareSideArm(pose, lHandRaw, false, rig, frameRotInv, leftCache);
     enforceDualArmConstraints(rig, rightArm, leftArm);
 
-    if (rightArm) finalizeSidePose(rightArm, rig, frameRotInv, rightCache, prevPose, outPose, handYScale, is2D, meta.isMetric3d, dt);
+    const rMano = frame.rightManoAA ?? frame.right_mano_aa ?? null;
+    const lMano = frame.leftManoAA ?? frame.left_mano_aa ?? null;
+
+    if (rightArm) finalizeSidePose(rightArm, rig, frameRotInv, rightCache, prevPose, outPose, handYScale, is2D, meta.isMetric3d, dt, rMano);
     else setSideRestDownPose('right', rig, rightCache, outPose);
 
-    if (leftArm) finalizeSidePose(leftArm, rig, frameRotInv, leftCache, prevPose, outPose, handYScale, is2D, meta.isMetric3d, dt);
+    if (leftArm) finalizeSidePose(leftArm, rig, frameRotInv, leftCache, prevPose, outPose, handYScale, is2D, meta.isMetric3d, dt, lMano);
     else setSideRestDownPose('left', rig, leftCache, outPose);
 
     if (!meta.isMetric3d) {
@@ -1135,9 +1184,11 @@ export function retargetSequence(input, vrm) {
       for (const bone of Object.keys(outPose)) {
         const qPrev = prevPose[bone];
         if (!qPrev) continue;
+        const isFinger = /(?:Thumb|Index|Middle|Ring|Little)/.test(bone);
+        const hasSideMano = isFinger && ((bone.startsWith('right') && rMano) || (bone.startsWith('left') && lMano));
+        if (hasSideMano) continue;
         const angle = qPrev.angleTo(outPose[bone]);
         const isArm = ARM_MOTION_BONES.includes(bone);
-        const isFinger = /(?:Thumb|Index|Middle|Ring|Little)/.test(bone);
         const alpha = isArm ? (angle > 0.55 ? 0.2 : 0.45) : (isFinger ? 0.85 : 0.55);
         outPose[bone] = qPrev.clone().slerp(outPose[bone], alpha);
       }

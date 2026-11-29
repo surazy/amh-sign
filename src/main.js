@@ -5,8 +5,8 @@ import { VRMLoaderPlugin, VRMUtils } from '@pixiv/three-vrm';
 import { getRestDownPose, interpolatePose, retargetSequence } from './retarget.js';
 
 const PLAYBACK_FPS = 30;
-const BONE_BLEND = 0.65;
-const FINGER_BLEND = 0.75;
+const BONE_BLEND = 0.85;
+const FINGER_BLEND = 1.0;
 const FINGERS = ['Index', 'Middle', 'Ring', 'Little'];
 const SEGMENTS = ['Proximal', 'Intermediate', 'Distal'];
 const HAND_POSE_BONES = new Set([
