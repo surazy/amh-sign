@@ -27,12 +27,12 @@ const FINGER_CHAINS = [
 
 // MANO hand_pose joint ordering (15 joints):
 // Index (0-2), Middle (3-5), Pinky (6-8), Ring (9-11), Thumb (12-14).
-const MANO_VRM_JOINT_MAP = [
-  ['IndexProximal', 0], ['IndexIntermediate', 1], ['IndexDistal', 2],
-  ['MiddleProximal', 3], ['MiddleIntermediate', 4], ['MiddleDistal', 5],
-  ['LittleProximal', 6], ['LittleIntermediate', 7], ['LittleDistal', 8],
-  ['RingProximal', 9], ['RingIntermediate', 10], ['RingDistal', 11],
-  ['ThumbMetacarpal', 12], ['ThumbProximal', 13], ['ThumbDistal', 14],
+// MCP rest splay offsets compensate for MANO's curved metacarpal rest pose.
+const MANO_FINGER_DEFS = [
+  { name: 'Index',  base: 0,  mcpSplayBias: -0.22 },
+  { name: 'Middle', base: 3,  mcpSplayBias:  0.04 },
+  { name: 'Little', base: 6,  mcpSplayBias:  0.68 },
+  { name: 'Ring',   base: 9,  mcpSplayBias:  0.32 },
 ];
 
 const FINGER_SPECS = {
@@ -231,6 +231,26 @@ function smoothstep01(edge0, edge1, x) {
 function lowPassAlpha(cutoff, dt) {
   const rate = 2 * Math.PI * cutoff * dt;
   return rate / (1 + rate);
+}
+
+/** Adaptive One-Euro scalar filter with deadband to eliminate steady-pose micro-shake without lag. */
+function oneEuroStep(state, key, rawVal, dt, minCutoff = 1.6, beta = 2.2, deadband = 0.022) {
+  const prev = state[key];
+  if (!prev) {
+    state[key] = { raw: rawVal, vel: 0, val: rawVal };
+    return rawVal;
+  }
+  const rawVel = (rawVal - prev.raw) / dt;
+  const vel = THREE.MathUtils.lerp(prev.vel, rawVel, lowPassAlpha(1.0, dt));
+  const delta = Math.abs(rawVal - prev.val);
+  if (delta < deadband && Math.abs(vel) < 0.35) {
+    state[key] = { raw: rawVal, vel, val: prev.val };
+    return prev.val;
+  }
+  const cutoff = minCutoff + beta * Math.abs(vel);
+  const val = THREE.MathUtils.lerp(prev.val, rawVal, lowPassAlpha(cutoff, dt));
+  state[key] = { raw: rawVal, vel, val };
+  return val;
 }
 
 /** Filters wrist-relative depth with a One Euro filter before measuring finger angles. */
@@ -734,34 +754,74 @@ function enforceDualArmConstraints(rig, rightArm, leftArm) {
   }
 }
 
-/** Maps 15 MANO axis-angle rotations ([15, 3] or flat 45) directly to VRM finger quaternions. */
-const _manoAxis = new THREE.Vector3();
-function applyManoFingerRotations(manoAA, prefix, isVrm0, outPose) {
-  const isNested = Array.isArray(manoAA[0]);
-  for (const [vrmSuffix, jointIdx] of MANO_VRM_JOINT_MAP) {
-    let rx, ry, rz;
-    if (isNested) {
-      const v = manoAA[jointIdx];
-      rx = Number(v?.[0] ?? 0);
-      ry = Number(v?.[1] ?? 0);
-      rz = Number(v?.[2] ?? 0);
-    } else {
-      const base = jointIdx * 3;
-      rx = Number(manoAA[base] ?? 0);
-      ry = Number(manoAA[base + 1] ?? 0);
-      rz = Number(manoAA[base + 2] ?? 0);
+/** Reads [rx, ry, rz] for a MANO joint from either [15, 3] or flat 45-float arrays. */
+function readManoJoint(manoAA, jointIdx) {
+  if (Array.isArray(manoAA[0])) {
+    const v = manoAA[jointIdx];
+    return [Number(v?.[0] ?? 0), Number(v?.[1] ?? 0), Number(v?.[2] ?? 0)];
+  }
+  const base = jointIdx * 3;
+  return [Number(manoAA[base] ?? 0), Number(manoAA[base + 1] ?? 0), Number(manoAA[base + 2] ?? 0)];
+}
+
+/** Maps HaMeR MANO axis-angles (for 4 fingers) + 3D thumb collision guard to VRM finger bones. */
+function applyManoFingerRotations(manoAA, activeHand, prefix, isRight, sideSign, armAxisSign, isVrm0, sideRig, prevPose, outPose, handYScale, is2D, full3d, handCache, dt) {
+  const flexSign = isRight ? 1 : -1;
+  const fState = (handCache.manoFilter ??= {});
+
+  for (const { name, base, mcpSplayBias } of MANO_FINGER_DEFS) {
+    const [, mcpY, mcpZ] = readManoJoint(manoAA, base);
+    const [, , pipZ] = readManoJoint(manoAA, base + 1);
+    const [, , dipZ] = readManoJoint(manoAA, base + 2);
+
+    // Strip MANO's flat-hand knuckle arch (~0.18 rad), clamp PIP/DIP, and smooth micro-tremor.
+    const rawMcp = THREE.MathUtils.clamp(mcpZ * flexSign - 0.18, -0.20, MAX_FINGER_FLEX_RAD);
+    const rawPip = THREE.MathUtils.clamp(pipZ * flexSign, 0, MAX_FINGER_FLEX_RAD);
+    const rawDip = THREE.MathUtils.clamp(dipZ * flexSign, 0, MAX_FINGER_FLEX_RAD);
+
+    const flexMcp = oneEuroStep(fState, `${name}_mcp`, rawMcp, dt, 1.5, 2.2, 0.025);
+    const flexPip = oneEuroStep(fState, `${name}_pip`, rawPip, dt, 1.5, 2.2, 0.025);
+    const flexDip = oneEuroStep(fState, `${name}_dip`, rawDip, dt, 1.5, 2.2, 0.025);
+
+    const curlFade = THREE.MathUtils.clamp(1 - Math.max(flexMcp, flexPip * 0.65) / 0.85, 0, 1);
+    const rawSplay = -sideSign * THREE.MathUtils.clamp((mcpY * flexSign - mcpSplayBias) * 0.55 * curlFade, -0.28, 0.28);
+    const splay = oneEuroStep(fState, `${name}_splay`, rawSplay, dt, 1.2, 1.5, 0.015);
+
+    outPose[`${prefix}${name}Proximal`] = new THREE.Quaternion().setFromEuler(
+      _euler.set(0, splay, -armAxisSign * flexMcp, 'XYZ')
+    );
+    outPose[`${prefix}${name}Intermediate`] = new THREE.Quaternion().setFromEuler(
+      _euler.set(0, 0, -armAxisSign * flexPip, 'XYZ')
+    );
+    outPose[`${prefix}${name}Distal`] = new THREE.Quaternion().setFromEuler(
+      _euler.set(0, 0, -armAxisSign * flexDip, 'XYZ')
+    );
+  }
+
+  // Use HaMeR 3D thumb keypoints + palm collision guard so MANO's twisted thumb rest frame never corkscrews.
+  const { p3, pz } = buildFingerPointViews(activeHand, handYScale, is2D, full3d, handCache.fingerDepth, dt);
+  const hasPalm = Boolean(p3[0] && p3[5] && p3[9] && p3[13] && p3[17]);
+  const palmMean3 = hasPalm
+    ? [5, 9, 13, 17].reduce((sum, idx) => sum + p3[idx].distanceTo(p3[0]), 0) * 0.25
+    : 0;
+  const rawThumbBend = palmMean3 > 1e-6 ? computeThumbBend(p3, pz, palmMean3) : null;
+  if (rawThumbBend === null) {
+    for (const seg of FINGER_CHAINS[0][2]) {
+      const bone = `${prefix}Thumb${seg}`;
+      outPose[bone] = prevPose?.[bone]?.clone() ?? new THREE.Quaternion();
     }
-    if (isVrm0) {
-      rx = -rx;
-      rz = -rz;
-    }
-    const angle = Math.hypot(rx, ry, rz);
-    const q = new THREE.Quaternion();
-    if (Number.isFinite(angle) && angle > 1e-6) {
-      _manoAxis.set(rx / angle, ry / angle, rz / angle);
-      q.setFromAxisAngle(_manoAxis, angle);
-    }
-    outPose[`${prefix}${vrmSuffix}`] = q;
+  } else {
+    const thumbBend = oneEuroStep(fState, 'thumb_bend', rawThumbBend, dt, 1.5, 2.2, 0.015);
+    const tAngle = thumbBend * MAX_FINGER_FLEX_RAD;
+    const guarded = guardThumbCollision(
+      sideRig, armAxisSign, isVrm0 ? -1 : 1,
+      -sideSign * tAngle * 0.85, -armAxisSign * tAngle * 0.35,
+      -sideSign * tAngle * 0.40, -armAxisSign * tAngle * 0.40,
+      -armAxisSign * tAngle * 0.60
+    );
+    outPose[`${prefix}ThumbMetacarpal`] = guarded.qMeta;
+    outPose[`${prefix}ThumbProximal`] = guarded.qProx;
+    outPose[`${prefix}ThumbDistal`] = guarded.qDist;
   }
 }
 
@@ -786,13 +846,15 @@ function finalizeSidePose(arm, rig, frameRotInv, handCache, prevPose, outPose, h
     outPose[`${prefix}LowerArm`] = qUpper.clone().invert().multiply(qLowerFinalGlobal);
     const hasMano = Array.isArray(manoAA) && (manoAA.length === 15 || manoAA.length === 45);
     if (hasMano) {
-      applyManoFingerRotations(manoAA, prefix, rig.isVrm0, outPose);
+      applyManoFingerRotations(manoAA, activeHand, prefix, isRight, sideSign, armAxisSign, rig.isVrm0, sideRig, prevPose, outPose, handYScale, is2D, full3d, handCache, dt);
     } else {
+      handCache.manoFilter = {};
       computeFingerRotations(activeHand, prefix, sideSign, armAxisSign, rig.isVrm0, sideRig, prevPose, outPose, handYScale, is2D, full3d, handCache.fingerDepth, dt);
     }
   } else {
     handCache.prevRawTwist = null;
     handCache.prevPalmNormal = null;
+    handCache.manoFilter = {};
     outPose[`${prefix}LowerArm`] = qUpper.clone().invert().multiply(qLowerFinalGlobal);
     outPose[`${prefix}Hand`] = new THREE.Quaternion();
     for (const [finger, , segs] of FINGER_CHAINS) {
@@ -805,6 +867,7 @@ function finalizeSidePose(arm, rig, frameRotInv, handCache, prevPose, outPose, h
 function setSideRestDownPose(prefix, rig, sideCache, outPose) {
   sideCache.hand = null;
   sideCache.fingerDepth.length = 0;
+  sideCache.manoFilter = {};
   sideCache.age = MAX_HAND_GAP;
   sideCache.prevRawTwist = null;
   sideCache.prevPalmNormal = null;
