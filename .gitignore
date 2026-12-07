@@ -53,3 +53,8 @@ make_*.py
 patch_*.py
 convert_*.py
 fix_*.py
+
+# SMPL-X tester outputs
+/work/playback-cache/
+/smplx-tester/training-frames/
+/smplx-tester/rendered-mesh-audit.csv
