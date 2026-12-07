@@ -13,6 +13,10 @@ npm run dev
 
 Open the local URL printed by Vite. Use `npm run build` to make a static build, then `npm run preview` to inspect it locally.
 
+### Try the bundled demo
+
+In **Select Sign Motion**, choose **Baseline Landmark Tests → Selam (High-Fidelity RTMLib 3D - 172 frames)**. Wait for the motion to load, then press **Play**. The default HaMeR choice and the EthSL Dataset Signs choices reference generated files that are not included in a fresh checkout. Select the bundled Selam clip if Play is disabled after startup.
+
 ## Where to look
 
 - [Viewer and playback](src/main.js)
