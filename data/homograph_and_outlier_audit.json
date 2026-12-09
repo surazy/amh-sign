@@ -1,0 +1,1396 @@
+{
+  "total_sequences": 1611,
+  "unique_base_words": 1421,
+  "multi_variant_words": 170,
+  "multi_variant_entries": 360,
+  "same_source_words": 90,
+  "cross_source_words": 80,
+  "labeled_variants": [
+    {
+      "word": "ሁሉም ሰው",
+      "variants": [
+        {
+          "clip": "tnEXOxu8DeQ-s052",
+          "source": "tnEXOxu8DeQ",
+          "frames": 65,
+          "label": "Everybody",
+          "manifest_label": null
+        },
+        {
+          "clip": "tnEXOxu8DeQ-s052",
+          "source": "tnEXOxu8DeQ",
+          "frames": 65,
+          "label": "Everyone",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "መያዝ",
+      "variants": [
+        {
+          "clip": "jFIqV04G4Bc-s016",
+          "source": "jFIqV04G4Bc",
+          "frames": 70,
+          "label": "Capture",
+          "manifest_label": null
+        },
+        {
+          "clip": "jFIqV04G4Bc-s028",
+          "source": "jFIqV04G4Bc",
+          "frames": 73,
+          "label": "መያዝ",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "መጠበቅ",
+      "variants": [
+        {
+          "clip": "nYZo0w9XJhM-s098",
+          "source": "nYZo0w9XJhM",
+          "frames": 69,
+          "label": "Protect",
+          "manifest_label": null
+        },
+        {
+          "clip": "nYZo0w9XJhM-s099",
+          "source": "nYZo0w9XJhM",
+          "frames": 101,
+          "label": "መጠበቅ",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ምርመራ",
+      "variants": [
+        {
+          "clip": "aoiNumzoIVI-s030",
+          "source": "aoiNumzoIVI",
+          "frames": 67,
+          "label": "ምርመራ",
+          "manifest_label": null
+        },
+        {
+          "clip": "yVa_ARg-xKs-s050",
+          "source": "yVa_ARg-xKs",
+          "frames": 77,
+          "label": "Investigation",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ምንም",
+      "variants": [
+        {
+          "clip": "U3hZzMB17Z8-s021",
+          "source": "U3hZzMB17Z8",
+          "frames": 100,
+          "label": "ምንም",
+          "manifest_label": null
+        },
+        {
+          "clip": "U3hZzMB17Z8-s025",
+          "source": "U3hZzMB17Z8",
+          "frames": 45,
+          "label": "ምንም",
+          "manifest_label": null
+        },
+        {
+          "clip": "U3hZzMB17Z8-s026",
+          "source": "U3hZzMB17Z8",
+          "frames": 87,
+          "label": "ምንም",
+          "manifest_label": null
+        },
+        {
+          "clip": "U3hZzMB17Z8-s027",
+          "source": "U3hZzMB17Z8",
+          "frames": 100,
+          "label": "Nothing",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ረጅም",
+      "variants": [
+        {
+          "clip": "fgmlI1R8s7s-s047",
+          "source": "fgmlI1R8s7s",
+          "frames": 79,
+          "label": "Long",
+          "manifest_label": null
+        },
+        {
+          "clip": "yscvNCapzE8-s007",
+          "source": "yscvNCapzE8",
+          "frames": 77,
+          "label": "ረጅም",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ሴት ልጅ",
+      "variants": [
+        {
+          "clip": "IxKKgEHElnY-s015",
+          "source": "IxKKgEHElnY",
+          "frames": 74,
+          "label": "Girl",
+          "manifest_label": null
+        },
+        {
+          "clip": "aoiNumzoIVI-s006",
+          "source": "aoiNumzoIVI",
+          "frames": 59,
+          "label": "ሴት ልጅ",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ሹካ",
+      "variants": [
+        {
+          "clip": "IidbDW47psg-s078",
+          "source": "IidbDW47psg",
+          "frames": 64,
+          "label": "ሹካ",
+          "manifest_label": null
+        },
+        {
+          "clip": "IidbDW47psg-s079",
+          "source": "IidbDW47psg",
+          "frames": 69,
+          "label": "Fork",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ቀን",
+      "variants": [
+        {
+          "clip": "aoiNumzoIVI-s005",
+          "source": "aoiNumzoIVI",
+          "frames": 72,
+          "label": "Date",
+          "manifest_label": null
+        },
+        {
+          "clip": "aoiNumzoIVI-s008",
+          "source": "aoiNumzoIVI",
+          "frames": 88,
+          "label": "ቀን",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ቁልፍ",
+      "variants": [
+        {
+          "clip": "BqFTAuBRsjE-s004",
+          "source": "BqFTAuBRsjE",
+          "frames": 85,
+          "label": "ቁልፍ",
+          "manifest_label": null
+        },
+        {
+          "clip": "fgmlI1R8s7s-s044",
+          "source": "fgmlI1R8s7s",
+          "frames": 85,
+          "label": "Lock",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ቡድን",
+      "variants": [
+        {
+          "clip": "IxKKgEHElnY-s050",
+          "source": "IxKKgEHElnY",
+          "frames": 70,
+          "label": "Group",
+          "manifest_label": null
+        },
+        {
+          "clip": "yscvNCapzE8-s014",
+          "source": "yscvNCapzE8",
+          "frames": 79,
+          "label": "ቡድን",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ባንክ",
+      "variants": [
+        {
+          "clip": "lljcDn1sCPw-s011",
+          "source": "lljcDn1sCPw",
+          "frames": 87,
+          "label": "ባንክ",
+          "manifest_label": null
+        },
+        {
+          "clip": "lljcDn1sCPw-s012",
+          "source": "lljcDn1sCPw",
+          "frames": 54,
+          "label": "Bank",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ባንዲራ",
+      "variants": [
+        {
+          "clip": "IidbDW47psg-s054",
+          "source": "IidbDW47psg",
+          "frames": 97,
+          "label": "ባንዲራ",
+          "manifest_label": null
+        },
+        {
+          "clip": "IidbDW47psg-s055",
+          "source": "IidbDW47psg",
+          "frames": 85,
+          "label": "Flag",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ብልህ",
+      "variants": [
+        {
+          "clip": "jFIqV04G4Bc-s075",
+          "source": "jFIqV04G4Bc",
+          "frames": 96,
+          "label": "ብልህ (Clever)",
+          "manifest_label": null
+        },
+        {
+          "clip": "mKFTCcNwMAo-s073",
+          "source": "mKFTCcNwMAo",
+          "frames": 75,
+          "label": "ብልህ",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ተመሳሳይ",
+      "variants": [
+        {
+          "clip": "i5GRs-jBUVQ-s008",
+          "source": "i5GRs-jBUVQ",
+          "frames": 72,
+          "label": "Same",
+          "manifest_label": null
+        },
+        {
+          "clip": "i5GRs-jBUVQ-s073",
+          "source": "i5GRs-jBUVQ",
+          "frames": 71,
+          "label": "ተመሳሳይ",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ተገኝቷል",
+      "variants": [
+        {
+          "clip": "IidbDW47psg-s081",
+          "source": "IidbDW47psg",
+          "frames": 72,
+          "label": "Found",
+          "manifest_label": null
+        },
+        {
+          "clip": "IidbDW47psg-s082",
+          "source": "IidbDW47psg",
+          "frames": 88,
+          "label": "ተገኝቷል",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ትሁት",
+      "variants": [
+        {
+          "clip": "N7EMD6cW9QU-s068",
+          "source": "N7EMD6cW9QU",
+          "frames": 75,
+          "label": "ትሁት",
+          "manifest_label": null
+        },
+        {
+          "clip": "nYZo0w9XJhM-s058",
+          "source": "nYZo0w9XJhM",
+          "frames": 59,
+          "label": "Polite",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "አለቃ",
+      "variants": [
+        {
+          "clip": "jFIqV04G4Bc-s059",
+          "source": "jFIqV04G4Bc",
+          "frames": 78,
+          "label": "አለቃ (Chief)",
+          "manifest_label": null
+        },
+        {
+          "clip": "lljcDn1sCPw-s071",
+          "source": "lljcDn1sCPw",
+          "frames": 63,
+          "label": "አለቃ",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "አስፈላጊ",
+      "variants": [
+        {
+          "clip": "U3hZzMB17Z8-s011",
+          "source": "U3hZzMB17Z8",
+          "frames": 78,
+          "label": "Need",
+          "manifest_label": null
+        },
+        {
+          "clip": "yVa_ARg-xKs-s020",
+          "source": "yVa_ARg-xKs",
+          "frames": 53,
+          "label": "አስፈላጊ",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "አይጥ",
+      "variants": [
+        {
+          "clip": "dKmuuzSrggk-s063",
+          "source": "dKmuuzSrggk",
+          "frames": 85,
+          "label": "Mouse",
+          "manifest_label": null
+        },
+        {
+          "clip": "lIpCHp3V5Do-s011",
+          "source": "lIpCHp3V5Do",
+          "frames": 78,
+          "label": "አይጥ",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "እንቁላል",
+      "variants": [
+        {
+          "clip": "tnEXOxu8DeQ-s013",
+          "source": "tnEXOxu8DeQ",
+          "frames": 77,
+          "label": "እንቁላል",
+          "manifest_label": null
+        },
+        {
+          "clip": "tnEXOxu8DeQ-s014",
+          "source": "tnEXOxu8DeQ",
+          "frames": 75,
+          "label": "Egg",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ከተማ",
+      "variants": [
+        {
+          "clip": "jFIqV04G4Bc-s071",
+          "source": "jFIqV04G4Bc",
+          "frames": 97,
+          "label": "ከተማ",
+          "manifest_label": null
+        },
+        {
+          "clip": "jFIqV04G4Bc-s072",
+          "source": "jFIqV04G4Bc",
+          "frames": 76,
+          "label": "City",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ወደላይ",
+      "variants": [
+        {
+          "clip": "3PZRau8NEUY-s014",
+          "source": "3PZRau8NEUY",
+          "frames": 75,
+          "label": "ወደላይ",
+          "manifest_label": null
+        },
+        {
+          "clip": "jFIqV04G4Bc-s075",
+          "source": "jFIqV04G4Bc",
+          "frames": 110,
+          "label": "ወደላይ (Climb)",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "የጠረጴዛ ቴንስ",
+      "variants": [
+        {
+          "clip": "yscvNCapzE8-s002",
+          "source": "yscvNCapzE8",
+          "frames": 49,
+          "label": "Tennis",
+          "manifest_label": null
+        },
+        {
+          "clip": "yscvNCapzE8-s020",
+          "source": "yscvNCapzE8",
+          "frames": 46,
+          "label": "Tennis",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ጠመንጃ",
+      "variants": [
+        {
+          "clip": "IxKKgEHElnY-s053",
+          "source": "IxKKgEHElnY",
+          "frames": 78,
+          "label": "Gun",
+          "manifest_label": null
+        },
+        {
+          "clip": "lIpCHp3V5Do-s051",
+          "source": "lIpCHp3V5Do",
+          "frames": 94,
+          "label": "Rifle",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ጥሩ",
+      "variants": [
+        {
+          "clip": "IidbDW47psg-s038",
+          "source": "IidbDW47psg",
+          "frames": 72,
+          "label": "ጥሩ",
+          "manifest_label": null
+        },
+        {
+          "clip": "IxKKgEHElnY-s029",
+          "source": "IxKKgEHElnY",
+          "frames": 57,
+          "label": "Good",
+          "manifest_label": null
+        },
+        {
+          "clip": "IxKKgEHElnY-s030",
+          "source": "IxKKgEHElnY",
+          "frames": 68,
+          "label": "ጥሩ",
+          "manifest_label": null
+        },
+        {
+          "clip": "U3hZzMB17Z8-s019",
+          "source": "U3hZzMB17Z8",
+          "frames": 70,
+          "label": "ጥሩ",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ጥቁር",
+      "variants": [
+        {
+          "clip": "aoiNumzoIVI-s005",
+          "source": "aoiNumzoIVI",
+          "frames": 108,
+          "label": "Dark",
+          "manifest_label": null
+        },
+        {
+          "clip": "lljcDn1sCPw-s053",
+          "source": "lljcDn1sCPw",
+          "frames": 79,
+          "label": "ጥቁር",
+          "manifest_label": null
+        }
+      ]
+    },
+    {
+      "word": "ፈቃድ",
+      "variants": [
+        {
+          "clip": "fgmlI1R8s7s-s025",
+          "source": "fgmlI1R8s7s",
+          "frames": 53,
+          "label": "Licence",
+          "manifest_label": null
+        },
+        {
+          "clip": "mKFTCcNwMAo-s065",
+          "source": "mKFTCcNwMAo",
+          "frames": 75,
+          "label": "ፈቃድ",
+          "manifest_label": null
+        }
+      ]
+    }
+  ],
+  "unlabeled_same_source_examples": [
+    {
+      "word": "ሁለተኛ ደረጃ",
+      "clips": [
+        "i5GRs-jBUVQ-s023",
+        "i5GRs-jBUVQ-s024"
+      ],
+      "source": "i5GRs-jBUVQ"
+    },
+    {
+      "word": "ለስላሳ",
+      "clips": [
+        "i5GRs-jBUVQ-s091",
+        "i5GRs-jBUVQ-s101"
+      ],
+      "source": "i5GRs-jBUVQ"
+    },
+    {
+      "word": "ለውጥ",
+      "clips": [
+        "jFIqV04G4Bc-s043",
+        "jFIqV04G4Bc-s044"
+      ],
+      "source": "jFIqV04G4Bc"
+    },
+    {
+      "word": "ልብሶች",
+      "clips": [
+        "jFIqV04G4Bc-s076",
+        "jFIqV04G4Bc-s077"
+      ],
+      "source": "jFIqV04G4Bc"
+    },
+    {
+      "word": "ልጅ ያልወለደ",
+      "clips": [
+        "yVa_ARg-xKs-s028",
+        "yVa_ARg-xKs-s029"
+      ],
+      "source": "yVa_ARg-xKs"
+    },
+    {
+      "word": "ሐኪም",
+      "clips": [
+        "aoiNumzoIVI-s058",
+        "aoiNumzoIVI-s060"
+      ],
+      "source": "aoiNumzoIVI"
+    },
+    {
+      "word": "ሕንፃ",
+      "clips": [
+        "lljcDn1sCPw-s099",
+        "lljcDn1sCPw-s100",
+        "lljcDn1sCPw-s101"
+      ],
+      "source": "lljcDn1sCPw"
+    },
+    {
+      "word": "ሕይወት",
+      "clips": [
+        "fgmlI1R8s7s-s027",
+        "fgmlI1R8s7s-s028"
+      ],
+      "source": "fgmlI1R8s7s"
+    },
+    {
+      "word": "መርከብ",
+      "clips": [
+        "i5GRs-jBUVQ-s051",
+        "i5GRs-jBUVQ-s052"
+      ],
+      "source": "i5GRs-jBUVQ"
+    },
+    {
+      "word": "መንደር",
+      "clips": [
+        "mKFTCcNwMAo-s010",
+        "mKFTCcNwMAo-s011"
+      ],
+      "source": "mKFTCcNwMAo"
+    },
+    {
+      "word": "መኪና",
+      "clips": [
+        "jFIqV04G4Bc-s017",
+        "jFIqV04G4Bc-s021"
+      ],
+      "source": "jFIqV04G4Bc"
+    },
+    {
+      "word": "ሙከራ",
+      "clips": [
+        "yscvNCapzE8-s023",
+        "yscvNCapzE8-s069"
+      ],
+      "source": "yscvNCapzE8"
+    },
+    {
+      "word": "ማስተካከል",
+      "clips": [
+        "IidbDW47psg-s052",
+        "IidbDW47psg-s053"
+      ],
+      "source": "IidbDW47psg"
+    },
+    {
+      "word": "ማንኛውም",
+      "clips": [
+        "rGK4KZ1Kro0-s049",
+        "rGK4KZ1Kro0-s050"
+      ],
+      "source": "rGK4KZ1Kro0"
+    },
+    {
+      "word": "ማዋሃድ",
+      "clips": [
+        "yVa_ARg-xKs-s041",
+        "yVa_ARg-xKs-s042"
+      ],
+      "source": "yVa_ARg-xKs"
+    },
+    {
+      "word": "ማጋራት",
+      "clips": [
+        "i5GRs-jBUVQ-s046",
+        "i5GRs-jBUVQ-s047"
+      ],
+      "source": "i5GRs-jBUVQ"
+    },
+    {
+      "word": "ረብሻ",
+      "clips": [
+        "aoiNumzoIVI-s054",
+        "aoiNumzoIVI-s055"
+      ],
+      "source": "aoiNumzoIVI"
+    },
+    {
+      "word": "ሩዝ",
+      "clips": [
+        "lIpCHp3V5Do-s049",
+        "lIpCHp3V5Do-s050"
+      ],
+      "source": "lIpCHp3V5Do"
+    },
+    {
+      "word": "ርካሽ",
+      "clips": [
+        "jFIqV04G4Bc-s049",
+        "jFIqV04G4Bc-s050"
+      ],
+      "source": "jFIqV04G4Bc"
+    },
+    {
+      "word": "ሱሪ ገ",
+      "clips": [
+        "yscvNCapzE8-s072",
+        "yscvNCapzE8-s073"
+      ],
+      "source": "yscvNCapzE8"
+    },
+    {
+      "word": "ሳጥን",
+      "clips": [
+        "lljcDn1sCPw-s076",
+        "lljcDn1sCPw-s077"
+      ],
+      "source": "lljcDn1sCPw"
+    },
+    {
+      "word": "ስንት",
+      "clips": [
+        "N7EMD6cW9QU-s065",
+        "N7EMD6cW9QU-s066"
+      ],
+      "source": "N7EMD6cW9QU"
+    },
+    {
+      "word": "ስጋ",
+      "clips": [
+        "dKmuuzSrggk-s024",
+        "dKmuuzSrggk-s039"
+      ],
+      "source": "dKmuuzSrggk"
+    },
+    {
+      "word": "ቀይ",
+      "clips": [
+        "lIpCHp3V5Do-s020",
+        "lIpCHp3V5Do-s021",
+        "lIpCHp3V5Do-s022"
+      ],
+      "source": "lIpCHp3V5Do"
+    },
+    {
+      "word": "ቁራጭ",
+      "clips": [
+        "i5GRs-jBUVQ-s085",
+        "i5GRs-jBUVQ-s086"
+      ],
+      "source": "i5GRs-jBUVQ"
+    },
+    {
+      "word": "ቁጠባዎች",
+      "clips": [
+        "i5GRs-jBUVQ-s009",
+        "i5GRs-jBUVQ-s010"
+      ],
+      "source": "i5GRs-jBUVQ"
+    },
+    {
+      "word": "ቐዩ",
+      "clips": [
+        "i5GRs-jBUVQ-s132",
+        "i5GRs-jBUVQ-s133",
+        "i5GRs-jBUVQ-s134"
+      ],
+      "source": "i5GRs-jBUVQ"
+    },
+    {
+      "word": "ባል",
+      "clips": [
+        "N7EMD6cW9QU-s072",
+        "N7EMD6cW9QU-s073"
+      ],
+      "source": "N7EMD6cW9QU"
+    },
+    {
+      "word": "ተከተል",
+      "clips": [
+        "IidbDW47psg-s068",
+        "IidbDW47psg-s069"
+      ],
+      "source": "IidbDW47psg"
+    },
+    {
+      "word": "ተኩረተ",
+      "clips": [
+        "rGK4KZ1Kro0-s063",
+        "rGK4KZ1Kro0-s064"
+      ],
+      "source": "rGK4KZ1Kro0"
+    },
+    {
+      "word": "ተጠራጣሪ",
+      "clips": [
+        "i5GRs-jBUVQ-s175",
+        "i5GRs-jBUVQ-s176"
+      ],
+      "source": "i5GRs-jBUVQ"
+    },
+    {
+      "word": "ታክሲ",
+      "clips": [
+        "yscvNCapzE8-s010",
+        "yscvNCapzE8-s011"
+      ],
+      "source": "yscvNCapzE8"
+    },
+    {
+      "word": "ነፋስ",
+      "clips": [
+        "mKFTCcNwMAo-s066",
+        "mKFTCcNwMAo-s067"
+      ],
+      "source": "mKFTCcNwMAo"
+    },
+    {
+      "word": "ንግሥት",
+      "clips": [
+        "nYZo0w9XJhM-s109",
+        "nYZo0w9XJhM-s110"
+      ],
+      "source": "nYZo0w9XJhM"
+    },
+    {
+      "word": "አምላክ",
+      "clips": [
+        "IxKKgEHElnY-s023",
+        "IxKKgEHElnY-s025"
+      ],
+      "source": "IxKKgEHElnY"
+    },
+    {
+      "word": "አሮጌ",
+      "clips": [
+        "FjrhQvSfSjE-s012",
+        "FjrhQvSfSjE-s013"
+      ],
+      "source": "FjrhQvSfSjE"
+    },
+    {
+      "word": "አስገድዶ",
+      "clips": [
+        "lIpCHp3V5Do-s008",
+        "lIpCHp3V5Do-s009"
+      ],
+      "source": "lIpCHp3V5Do"
+    },
+    {
+      "word": "አትም",
+      "clips": [
+        "nYZo0w9XJhM-s086",
+        "nYZo0w9XJhM-s102"
+      ],
+      "source": "nYZo0w9XJhM"
+    },
+    {
+      "word": "አውሮፓ",
+      "clips": [
+        "tnEXOxu8DeQ-s046",
+        "tnEXOxu8DeQ-s049"
+      ],
+      "source": "tnEXOxu8DeQ"
+    },
+    {
+      "word": "አደገኛ",
+      "clips": [
+        "aoiNumzoIVI-s003",
+        "aoiNumzoIVI-s004"
+      ],
+      "source": "aoiNumzoIVI"
+    },
+    {
+      "word": "አጋዘን",
+      "clips": [
+        "aoiNumzoIVI-s016",
+        "aoiNumzoIVI-s017"
+      ],
+      "source": "aoiNumzoIVI"
+    },
+    {
+      "word": "አጭር",
+      "clips": [
+        "i5GRs-jBUVQ-s058",
+        "i5GRs-jBUVQ-s059",
+        "i5GRs-jBUVQ-s060"
+      ],
+      "source": "i5GRs-jBUVQ"
+    },
+    {
+      "word": "እርሻ",
+      "clips": [
+        "IidbDW47psg-s013",
+        "IidbDW47psg-s014"
+      ],
+      "source": "IidbDW47psg"
+    },
+    {
+      "word": "እሳት",
+      "clips": [
+        "IidbDW47psg-s045",
+        "IidbDW47psg-s046"
+      ],
+      "source": "IidbDW47psg"
+    },
+    {
+      "word": "እስከ",
+      "clips": [
+        "3PZRau8NEUY-s012",
+        "3PZRau8NEUY-s013"
+      ],
+      "source": "3PZRau8NEUY"
+    },
+    {
+      "word": "ከባድ",
+      "clips": [
+        "N7EMD6cW9QU-s011",
+        "N7EMD6cW9QU-s027"
+      ],
+      "source": "N7EMD6cW9QU"
+    },
+    {
+      "word": "ከብር",
+      "clips": [
+        "N7EMD6cW9QU-s051",
+        "N7EMD6cW9QU-s052"
+      ],
+      "source": "N7EMD6cW9QU"
+    },
+    {
+      "word": "ወሲብ",
+      "clips": [
+        "i5GRs-jBUVQ-s040",
+        "i5GRs-jBUVQ-s041"
+      ],
+      "source": "i5GRs-jBUVQ"
+    },
+    {
+      "word": "ወጣት",
+      "clips": [
+        "y3FGR_0Uv0c-s006",
+        "y3FGR_0Uv0c-s010"
+      ],
+      "source": "y3FGR_0Uv0c"
+    },
+    {
+      "word": "ውስጥ",
+      "clips": [
+        "yVa_ARg-xKs-s035",
+        "yVa_ARg-xKs-s036"
+      ],
+      "source": "yVa_ARg-xKs"
+    },
+    {
+      "word": "ውይይት",
+      "clips": [
+        "jFIqV04G4Bc-s047",
+        "jFIqV04G4Bc-s048"
+      ],
+      "source": "jFIqV04G4Bc"
+    },
+    {
+      "word": "ዓሳ",
+      "clips": [
+        "IidbDW47psg-s048",
+        "IidbDW47psg-s051"
+      ],
+      "source": "IidbDW47psg"
+    },
+    {
+      "word": "ዕቅድ",
+      "clips": [
+        "nYZo0w9XJhM-s046",
+        "nYZo0w9XJhM-s048"
+      ],
+      "source": "nYZo0w9XJhM"
+    },
+    {
+      "word": "ዝንብ",
+      "clips": [
+        "IidbDW47psg-s066",
+        "IidbDW47psg-s067"
+      ],
+      "source": "IidbDW47psg"
+    },
+    {
+      "word": "የሌለባቸው",
+      "clips": [
+        "yVa_ARg-xKs-s017",
+        "yVa_ARg-xKs-s018"
+      ],
+      "source": "yVa_ARg-xKs"
+    },
+    {
+      "word": "የምስክር ወረቀት",
+      "clips": [
+        "jFIqV04G4Bc-s036",
+        "jFIqV04G4Bc-s037"
+      ],
+      "source": "jFIqV04G4Bc"
+    },
+    {
+      "word": "የሽንት ቤት ወረቀት",
+      "clips": [
+        "yscvNCapzE8-s050",
+        "yscvNCapzE8-s051"
+      ],
+      "source": "yscvNCapzE8"
+    },
+    {
+      "word": "የተ",
+      "clips": [
+        "mKFTCcNwMAo-s056",
+        "mKFTCcNwMAo-s057"
+      ],
+      "source": "mKFTCcNwMAo"
+    },
+    {
+      "word": "የአግር ጉዞ",
+      "clips": [
+        "mKFTCcNwMAo-s026",
+        "mKFTCcNwMAo-s027"
+      ],
+      "source": "mKFTCcNwMAo"
+    },
+    {
+      "word": "የእርስዎ",
+      "clips": [
+        "y3FGR_0Uv0c-s007",
+        "y3FGR_0Uv0c-s009"
+      ],
+      "source": "y3FGR_0Uv0c"
+    },
+    {
+      "word": "ይበቃል",
+      "clips": [
+        "tnEXOxu8DeQ-s030",
+        "tnEXOxu8DeQ-s031"
+      ],
+      "source": "tnEXOxu8DeQ"
+    },
+    {
+      "word": "ደሴት",
+      "clips": [
+        "yVa_ARg-xKs-s055",
+        "yVa_ARg-xKs-s056"
+      ],
+      "source": "yVa_ARg-xKs"
+    },
+    {
+      "word": "ጀርባ",
+      "clips": [
+        "lljcDn1sCPw-s002",
+        "lljcDn1sCPw-s031"
+      ],
+      "source": "lljcDn1sCPw"
+    },
+    {
+      "word": "ግልጽ",
+      "clips": [
+        "tnEXOxu8DeQ-s064",
+        "tnEXOxu8DeQ-s065"
+      ],
+      "source": "tnEXOxu8DeQ"
+    },
+    {
+      "word": "ግሩም",
+      "clips": [
+        "mKFTCcNwMAo-s080",
+        "mKFTCcNwMAo-s081"
+      ],
+      "source": "mKFTCcNwMAo"
+    },
+    {
+      "word": "ግብ",
+      "clips": [
+        "IxKKgEHElnY-s020",
+        "IxKKgEHElnY-s021"
+      ],
+      "source": "IxKKgEHElnY"
+    },
+    {
+      "word": "ጓደኛ",
+      "clips": [
+        "IidbDW47psg-s090",
+        "IidbDW47psg-s091"
+      ],
+      "source": "IidbDW47psg"
+    },
+    {
+      "word": "ጡረታ",
+      "clips": [
+        "nYZo0w9XJhM-s025",
+        "nYZo0w9XJhM-s026"
+      ],
+      "source": "nYZo0w9XJhM"
+    },
+    {
+      "word": "ጣራ",
+      "clips": [
+        "lIpCHp3V5Do-s059",
+        "lIpCHp3V5Do-s060"
+      ],
+      "source": "lIpCHp3V5Do"
+    },
+    {
+      "word": "ጥሪ",
+      "clips": [
+        "jFIqV04G4Bc-s005",
+        "jFIqV04G4Bc-s006"
+      ],
+      "source": "jFIqV04G4Bc"
+    },
+    {
+      "word": "ጥራጥሬዎች",
+      "clips": [
+        "jFIqV04G4Bc-s034",
+        "jFIqV04G4Bc-s035"
+      ],
+      "source": "jFIqV04G4Bc"
+    },
+    {
+      "word": "ጥያቄ",
+      "clips": [
+        "nYZo0w9XJhM-s111",
+        "nYZo0w9XJhM-s113"
+      ],
+      "source": "nYZo0w9XJhM"
+    },
+    {
+      "word": "ጦርነት",
+      "clips": [
+        "mKFTCcNwMAo-s031",
+        "mKFTCcNwMAo-s033"
+      ],
+      "source": "mKFTCcNwMAo"
+    },
+    {
+      "word": "ጩኸት",
+      "clips": [
+        "i5GRs-jBUVQ-s019",
+        "i5GRs-jBUVQ-s063"
+      ],
+      "source": "i5GRs-jBUVQ"
+    },
+    {
+      "word": "ጭንቀት",
+      "clips": [
+        "mKFTCcNwMAo-s088",
+        "mKFTCcNwMAo-s089",
+        "mKFTCcNwMAo-s090"
+      ],
+      "source": "mKFTCcNwMAo"
+    },
+    {
+      "word": "ጸሐፊ",
+      "clips": [
+        "i5GRs-jBUVQ-s026",
+        "i5GRs-jBUVQ-s027"
+      ],
+      "source": "i5GRs-jBUVQ"
+    },
+    {
+      "word": "ፊት",
+      "clips": [
+        "IidbDW47psg-s001",
+        "IidbDW47psg-s002",
+        "IidbDW47psg-s094"
+      ],
+      "source": "IidbDW47psg"
+    }
+  ],
+  "top20_outliers_cont": [
+    {
+      "index": 316,
+      "word": "ፈረስ ግልቢያ",
+      "clip": "N7EMD6cW9QU-s058",
+      "source": "N7EMD6cW9QU",
+      "frames": 104,
+      "loss_b15": 0.2132,
+      "wrist_widths": 0.0875,
+      "finger_deg": 9.93
+    },
+    {
+      "index": 1427,
+      "word": "ኣውሮፓዊ",
+      "clip": "tnEXOxu8DeQ-s047",
+      "source": "tnEXOxu8DeQ",
+      "frames": 63,
+      "loss_b15": 0.2026,
+      "wrist_widths": 0.0765,
+      "finger_deg": 9.49
+    },
+    {
+      "index": 558,
+      "word": "ቀላል",
+      "clip": "fgmlI1R8s7s-s031",
+      "source": "fgmlI1R8s7s",
+      "frames": 73,
+      "loss_b15": 0.2014,
+      "wrist_widths": 0.0681,
+      "finger_deg": 6.61
+    },
+    {
+      "index": 447,
+      "word": "ከበሮ",
+      "clip": "aoiNumzoIVI-s077",
+      "source": "aoiNumzoIVI",
+      "frames": 80,
+      "loss_b15": 0.2,
+      "wrist_widths": 0.0637,
+      "finger_deg": 9.12
+    },
+    {
+      "index": 1593,
+      "word": "ሙከራ (2)",
+      "clip": "yscvNCapzE8-s069",
+      "source": "yscvNCapzE8",
+      "frames": 85,
+      "loss_b15": 0.2,
+      "wrist_widths": 0.0764,
+      "finger_deg": 9.86
+    },
+    {
+      "index": 367,
+      "word": "ጉዳት",
+      "clip": "aoiNumzoIVI-s001",
+      "source": "aoiNumzoIVI",
+      "frames": 67,
+      "loss_b15": 0.1985,
+      "wrist_widths": 0.0601,
+      "finger_deg": 8.87
+    },
+    {
+      "index": 958,
+      "word": "ምግብ ቤት",
+      "clip": "lIpCHp3V5Do-s044",
+      "source": "lIpCHp3V5Do",
+      "frames": 89,
+      "loss_b15": 0.1952,
+      "wrist_widths": 0.0637,
+      "finger_deg": 7.96
+    },
+    {
+      "index": 1204,
+      "word": "ፓስታ",
+      "clip": "nYZo0w9XJhM-s012",
+      "source": "nYZo0w9XJhM",
+      "frames": 91,
+      "loss_b15": 0.1946,
+      "wrist_widths": 0.0904,
+      "finger_deg": 8.43
+    },
+    {
+      "index": 1075,
+      "word": "ማሰራጨት (2)",
+      "clip": "lljcDn1sCPw-s091",
+      "source": "lljcDn1sCPw",
+      "frames": 84,
+      "loss_b15": 0.191,
+      "wrist_widths": 0.0714,
+      "finger_deg": 8.19
+    },
+    {
+      "index": 1359,
+      "word": "ማንኛውም",
+      "clip": "rGK4KZ1Kro0-s049",
+      "source": "rGK4KZ1Kro0",
+      "frames": 76,
+      "loss_b15": 0.1899,
+      "wrist_widths": 0.0627,
+      "finger_deg": 8.07
+    },
+    {
+      "index": 1350,
+      "word": "አማርኛ",
+      "clip": "rGK4KZ1Kro0-s040",
+      "source": "rGK4KZ1Kro0",
+      "frames": 70,
+      "loss_b15": 0.1865,
+      "wrist_widths": 0.0459,
+      "finger_deg": 9.28
+    },
+    {
+      "index": 607,
+      "word": "ሁለተኛ ደረጃ (2)",
+      "clip": "i5GRs-jBUVQ-s024",
+      "source": "i5GRs-jBUVQ",
+      "frames": 134,
+      "loss_b15": 0.1858,
+      "wrist_widths": 0.0701,
+      "finger_deg": 8.65
+    },
+    {
+      "index": 1375,
+      "word": "ጨረታ (2)",
+      "clip": "rGK4KZ1Kro0-s065",
+      "source": "rGK4KZ1Kro0",
+      "frames": 62,
+      "loss_b15": 0.1853,
+      "wrist_widths": 0.0859,
+      "finger_deg": 9.6
+    },
+    {
+      "index": 942,
+      "word": "ዘመድ",
+      "clip": "lIpCHp3V5Do-s029",
+      "source": "lIpCHp3V5Do",
+      "frames": 85,
+      "loss_b15": 0.1849,
+      "wrist_widths": 0.0601,
+      "finger_deg": 9.87
+    },
+    {
+      "index": 772,
+      "word": "ጥሪ (2)",
+      "clip": "jFIqV04G4Bc-s006",
+      "source": "jFIqV04G4Bc",
+      "frames": 81,
+      "loss_b15": 0.1834,
+      "wrist_widths": 0.0472,
+      "finger_deg": 7.45
+    },
+    {
+      "index": 626,
+      "word": "ወሲብ (2)",
+      "clip": "i5GRs-jBUVQ-s041",
+      "source": "i5GRs-jBUVQ",
+      "frames": 67,
+      "loss_b15": 0.1809,
+      "wrist_widths": 0.0799,
+      "finger_deg": 7.55
+    },
+    {
+      "index": 672,
+      "word": "ቁራጭ (2)",
+      "clip": "i5GRs-jBUVQ-s086",
+      "source": "i5GRs-jBUVQ",
+      "frames": 75,
+      "loss_b15": 0.1809,
+      "wrist_widths": 0.0996,
+      "finger_deg": 8.29
+    },
+    {
+      "index": 1279,
+      "word": "እስር",
+      "clip": "nYZo0w9XJhM-s087",
+      "source": "nYZo0w9XJhM",
+      "frames": 93,
+      "loss_b15": 0.1794,
+      "wrist_widths": 0.0598,
+      "finger_deg": 8.25
+    },
+    {
+      "index": 1457,
+      "word": "የእርስዎ",
+      "clip": "y3FGR_0Uv0c-s007",
+      "source": "y3FGR_0Uv0c",
+      "frames": 74,
+      "loss_b15": 0.1789,
+      "wrist_widths": 0.0792,
+      "finger_deg": 7.44
+    },
+    {
+      "index": 184,
+      "word": "ፍሬ",
+      "clip": "IidbDW47psg-s096",
+      "source": "IidbDW47psg",
+      "frames": 75,
+      "loss_b15": 0.1787,
+      "wrist_widths": 0.043,
+      "finger_deg": 9.23
+    }
+  ]
+}

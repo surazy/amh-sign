@@ -1,0 +1,12 @@
+{"amharic": "ጎመን ግዛ።", "lexical_units": ["ጎመን", "ግዛ"], "motion_rows": [767, 1097], "supervision": "constructed_isolated_segments"}
+{"amharic": "ዛሬ ጎመን ግዛ።", "lexical_units": ["ዛሬ", "ጎመን", "ግዛ"], "motion_rows": [1572, 767, 1097], "supervision": "constructed_isolated_segments"}
+{"amharic": "ጠዋት ጎመን ግዛ።", "lexical_units": ["ጠዋት", "ጎመን", "ግዛ"], "motion_rows": [509, 767, 1097], "supervision": "constructed_isolated_segments"}
+{"amharic": "ኤንቬሎፕ ክፈት።", "lexical_units": ["ኤንቬሎፕ", "ክፈት"], "motion_rows": [1414, 62], "supervision": "constructed_isolated_segments"}
+{"amharic": "ዛሬ ኤንቬሎፕ ክፈት።", "lexical_units": ["ዛሬ", "ኤንቬሎፕ", "ክፈት"], "motion_rows": [1572, 1414, 62], "supervision": "constructed_isolated_segments"}
+{"amharic": "ጠዋት ኤንቬሎፕ ክፈት።", "lexical_units": ["ጠዋት", "ኤንቬሎፕ", "ክፈት"], "motion_rows": [509, 1414, 62], "supervision": "constructed_isolated_segments"}
+{"amharic": "ዝሆን ተመልከት።", "lexical_units": ["ዝሆን", "ተመልከት"], "motion_rows": [1397, 614], "supervision": "constructed_isolated_segments"}
+{"amharic": "ዛሬ ዝሆን ተመልከት።", "lexical_units": ["ዛሬ", "ዝሆን", "ተመልከት"], "motion_rows": [1572, 1397, 614], "supervision": "constructed_isolated_segments"}
+{"amharic": "ጠዋት ዝሆን ተመልከት።", "lexical_units": ["ጠዋት", "ዝሆን", "ተመልከት"], "motion_rows": [509, 1397, 614], "supervision": "constructed_isolated_segments"}
+{"amharic": "ወደ ገበያ ሂድ።", "lexical_units": ["ወደ", "ገበያ", "ሂድ"], "motion_rows": [1579, 468, 225], "supervision": "constructed_isolated_segments"}
+{"amharic": "ዛሬ ወደ ገበያ ሂድ።", "lexical_units": ["ዛሬ", "ወደ", "ገበያ", "ሂድ"], "motion_rows": [1572, 1579, 468, 225], "supervision": "constructed_isolated_segments"}
+{"amharic": "ጠዋት ወደ ገበያ ሂድ።", "lexical_units": ["ጠዋት", "ወደ", "ገበያ", "ሂድ"], "motion_rows": [509, 1579, 468, 225], "supervision": "constructed_isolated_segments"}

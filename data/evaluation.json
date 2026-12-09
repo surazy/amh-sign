@@ -1,0 +1,45 @@
+{
+  "words": 1421,
+  "sequences": 1611,
+  "frames": 125098,
+  "single_example_words": 1251,
+  "sources": 22,
+  "validation_sources": [
+    "7_QS8eYcZ1M",
+    "dKmuuzSrggk",
+    "lIpCHp3V5Do",
+    "mKFTCcNwMAo"
+  ],
+  "validation_sequences": 253,
+  "validation_seen_word_sequences": 28,
+  "validation_seen_words": 26,
+  "validation_mean_wrist_error": 0.3443988438806121,
+  "unconditional_mean_wrist_error": 0.3497243614069053,
+  "training_median_wrist_error": 0.08860551001234851,
+  "temporal_rank": 28,
+  "phase_samples": 72,
+  "decoder_loss_trace": [
+    [
+      1.0,
+      0.600973274798136
+    ],
+    [
+      10.0,
+      0.5369209000693996
+    ],
+    [
+      25.0,
+      0.3805001573538112
+    ],
+    [
+      50.0,
+      0.23140203282363594
+    ],
+    [
+      100.0,
+      0.1533059667922251
+    ]
+  ],
+  "validation_mean_finger_rotation_degrees": 21.95925910938475,
+  "unconditional_mean_finger_rotation_degrees": 20.143678426742554
+}
