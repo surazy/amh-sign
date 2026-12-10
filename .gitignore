@@ -46,10 +46,26 @@ mano_v1_2/
 *.pkl
 *.pth
 *.pt
+*.bin
+*.safetensors
+*.bpe.model
 *.npz
+*.npy
+*.part
+studio/artifacts/*
+!studio/artifacts/.gitkeep
+kaggle-output*/
+live-cache/
+smplx-env/
+.kaggle/
 
 # Temporary helper generation scripts (keep core files)
 make_*.py
 patch_*.py
 convert_*.py
 fix_*.py
+
+# SMPL-X tester outputs
+/work/playback-cache/
+/smplx-tester/training-frames/
+/smplx-tester/rendered-mesh-audit.csv

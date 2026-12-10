@@ -1,0 +1,1546 @@
+﻿motion,frames,json_frames,motion_fps,variable_rate,clock_max_ms,left_missing,left_missing_frames,right_missing,right_missing_frames,no_face,missing_arm_frames,decoded_frames,caption_candidates,timing_ok,valid_wrist_observations,before_median_shoulder_widths,after_median_shoulder_widths
+3PZRau8NEUY_seg001_አስቀያሚ_hamer_motion,67,67,25.0,False,0.0,0,,4,1-1 65-67,0,,67,8 58 63,True,0,,
+3PZRau8NEUY_seg002_ዣንጥላ_hamer_motion,93,93,25.0,False,0.0,2,92-93,1,1-1,0,,93,,True,186,0.1796,0.0367
+3PZRau8NEUY_seg003_አይደለሁም_hamer_motion,124,124,25.0,False,0.0,0,,0,,21,,124,,True,248,0.1714,0.0347
+3PZRau8NEUY_seg004_አጎት_hamer_motion,67,67,25.0,False,0.0,1,67-67,0,,0,,67,,True,134,0.1263,0.0284
+3PZRau8NEUY_seg005_በታች_hamer_motion,73,73,25.0,False,0.0,0,,1,1-1,0,,73,,True,146,0.1091,0.0218
+3PZRau8NEUY_seg006_መረዳት_hamer_motion,67,67,25.0,False,0.0,0,,1,67-67,0,,67,,True,134,0.1959,0.0389
+3PZRau8NEUY_seg007_ሥራ_የሌላቸው_hamer_motion,65,65,25.0,False,0.0,3,1-2 65-65,2,1-2,0,,65,,True,130,0.1221,0.0238
+3PZRau8NEUY_seg008_ዩኒፎርም_hamer_motion,85,85,25.0,False,0.0,1,85-85,3,83-85,0,,85,9,True,170,0.1503,0.0312
+3PZRau8NEUY_seg009_ልዩ_hamer_motion,67,67,25.0,False,0.0,3,1-3,1,1-1,0,,67,8,True,134,0.1002,0.0196
+3PZRau8NEUY_seg010_አንድነት_hamer_motion,71,71,25.0,False,0.0,2,1-1 71-71,0,,0,,71,,True,142,0.1378,0.0267
+3PZRau8NEUY_seg011_ዩኒቨርሲቲ_hamer_motion,84,84,25.0,False,0.0,0,,0,,1,,84,,True,168,0.213,0.0431
+3PZRau8NEUY_seg012_እስከ_hamer_motion,85,85,25.0,False,0.0,2,1-2,4,1-4,0,,85,,True,170,0.2116,0.0443
+3PZRau8NEUY_seg013_እስከ_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,12,True,134,0.1282,0.0253
+3PZRau8NEUY_seg014_ወደላይ_hamer_motion,75,75,25.0,False,0.0,6,70-75,0,,0,,75,,True,150,0.1509,0.0311
+3PZRau8NEUY_seg015_ሽንተን_hamer_motion,73,73,25.0,False,0.0,1,1-1,0,,0,,73,,True,146,0.083,0.0148
+3PZRau8NEUY_seg016_ይጠቀሙ_hamer_motion,89,89,25.0,False,0.0,0,,0,,0,,89,,True,178,0.0899,0.0198
+3PZRau8NEUY_seg017_እኛ_hamer_motion,50,50,25.0,False,0.0,7,44-50,0,,1,,50,,True,100,0.1248,0.0256
+7_QS8eYcZ1M_seg001_እስር_ቤት_hamer_motion,77,77,25.0,False,0.0,4,1-4,2,1-2,2,1-2,77,,True,150,0.11,0.023
+7_QS8eYcZ1M_seg002_ጂንስ_hamer_motion,115,115,25.0,False,0.0,0,,0,,0,,115,,True,230,0.1058,0.0206
+7_QS8eYcZ1M_seg003_ቀናት_hamer_motion,105,105,25.0,False,0.0,0,,0,,0,,105,,True,210,0.0868,0.0175
+7_QS8eYcZ1M_seg004_አየሱስ_hamer_motion,104,104,25.0,False,0.0,1,1-1,0,,1,,104,,True,208,0.0692,0.0144
+7_QS8eYcZ1M_seg005_ጀት_hamer_motion,75,75,25.0,False,0.0,0,,1,1-1,0,,75,,True,150,0.1163,0.0249
+7_QS8eYcZ1M_seg006_ስራ_hamer_motion,103,103,25.0,False,0.0,0,,0,,0,,103,,True,206,0.1131,0.0226
+7_QS8eYcZ1M_seg007_ተቀላቀል_hamer_motion,95,95,25.0,False,0.0,1,95-95,1,95-95,0,,95,,True,190,0.097,0.0198
+7_QS8eYcZ1M_seg008_ጉዞ_hamer_motion,128,128,25.0,False,0.0,0,,0,,8,,128,,True,256,0.1311,0.0274
+7_QS8eYcZ1M_seg009_ዳኛ_hamer_motion,70,70,25.0,False,0.0,0,,2,69-70,1,,70,,True,140,0.112,0.0265
+7_QS8eYcZ1M_seg010_ደምበጃን_hamer_motion,67,67,25.0,False,0.0,0,,4,1-4,0,,67,,True,134,0.1585,0.03
+7_QS8eYcZ1M_seg011_ጭማቂ_hamer_motion,96,96,25.0,False,0.0,2,1-1 96-96,0,,1,,96,12,True,192,0.1348,0.0273
+7_QS8eYcZ1M_seg012_ዝለለ_hamer_motion,68,68,25.0,False,0.0,2,1-2,1,1-1,1,,68,,True,136,0.1815,0.0363
+7_QS8eYcZ1M_seg013_በኔ_hamer_motion,65,65,25.0,False,0.0,5,1-1 62-65,0,,7,,65,,True,130,0.0924,0.0198
+BqFTAuBRsjE_seg001_ካራቴ_hamer_motion,98,98,25.0,False,0.0,2,1-2,2,1-2,3,1-2,98,,True,192,0.1312,0.0261
+BqFTAuBRsjE_seg002_ጠብቀ_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1535,0.0292
+BqFTAuBRsjE_seg003_ጀበና_hamer_motion,95,95,25.0,False,0.0,0,,0,,5,,95,,True,190,0.0989,0.0202
+BqFTAuBRsjE_seg004_ቁልፍ_hamer_motion,88,88,25.0,False,0.0,13,1-3 79-88,2,1-2,1,,88,,True,176,0.0925,0.0185
+BqFTAuBRsjE_seg005_ጫት_hamer_motion,85,85,25.0,False,0.0,0,,0,,0,,85,,True,170,0.103,0.023
+BqFTAuBRsjE_seg006_መግደል_hamer_motion,99,99,25.0,False,0.0,0,,0,,13,,99,94,True,198,0.1294,0.0266
+BqFTAuBRsjE_seg007_ኪሎ_hamer_motion,81,81,25.0,False,0.0,0,,1,1-1,0,,81,,True,162,0.1348,0.0258
+BqFTAuBRsjE_seg008_ደግ_hamer_motion,88,88,25.0,False,0.0,0,,0,,1,,88,,True,176,0.1302,0.0275
+BqFTAuBRsjE_seg009_ንጉስ_hamer_motion,61,61,25.0,False,0.0,0,,0,,0,,61,,True,122,0.1519,0.0312
+BqFTAuBRsjE_seg010_መሳም_hamer_motion,77,77,25.0,False,0.0,3,1-1 76-77,2,76-77,0,,77,,True,154,0.1019,0.0208
+BqFTAuBRsjE_seg011_ወጥ_ቤት_hamer_motion,89,89,25.0,False,0.0,1,1-1,0,,0,,89,,True,178,0.1096,0.0221
+BqFTAuBRsjE_seg012_ተንበርክካ_hamer_motion,118,118,25.0,False,0.0,2,117-118,3,1-2 118-118,1,,118,,True,236,0.1924,0.0383
+BqFTAuBRsjE_seg013_ቢላዋ_hamer_motion,153,153,25.0,False,0.0,4,150-153,0,,0,,153,80,True,306,0.0877,0.0201
+BqFTAuBRsjE_seg014_ማወቀ_hamer_motion,81,81,25.0,False,0.0,3,1-3,0,,0,,81,,True,162,0.1954,0.038
+FjrhQvSfSjE_seg001_መሐላ_hamer_motion,92,92,25.0,False,0.0,3,1-3,3,1-2 92-92,3,1-2,92,80,True,180,0.2024,0.0395
+FjrhQvSfSjE_seg002_መታዘዝ_hamer_motion,88,88,25.0,False,0.0,5,1-1 85-88,0,,18,,88,,True,176,0.1221,0.0247
+FjrhQvSfSjE_seg003_ዓላማ_hamer_motion,87,87,25.0,False,0.0,4,1-4,1,1-1,5,,87,,True,174,0.1666,0.0341
+FjrhQvSfSjE_seg004_ትዝብት_hamer_motion,64,64,25.0,False,0.0,0,,0,,1,,64,,True,128,0.132,0.0264
+FjrhQvSfSjE_seg005_እንቀፋት_ር_hamer_motion,87,87,25.0,False,0.0,1,87-87,0,,0,,87,,True,174,0.2186,0.043
+FjrhQvSfSjE_seg006_ውቅያኖስ_hamer_motion,103,103,25.0,False,0.0,11,1-3 96-103,0,,0,,103,8 13 42 87,True,206,0.1418,0.0309
+FjrhQvSfSjE_seg007_ቢሮ_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.1197,0.0237
+FjrhQvSfSjE_seg008_መጥፋተ_hamer_motion,51,51,25.0,False,0.0,4,1-4,0,,0,,51,,True,102,0.102,0.0245
+FjrhQvSfSjE_seg009_ዘይት_hamer_motion,85,85,25.0,False,0.0,0,,4,82-85,0,,85,14 78,True,170,0.0796,0.0162
+FjrhQvSfSjE_seg010_የ_ቆዳ_hamer_motion,93,93,25.0,False,0.0,0,,0,,0,,93,,True,186,0.1348,0.0274
+FjrhQvSfSjE_seg011_እሺ_hamer_motion,65,65,25.0,False,0.0,0,,1,1-1,0,,65,,True,130,0.1528,0.0308
+FjrhQvSfSjE_seg012_አሮጌ_hamer_motion,53,53,25.0,False,0.0,3,51-53,0,,0,,53,,True,106,0.0918,0.0186
+FjrhQvSfSjE_seg013_አሮጌ_hamer_motion,83,83,25.0,False,0.0,0,,2,82-83,0,,83,,True,166,0.1224,0.024
+FjrhQvSfSjE_seg014_ኦሎምፒክ_hamer_motion,62,62,25.0,False,0.0,5,1-5,0,,1,,62,,True,124,0.0784,0.0174
+FjrhQvSfSjE_seg015_አንድ_hamer_motion,85,85,25.0,False,0.0,0,,0,,0,,85,35 64,True,170,0.1033,0.0212
+FjrhQvSfSjE_seg016_ሸንኩርት_hamer_motion,98,98,25.0,False,0.0,1,1-1,2,1-2,1,,98,,True,196,0.091,0.0207
+FjrhQvSfSjE_seg017_በ_hamer_motion,65,65,25.0,False,0.0,0,,1,1-1,0,,65,,True,130,0.0744,0.015
+FjrhQvSfSjE_seg018_ክፈት_hamer_motion,73,73,25.0,False,0.0,0,,0,,5,,73,,True,146,0.0617,0.0139
+FjrhQvSfSjE_seg019_ቀዶ_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,,True,162,0.2003,0.042
+FjrhQvSfSjE_seg020_ተቃራኒ_hamer_motion,73,73,25.0,False,0.0,4,1-2 72-73,7,1-6 73-73,0,,73,,True,146,0.1024,0.0204
+FjrhQvSfSjE_seg021_ተቃዋሚ_hamer_motion,68,68,25.0,False,0.0,1,68-68,0,,1,,68,,True,136,0.1398,0.0284
+FjrhQvSfSjE_seg022_ጭቆና_hamer_motion,54,54,25.0,False,0.0,5,1-5,1,54-54,1,,54,,True,108,0.0983,0.0247
+FjrhQvSfSjE_seg023_የአይን_ሃኪም_hamer_motion,95,95,25.0,False,0.0,6,1-2 92-95,3,1-3,0,,95,,True,190,0.1383,0.028
+FjrhQvSfSjE_seg024_ብርቱካናማ_hamer_motion,87,87,25.0,False,0.0,3,1-2 87-87,0,,0,,87,,True,174,0.0717,0.0151
+FjrhQvSfSjE_seg025_ድርጅት_hamer_motion,93,93,25.0,False,0.0,0,,0,,0,,93,,True,186,0.1218,0.0241
+FjrhQvSfSjE_seg026_አደራጅ_hamer_motion,87,87,25.0,False,0.0,9,1-2 81-87,0,,0,,87,,True,174,0.1349,0.0273
+FjrhQvSfSjE_seg027_ወይም_hamer_motion,63,63,25.0,False,0.0,3,1-1 62-63,1,63-63,0,,63,,True,126,0.0447,0.0094
+FjrhQvSfSjE_seg028_ኦርቶዶክስ_hamer_motion,98,98,25.0,False,0.0,8,1-1 92-98,0,,46,,98,,True,196,0.1305,0.0259
+FjrhQvSfSjE_seg029_ሌላ_hamer_motion,68,68,25.0,False,0.0,0,,0,,1,,68,,True,136,0.1245,0.0269
+FjrhQvSfSjE_seg030_የእኛ_hamer_motion,52,52,25.0,False,0.0,2,51-52,1,52-52,1,,52,,True,104,0.1249,0.0251
+FjrhQvSfSjE_seg031_እኛ_ራሳችን_hamer_motion,107,107,25.0,False,0.0,0,,0,,0,,107,,True,214,0.1499,0.0299
+FjrhQvSfSjE_seg032_ውጫ_hamer_motion,78,78,25.0,False,0.0,0,,0,,1,,78,,True,156,0.1544,0.0312
+FjrhQvSfSjE_seg033_ውጭ_hamer_motion,63,63,25.0,False,0.0,0,,0,,0,,63,,True,126,0.1163,0.0215
+FjrhQvSfSjE_seg034_ማሸነፍ_hamer_motion,57,57,25.0,False,0.0,1,1-1,0,,0,,57,,True,114,0.1474,0.0326
+FjrhQvSfSjE_seg035_በላይ_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,9,True,174,0.1801,0.0353
+FjrhQvSfSjE_seg036_ባለቤት_hamer_motion,73,73,25.0,False,0.0,1,73-73,0,,0,,73,,True,146,0.1399,0.0284
+IidbDW47psg_seg001_ፊት_hamer_motion,101,101,25.0,False,0.0,0,,0,,0,,101,16,True,202,0.1416,0.027
+IidbDW47psg_seg002_ፊት_hamer_motion,97,97,25.0,False,0.0,0,,0,,0,,97,15,True,194,0.139,0.0276
+IidbDW47psg_seg003_አውነታ_hamer_motion,55,55,25.0,False,0.0,1,1-1,5,1-1 52-55,0,,55,,True,110,0.1428,0.0312
+IidbDW47psg_seg004_መውደቅ_hamer_motion,71,71,25.0,False,0.0,1,71-71,0,,0,,71,,True,142,0.0966,0.0236
+IidbDW47psg_seg005_ነፍሱን_ሳተ_hamer_motion,82,82,25.0,False,0.0,0,,2,1-2,1,,82,75,True,164,0.1778,0.0383
+IidbDW47psg_seg006_ታማኝ_hamer_motion,70,70,25.0,False,0.0,14,5-18,6,65-70,1,,70,,True,140,0.1424,0.0304
+IidbDW47psg_seg007_የሐሰት_hamer_motion,67,67,25.0,False,0.0,3,65-67,0,,0,,67,,True,134,0.1229,0.0241
+IidbDW47psg_seg008_መውድቅ_hamer_motion,90,90,25.0,False,0.0,1,90-90,0,,1,,90,27 67,True,180,0.1541,0.0301
+IidbDW47psg_seg009_ሃሰት_hamer_motion,61,61,25.0,False,0.0,1,61-61,1,1-1,0,,61,,True,122,0.1295,0.0269
+IidbDW47psg_seg010_ቤተሰብ_hamer_motion,69,69,25.0,False,0.0,5,65-69,6,64-69,0,,69,,True,138,0.0949,0.0174
+IidbDW47psg_seg011_ታዋቂ_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,,True,142,0.1055,0.0201
+IidbDW47psg_seg012_አድናቂ_hamer_motion,67,67,25.0,False,0.0,0,,0,,17,,67,,True,134,0.1341,0.0277
+IidbDW47psg_seg013_እርሻ_hamer_motion,93,93,25.0,False,0.0,0,,0,,0,,93,,True,186,0.1011,0.0199
+IidbDW47psg_seg014_እርሻ_hamer_motion,88,88,25.0,False,0.0,0,,0,,1,,88,,True,176,0.1744,0.0353
+IidbDW47psg_seg015_ሩቅ_hamer_motion,83,83,25.0,False,0.0,0,,2,1-2,0,,83,,True,166,0.1421,0.0284
+IidbDW47psg_seg016_ከዚያ_ይርቃል_hamer_motion,206,206,25.0,False,0.0,5,202-206,0,,1,,206,76 142,True,412,0.1154,0.0232
+IidbDW47psg_seg017_ፈጣነ_hamer_motion,65,65,25.0,False,0.0,0,,1,1-1,0,,65,,True,130,0.0866,0.0173
+IidbDW47psg_seg018_አባት_hamer_motion,79,79,25.0,False,0.0,1,1-1,2,1-2,0,,79,,True,158,0.1957,0.0392
+IidbDW47psg_seg019_ስብ_hamer_motion,85,85,25.0,False,0.0,0,,0,,0,,85,,True,170,0.0668,0.0136
+IidbDW47psg_seg020_ውለታ_hamer_motion,99,99,25.0,False,0.0,4,96-99,0,,0,,99,,True,198,0.1209,0.0243
+IidbDW47psg_seg021_ፋከስ_hamer_motion,66,66,25.0,False,0.0,2,65-66,0,,1,,66,,True,132,0.1576,0.0319
+IidbDW47psg_seg022_ፍርሃት_hamer_motion,99,99,25.0,False,0.0,1,99-99,0,,0,,99,,True,198,0.1356,0.0269
+IidbDW47psg_seg023_ላባ_hamer_motion,93,93,25.0,False,0.0,0,,0,,0,,93,,True,186,0.1489,0.0278
+IidbDW47psg_seg024_ስሜተ_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.1047,0.0211
+IidbDW47psg_seg025_ክፍያዎች_hamer_motion,87,87,25.0,False,0.0,0,,1,1-1,0,,87,14 19 38 68,True,174,0.1691,0.033
+IidbDW47psg_seg026_ሴት_hamer_motion,87,87,25.0,False,0.0,0,,1,1-1,0,,87,,True,174,0.1395,0.0284
+IidbDW47psg_seg027_አጥር_hamer_motion,159,159,25.0,False,0.0,5,1-2 157-159,0,,7,,159,88,True,318,0.1292,0.0264
+IidbDW47psg_seg028_ጥቂት_hamer_motion,77,77,25.0,False,0.0,2,76-77,2,76-77,0,,77,,True,154,0.1361,0.027
+IidbDW47psg_seg029_አመቤት_hamer_motion,94,94,25.0,False,0.0,0,,1,94-94,1,,94,90,True,188,0.1015,0.0215
+IidbDW47psg_seg030_መስከ_hamer_motion,105,105,25.0,False,0.0,0,,0,,13,,105,6,True,210,0.162,0.031
+IidbDW47psg_seg031_ተዋጉ_hamer_motion,60,60,25.0,False,0.0,9,1-3 55-60,5,56-60,1,1-3,60,,True,117,0.0841,0.0211
+IidbDW47psg_seg032_ሰነድ_hamer_motion,91,91,25.0,False,0.0,10,82-91,1,91-91,0,88-91,91,,True,178,0.1081,0.0214
+IidbDW47psg_seg033_ሙላ_hamer_motion,55,55,25.0,False,0.0,11,1-3 48-55,5,1-5,0,55-55,55,,True,109,0.1565,0.0317
+IidbDW47psg_seg034_ቀለፃ_hamer_motion,89,89,25.0,False,0.0,0,,0,,42,,89,8 14,True,178,0.1581,0.0319
+IidbDW47psg_seg035_የመጨረሻው_hamer_motion,68,68,25.0,False,0.0,4,1-4,1,1-1,1,,68,,True,136,0.1017,0.0205
+IidbDW47psg_seg036_መፈለግ_hamer_motion,63,63,25.0,False,0.0,0,,0,,0,,63,,True,126,0.1232,0.026
+IidbDW47psg_seg037_መቀጮ_hamer_motion,93,93,25.0,False,0.0,0,,0,,16,,93,,True,186,0.2107,0.043
+IidbDW47psg_seg038_ጥሩ_hamer_motion,74,74,25.0,False,0.0,1,1-1,2,1-1 74-74,1,,74,,True,148,0.1085,0.024
+IidbDW47psg_seg039_የእጅ_ጥፍሮች_hamer_motion,70,70,25.0,False,0.0,6,1-5 70-70,1,70-70,1,,70,,True,140,0.1214,0.0243
+IidbDW47psg_seg040_የጣት_አሻራ_hamer_motion,109,109,25.0,False,0.0,0,,4,1-4,0,,109,,True,218,0.1185,0.0257
+IidbDW47psg_seg041_ጣት_hamer_motion,126,126,25.0,False,0.0,1,1-1,30,97-126,1,103-126,126,,True,228,0.1153,0.0243
+IidbDW47psg_seg042_ጣቶች_hamer_motion,84,84,25.0,False,0.0,1,84-84,2,1-1 84-84,1,,84,,True,168,0.1885,0.0383
+IidbDW47psg_seg043_ተጠናቅቋል_hamer_motion,82,82,25.0,False,0.0,0,,0,,1,,82,,True,164,0.1609,0.0323
+IidbDW47psg_seg044_ጨርስ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.1514,0.031
+IidbDW47psg_seg045_እሳት_hamer_motion,25,25,25.0,False,0.0,0,,0,,0,,25,,True,50,0.1364,0.0283
+IidbDW47psg_seg046_እሳት_hamer_motion,38,38,25.0,False,0.0,0,,4,35-38,1,,38,,True,76,0.12,0.0247
+IidbDW47psg_seg047_አንደኛ_hamer_motion,69,69,25.0,False,0.0,8,62-69,0,,0,,69,,True,138,0.1462,0.0301
+IidbDW47psg_seg048_ዓሳ_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1035,0.0197
+IidbDW47psg_seg049_ዓሣ_አጥማጆች_hamer_motion,97,97,25.0,False,0.0,1,97-97,1,1-1,0,,97,,True,194,0.1199,0.0265
+IidbDW47psg_seg050_አሳ_ማጥመድ_hamer_motion,128,128,25.0,False,0.0,4,1-4,0,,1,,128,,True,256,0.1268,0.0248
+IidbDW47psg_seg051_ዓሳ_hamer_motion,94,94,25.0,False,0.0,0,,0,,1,,94,14,True,188,0.1806,0.0372
+IidbDW47psg_seg052_ማስተካከል_hamer_motion,96,96,25.0,False,0.0,0,,4,1-3 96-96,1,,96,,True,192,0.135,0.0289
+IidbDW47psg_seg053_ማስተካከል_hamer_motion,96,96,25.0,False,0.0,4,1-1 94-96,8,1-1 90-96,1,,96,,True,192,0.1215,0.0247
+IidbDW47psg_seg054_ባንዲራ_hamer_motion,97,97,25.0,False,0.0,1,97-97,0,,0,,97,,True,194,0.1362,0.0282
+IidbDW47psg_seg055_ባንዲራ_hamer_motion,167,167,25.0,False,0.0,5,1-3 166-167,2,166-167,0,,167,86,True,334,0.1189,0.0246
+IidbDW47psg_seg056_ብልጭታ_hamer_motion,65,65,25.0,False,0.0,15,1-15,0,,0,,65,,True,130,0.124,0.0254
+IidbDW47psg_seg057_ፋሽኮ_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,,True,162,0.1708,0.0352
+IidbDW47psg_seg058_ለጥ_ያለ_hamer_motion,63,63,25.0,False,0.0,0,,10,1-2 56-63,0,,63,,True,126,0.1898,0.0374
+IidbDW47psg_seg059_ሥጋ_hamer_motion,84,84,25.0,False,0.0,1,1-1,2,1-1 84-84,1,,84,10 78,True,168,0.0687,0.0137
+IidbDW47psg_seg060_ጎርፍ_hamer_motion,99,99,25.0,False,0.0,0,,0,,0,,99,12,True,198,0.104,0.0237
+IidbDW47psg_seg061_ወለል_hamer_motion,73,73,25.0,False,0.0,1,1-1,0,,0,,73,,True,146,0.1145,0.0229
+IidbDW47psg_seg062_ዱቄት_hamer_motion,72,72,25.0,False,0.0,0,,0,,1,,72,,True,144,0.0935,0.0202
+IidbDW47psg_seg063_አበባ_hamer_motion,79,79,25.0,False,0.0,0,,0,,5,,79,,True,158,0.1533,0.0308
+IidbDW47psg_seg064_ፍሰት_hamer_motion,59,59,25.0,False,0.0,1,59-59,7,53-59,0,,59,,True,118,0.2355,0.0474
+IidbDW47psg_seg065_ጉንፋን_hamer_motion,58,58,25.0,False,0.0,1,1-1,0,,1,,58,,True,116,0.1157,0.0242
+IidbDW47psg_seg066_ዝንብ_hamer_motion,81,81,25.0,False,0.0,4,1-2 80-81,1,81-81,0,81-81,81,,True,161,0.1897,0.039
+IidbDW47psg_seg067_ዝንብ_hamer_motion,85,85,25.0,False,0.0,0,,1,1-1,0,,85,,True,170,0.157,0.0304
+IidbDW47psg_seg068_ተከተል_hamer_motion,101,101,25.0,False,0.0,1,1-1,0,,0,,101,,True,202,0.0948,0.0204
+IidbDW47psg_seg069_ተከተል_hamer_motion,107,107,25.0,False,0.0,4,1-3 107-107,0,,0,,107,,True,214,0.0892,0.0232
+IidbDW47psg_seg070_ምግብ_hamer_motion,82,82,25.0,False,0.0,5,1-1 79-82,1,82-82,6,,82,,True,164,0.1123,0.0226
+IidbDW47psg_seg071_ሞኝ_hamer_motion,71,71,25.0,False,0.0,0,,2,70-71,14,,71,,True,142,0.1462,0.0278
+IidbDW47psg_seg072_አግር_ኳስ_hamer_motion,81,81,25.0,False,0.0,3,1-1 80-81,15,1-10 77-81,0,,81,,True,162,0.0935,0.0203
+IidbDW47psg_seg073_ኃይል_hamer_motion,60,60,25.0,False,0.0,1,60-60,0,,1,,60,,True,120,0.1192,0.0254
+IidbDW47psg_seg074_ጫካ_hamer_motion,195,195,25.0,False,0.0,1,1-1,1,1-1,0,,195,58,True,390,0.1374,0.0307
+IidbDW47psg_seg075_ለዘለዓለም_hamer_motion,84,84,25.0,False,0.0,14,1-14,1,1-1,1,,84,5,True,168,0.0836,0.0177
+IidbDW47psg_seg076_መርሳትሸ_hamer_motion,67,67,25.0,False,0.0,0,,0,,7,,67,,True,134,0.1664,0.0346
+IidbDW47psg_seg077_ይቀር_በል_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,,True,158,0.0981,0.0198
+IidbDW47psg_seg078_ሹካ_hamer_motion,65,65,25.0,False,0.0,3,1-3,1,1-1,0,,65,,True,130,0.111,0.025
+IidbDW47psg_seg079_ሹካ_hamer_motion,121,121,25.0,False,0.0,1,121-121,0,,0,,121,70,True,242,0.1156,0.0247
+IidbDW47psg_seg080_ወደፊት_hamer_motion,53,53,25.0,False,0.0,18,1-3 13-26 53-53,1,53-53,0,,53,,True,106,0.1483,0.0333
+IidbDW47psg_seg081_ተገኝቷል_hamer_motion,217,217,25.0,False,0.0,11,1-5 212-217,1,1-1,0,,217,74 144,True,434,0.1329,0.0279
+IidbDW47psg_seg082_ተገኝቷል_hamer_motion,88,88,25.0,False,0.0,9,1-9,0,,1,,88,,True,176,0.0785,0.0165
+IidbDW47psg_seg083_ምንጭ_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1205,0.0229
+IidbDW47psg_seg084_ቀበሮ_hamer_motion,79,79,25.0,False,0.0,2,1-1 79-79,1,1-1,16,,79,,True,158,0.1258,0.0253
+IidbDW47psg_seg085_ነጭ_hamer_motion,81,81,25.0,False,0.0,16,1-3 59-71,0,,0,,81,13 63,True,162,0.1668,0.0334
+IidbDW47psg_seg086_ነፃ_hamer_motion,89,89,25.0,False,0.0,17,1-9 82-89,8,1-3 85-89,0,,89,,True,178,0.0777,0.0149
+IidbDW47psg_seg087_ነፃ_hamer_motion,71,71,25.0,False,0.0,1,71-71,0,,0,,71,67,True,142,0.0904,0.0214
+IidbDW47psg_seg088_ልዲስ_hamer_motion,62,62,25.0,False,0.0,4,1-4,5,1-5,1,,62,,True,124,0.132,0.03
+IidbDW47psg_seg089_ፍሪጅ_hamer_motion,95,95,25.0,False,0.0,1,95-95,2,94-95,7,,95,,True,190,0.1398,0.0283
+IidbDW47psg_seg090_ጓደኛ_hamer_motion,68,68,25.0,False,0.0,6,63-68,3,66-68,1,,68,,True,136,0.1513,0.0317
+IidbDW47psg_seg091_ጓደኛ_hamer_motion,60,60,25.0,False,0.0,6,55-60,6,55-60,1,,60,,True,120,0.1167,0.0224
+IidbDW47psg_seg092_እንቁራሪ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.1036,0.0211
+IidbDW47psg_seg093_ድንበር_hamer_motion,67,67,25.0,False,0.0,0,,0,,5,,67,,True,134,0.1201,0.0247
+IidbDW47psg_seg094_ፊት_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,11,True,150,0.136,0.0282
+IidbDW47psg_seg095_መኮሳተር_hamer_motion,56,56,25.0,False,0.0,6,51-56,0,,1,,56,,True,112,0.1085,0.0225
+IidbDW47psg_seg096_ፍሬ_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.1202,0.0246
+IidbDW47psg_seg097_እምብርት_hamer_motion,67,67,25.0,False,0.0,9,1-8 67-67,0,,0,,67,,True,134,0.1489,0.0307
+IidbDW47psg_seg098_ነዳጅ_hamer_motion,97,97,25.0,False,0.0,0,,2,96-97,0,,97,13,True,194,0.1898,0.0376
+IidbDW47psg_seg099_አራት_ነጥብ_hamer_motion,75,75,25.0,False,0.0,9,1-1 68-75,12,1-5 69-75,0,73-75,75,,True,147,0.1398,0.0278
+IidbDW47psg_seg100_ሙሉ_hamer_motion,55,55,25.0,False,0.0,11,1-3 48-55,8,1-4 52-55,0,53-55,55,,True,107,0.1619,0.0341
+IidbDW47psg_seg101_የቀብር_ሥነ_hamer_motion,89,89,25.0,False,0.0,0,,0,,0,,89,9,True,178,0.1092,0.0247
+IidbDW47psg_seg102_አዝናኝ_hamer_motion,58,58,25.0,False,0.0,1,58-58,0,,1,,58,,True,116,0.089,0.0219
+IidbDW47psg_seg103_የቤት_እቃዎች_hamer_motion,133,133,25.0,False,0.0,20,1-4 20-35,2,1-2,0,,133,72,True,266,0.1164,0.0234
+IidbDW47psg_seg104_የወደፊት_hamer_motion,47,47,25.0,False,0.0,15,1-7 40-47,4,1-1 45-47,4,45-47,47,,True,88,0.1104,0.0259
+IxKKgEHElnY_seg001_ቁማር_hamer_motion,55,55,25.0,False,0.0,22,34-55,2,54-55,0,,55,,True,110,0.1168,0.0234
+IxKKgEHElnY_seg002_ጨዋታ_hamer_motion,63,63,25.0,False,0.0,4,60-63,1,1-1,0,,63,,True,126,0.1292,0.0291
+IxKKgEHElnY_seg003_ጋራጅ_hamer_motion,106,106,25.0,False,0.0,0,,0,,1,,106,,True,212,0.1227,0.0235
+IxKKgEHElnY_seg004_መናፈሻ_hamer_motion,97,97,25.0,False,0.0,15,1-2 85-97,5,1-1 94-97,0,,97,,True,194,0.1592,0.0317
+IxKKgEHElnY_seg005_ጋዝ_hamer_motion,100,100,25.0,False,0.0,0,,0,,1,,100,16,True,200,0.1847,0.0364
+IxKKgEHElnY_seg006_መሰብሰብ_hamer_motion,194,194,25.0,False,0.0,3,1-1 193-194,13,109-121,1,,194,111,True,388,0.1365,0.0288
+IxKKgEHElnY_seg007_ፆታ_hamer_motion,80,80,25.0,False,0.0,33,1-7 41-62 77-80,0,,1,,80,,True,160,0.1365,0.0279
+IxKKgEHElnY_seg008_ተውልድ_hamer_motion,151,151,25.0,False,0.0,3,149-151,0,,0,,151,69 141,True,302,0.11,0.024
+IxKKgEHElnY_seg009_ተሁት_ሰው_hamer_motion,201,201,25.0,False,0.0,4,1-4,4,198-201,0,,201,103,True,402,0.1245,0.0259
+IxKKgEHElnY_seg010_አግኝ_hamer_motion,49,49,25.0,False,0.0,0,,0,,0,,49,,True,98,0.1046,0.0218
+IxKKgEHElnY_seg011_ነፍስ_hamer_motion,78,78,25.0,False,0.0,1,1-1,0,,1,,78,,True,156,0.1835,0.0369
+IxKKgEHElnY_seg012_ስጦታ_hamer_motion,111,111,25.0,False,0.0,0,,0,,0,,111,,True,222,0.1214,0.0264
+IxKKgEHElnY_seg013_ዝንጅብል_hamer_motion,59,59,25.0,False,0.0,4,56-59,4,1-1 57-59,0,,59,,True,118,0.0808,0.0161
+IxKKgEHElnY_seg014_ቀጭኔ_hamer_motion,100,100,25.0,False,0.0,4,97-100,0,,1,,100,,True,200,0.1557,0.0313
+IxKKgEHElnY_seg015_ሴት_ልጅ_hamer_motion,134,134,25.0,False,0.0,3,1-2 134-134,2,133-134,1,,134,60,True,268,0.114,0.0243
+IxKKgEHElnY_seg016_መስጠተ_hamer_motion,82,82,25.0,False,0.0,1,82-82,1,82-82,1,,82,12 61,True,164,0.1442,0.0294
+IxKKgEHElnY_seg017_መገጽር_hamer_motion,70,70,25.0,False,0.0,2,1-2,3,1-1 69-70,1,,70,,True,140,0.1117,0.0232
+IxKKgEHElnY_seg018_ሙጫ_hamer_motion,192,192,25.0,False,0.0,4,189-192,3,190-192,6,,192,96,True,384,0.1206,0.0259
+IxKKgEHElnY_seg019_ወጣበል_hamer_motion,85,85,25.0,False,0.0,4,82-85,0,,0,,85,20 79,True,170,0.1552,0.0312
+IxKKgEHElnY_seg020_ግብ_hamer_motion,109,109,25.0,False,0.0,3,107-109,1,109-109,0,109-109,109,,True,217,0.1536,0.0349
+IxKKgEHElnY_seg021_ግብ_hamer_motion,88,88,25.0,False,0.0,0,,9,1-9,1,1-9,88,,True,167,0.1147,0.0233
+IxKKgEHElnY_seg022_ፍየል_hamer_motion,99,99,25.0,False,0.0,11,1-11,0,,0,,99,,True,198,0.1276,0.0267
+IxKKgEHElnY_seg023_አምላክ_hamer_motion,81,81,25.0,False,0.0,5,1-1 78-81,3,1-1 80-81,0,,81,,True,162,0.1448,0.0287
+IxKKgEHElnY_seg024_የክርስትና_hamer_motion,88,88,25.0,False,0.0,9,1-9,0,,1,,88,,True,176,0.1769,0.0355
+IxKKgEHElnY_seg025_አምላክ_hamer_motion,72,72,25.0,False,0.0,0,,0,,1,,72,,True,144,0.1483,0.0304
+IxKKgEHElnY_seg026_ወርቀ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.1513,0.0306
+IxKKgEHElnY_seg027_ሂድ_hamer_motion,90,90,25.0,False,0.0,1,1-1,2,1-1 90-90,1,,90,,True,180,0.2126,0.0412
+IxKKgEHElnY_seg028_ሄዷል_hamer_motion,69,69,25.0,False,0.0,0,,0,,5,,69,,True,138,0.1703,0.0359
+IxKKgEHElnY_seg029_እንደምን_ዋልክ_hamer_motion,142,142,25.0,False,0.0,1,142-142,7,1-5 141-142,1,,142,86,True,284,0.1286,0.0263
+IxKKgEHElnY_seg030_ጥሩ_hamer_motion,69,69,25.0,False,0.0,3,67-69,2,1-1 69-69,0,,69,12,True,138,0.1737,0.0356
+IxKKgEHElnY_seg031_መልካም_ሌሊት_hamer_motion,91,91,25.0,False,0.0,6,1-6,3,89-91,0,,91,85,True,182,0.1546,0.0306
+IxKKgEHElnY_seg032_ጎሪላ_hamer_motion,67,67,25.0,False,0.0,1,1-1,0,,0,,67,,True,134,0.1568,0.0289
+IxKKgEHElnY_seg033_ወንጌል_hamer_motion,97,97,25.0,False,0.0,4,94-97,0,,0,,97,,True,194,0.2006,0.0408
+IxKKgEHElnY_seg034_መንግስት_hamer_motion,93,93,25.0,False,0.0,3,91-93,0,,0,,93,,True,186,0.2125,0.0431
+IxKKgEHElnY_seg035_ጳጋ_hamer_motion,98,98,25.0,False,0.0,2,1-1 98-98,0,,1,,98,94,True,196,0.1213,0.0253
+IxKKgEHElnY_seg036_ደረጃ_hamer_motion,123,123,25.0,False,0.0,16,1-3 72-84,0,,0,,123,63,True,246,0.1256,0.0253
+IxKKgEHElnY_seg037_ምረቃ_ር_hamer_motion,83,83,25.0,False,0.0,2,1-2,0,,0,,83,10 76,True,166,0.145,0.0295
+IxKKgEHElnY_seg038_ወንድ_አያት_hamer_motion,82,82,25.0,False,0.0,3,80-82,4,1-4,8,,82,,True,164,0.1557,0.0381
+IxKKgEHElnY_seg039_የልጅ_ልጅ_hamer_motion,159,159,25.0,False,0.0,0,,0,,0,,159,92,True,318,0.1374,0.0299
+IxKKgEHElnY_seg040_ወይን_hamer_motion,105,105,25.0,False,0.0,7,1-2 101-105,8,1-1 99-105,0,,105,8 13 86,True,210,0.1688,0.0346
+IxKKgEHElnY_seg041_ግራፍ_hamer_motion,81,81,25.0,False,0.0,15,24-38,0,,0,,81,,True,162,0.0868,0.0194
+IxKKgEHElnY_seg042_ፌንጣ_hamer_motion,75,75,25.0,False,0.0,1,1-1,4,1-4,0,,75,68,True,150,0.1131,0.0219
+IxKKgEHElnY_seg043_ሣር_hamer_motion,75,75,25.0,False,0.0,2,1-1 75-75,0,,0,,75,68,True,150,0.1109,0.0223
+IxKKgEHElnY_seg044_የመቃብር_ቦታ_hamer_motion,78,78,25.0,False,0.0,5,74-78,0,,1,,78,11 16,True,156,0.1313,0.027
+IxKKgEHElnY_seg045_ባቄላ_እሸት_hamer_motion,146,146,25.0,False,0.0,36,1-4 23-35 61-78 146-146,0,,1,,146,84,True,292,0.089,0.0193
+IxKKgEHElnY_seg046_አረንጓዴ_hamer_motion,42,42,25.0,False,0.0,1,1-1,1,1-1,1,,42,,True,84,0.0696,0.0148
+IxKKgEHElnY_seg047_ሰላምታ_hamer_motion,63,63,25.0,False,0.0,3,1-3,0,,0,,63,,True,126,0.1221,0.0268
+IxKKgEHElnY_seg048_መሬት_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.1499,0.0304
+IxKKgEHElnY_seg049_የለውዝ_ዛፍ_hamer_motion,83,83,25.0,False,0.0,1,1-1,2,82-83,0,,83,79,True,166,0.1785,0.0357
+IxKKgEHElnY_seg050_ቡድን_hamer_motion,75,75,25.0,False,0.0,1,75-75,1,1-1,0,,75,71,True,150,0.1325,0.0267
+IxKKgEHElnY_seg051_አሳድግ_hamer_motion,75,75,25.0,False,0.0,2,1-1 75-75,0,,0,,75,,True,150,0.1721,0.0359
+IxKKgEHElnY_seg052_ግምት_hamer_motion,87,87,25.0,False,0.0,0,,0,,5,,87,,True,174,0.1994,0.0416
+IxKKgEHElnY_seg053_ጠመንጃ_hamer_motion,139,139,25.0,False,0.0,3,1-3,3,1-3,0,,139,62,True,278,0.1143,0.0248
+IxKKgEHElnY_seg054_ጂም_hamer_motion,73,73,25.0,False,0.0,1,73-73,6,68-73,2,73-73,73,,True,144,0.0967,0.0198
+N7EMD6cW9QU_seg001_ልማድ_hamer_motion,71,71,25.0,False,0.0,2,70-71,0,,0,,71,,True,142,0.0883,0.0185
+N7EMD6cW9QU_seg002_ፀጉር_hamer_motion,81,81,25.0,False,0.0,1,81-81,0,,0,,81,,True,162,0.0921,0.0189
+N7EMD6cW9QU_seg003_ግማሽ_hamer_motion,63,63,25.0,False,0.0,13,20-32,1,63-63,0,,63,56,True,126,0.1162,0.024
+N7EMD6cW9QU_seg004_ተኩል_hamer_motion,52,52,25.0,False,0.0,20,1-1 12-29 52-52,7,1-2 48-52,1,,52,,True,104,0.1024,0.0225
+N7EMD6cW9QU_seg005_መዶሻ_hamer_motion,83,83,25.0,False,0.0,1,1-1,1,83-83,0,,83,,True,166,0.101,0.0199
+N7EMD6cW9QU_seg006_የአጅ_ቦርሳ_hamer_motion,111,111,25.0,False,0.0,8,1-8,3,1-3,0,,111,,True,222,0.1041,0.021
+N7EMD6cW9QU_seg007_በካቴና_ማሰር_hamer_motion,75,75,25.0,False,0.0,26,1-21 71-75,9,1-2 69-75,0,,75,,True,150,0.1604,0.0344
+N7EMD6cW9QU_seg008_እጆች_hamer_motion,90,90,25.0,False,0.0,15,1-2 78-90,1,1-1,1,,90,,True,180,0.1059,0.0207
+N7EMD6cW9QU_seg009_ውብ_hamer_motion,57,57,25.0,False,0.0,39,1-3 10-43 56-57,2,56-57,7,,57,,True,114,0.0874,0.0186
+N7EMD6cW9QU_seg010_ደስተኛ_hamer_motion,67,67,25.0,False,0.0,5,1-4 67-67,0,,0,,67,10 53,True,134,0.1699,0.0348
+N7EMD6cW9QU_seg011_ከባድ_hamer_motion,109,109,25.0,False,0.0,0,,0,,0,,109,,True,218,0.1123,0.0221
+N7EMD6cW9QU_seg012_አዝመራ_hamer_motion,97,97,25.0,False,0.0,8,1-3 93-97,0,,0,,97,,True,194,0.1448,0.0291
+N7EMD6cW9QU_seg013_ጥላቻ_hamer_motion,57,57,25.0,False,0.0,0,,1,1-1,0,,57,,True,114,0.2107,0.0403
+N7EMD6cW9QU_seg014_ኮፍያ_hamer_motion,69,69,25.0,False,0.0,0,,4,1-2 68-69,30,,69,,True,138,0.1772,0.0358
+N7EMD6cW9QU_seg015_ራስ_ቀማል_hamer_motion,143,143,25.0,False,0.0,9,1-1 136-143,4,1-1 141-143,0,,143,57,True,286,0.1334,0.0263
+N7EMD6cW9QU_seg016_ራስ_hamer_motion,83,83,25.0,False,0.0,5,1-2 81-83,2,82-83,0,,83,,True,166,0.1128,0.023
+N7EMD6cW9QU_seg017_ጅግራጅ_hamer_motion,93,93,25.0,False,0.0,8,1-1 87-93,4,90-93,0,,93,,True,186,0.1491,0.0303
+N7EMD6cW9QU_seg018_መሪ_መምህር_hamer_motion,101,101,25.0,False,0.0,3,99-101,15,87-101,0,,101,,True,202,0.1115,0.0278
+N7EMD6cW9QU_seg019_ኣዳነ_hamer_motion,67,67,25.0,False,0.0,0,,1,1-1,0,,67,,True,134,0.1029,0.0222
+N7EMD6cW9QU_seg020_ጤና_hamer_motion,59,59,25.0,False,0.0,13,1-9 56-59,2,58-59,0,,59,,True,118,0.0946,0.0189
+N7EMD6cW9QU_seg021_ድምፅ_ሚያጎላ_hamer_motion,79,79,25.0,False,0.0,1,1-1,11,1-3 72-79,0,,79,,True,158,0.189,0.0392
+N7EMD6cW9QU_seg022_መስማት_hamer_motion,75,75,25.0,False,0.0,3,73-75,0,,0,,75,,True,150,0.2407,0.0492
+N7EMD6cW9QU_seg023_መስማተ_hamer_motion,76,76,25.0,False,0.0,1,76-76,1,76-76,1,,76,,True,152,0.1859,0.0388
+N7EMD6cW9QU_seg024_አዳምጥ_hamer_motion,83,83,25.0,False,0.0,2,1-2,0,,0,,83,,True,166,0.0993,0.0196
+N7EMD6cW9QU_seg025_ልብ_hamer_motion,111,111,25.0,False,0.0,0,,0,,0,,111,,True,222,0.1134,0.0212
+N7EMD6cW9QU_seg026_መንግሥተ_ሰማያት_hamer_motion,105,105,25.0,False,0.0,0,,0,,0,,105,,True,210,0.1103,0.0221
+N7EMD6cW9QU_seg027_ከባድ_hamer_motion,79,79,25.0,False,0.0,14,1-4 70-79,2,1-1 79-79,0,,79,,True,158,0.0839,0.0167
+N7EMD6cW9QU_seg028_ቁመት_hamer_motion,59,59,25.0,False,0.0,0,,2,1-1 59-59,0,,59,,True,118,0.1839,0.0379
+N7EMD6cW9QU_seg029_ቁመት_hamer_motion,89,89,25.0,False,0.0,1,1-1,0,,0,,89,,True,178,0.1672,0.0351
+N7EMD6cW9QU_seg030_ሄሊኮፕተር_hamer_motion,101,101,25.0,False,0.0,1,101-101,0,,20,,101,,True,202,0.2281,0.0452
+N7EMD6cW9QU_seg031_ሲኦል_hamer_motion,94,94,25.0,False,0.0,2,93-94,0,,1,,94,10 88,True,188,0.1198,0.0236
+N7EMD6cW9QU_seg032_ሰላም_ነው_hamer_motion,55,55,25.0,False,0.0,1,55-55,0,,0,,55,,True,110,0.1171,0.0234
+N7EMD6cW9QU_seg033_አገዛ_hamer_motion,87,87,25.0,False,0.0,3,85-87,0,,0,,87,,True,174,0.1025,0.0207
+N7EMD6cW9QU_seg034_አዚህ_hamer_motion,70,70,25.0,False,0.0,0,,0,,1,,70,,True,140,0.1255,0.026
+N7EMD6cW9QU_seg035_ቀርስ_hamer_motion,69,69,25.0,False,0.0,10,1-8 68-69,4,66-69,0,,69,,True,138,0.1438,0.03
+N7EMD6cW9QU_seg036_ጀግና_hamer_motion,92,92,25.0,False,0.0,1,92-92,8,1-4 89-92,1,,92,,True,184,0.0835,0.018
+N7EMD6cW9QU_seg037_ደብቅ_hamer_motion,113,113,25.0,False,0.0,0,,0,,0,,113,,True,226,0.1097,0.0226
+N7EMD6cW9QU_seg038_ከፍተኛ_hamer_motion,47,47,25.0,False,0.0,1,47-47,5,43-47,0,,47,,True,94,0.104,0.0253
+N7EMD6cW9QU_seg039_ኮረብታዎች_hamer_motion(1),63,63,25.0,False,0.0,4,1-4,4,60-63,0,,63,48 53,True,126,0.1321,0.0265
+N7EMD6cW9QU_seg039_ኮረብታዎች_hamer_motion,63,63,25.0,False,0.0,4,1-4,4,60-63,0,,63,48 53,True,126,0.1321,0.0265
+N7EMD6cW9QU_seg040_ቀጥር_hamer_motion,73,73,25.0,False,0.0,0,,0,,0,,73,,True,146,0.1417,0.0302
+N7EMD6cW9QU_seg041_ታሪክ_hamer_motion,101,101,25.0,False,0.0,1,101-101,0,,0,,101,,True,202,0.1161,0.0233
+N7EMD6cW9QU_seg042_ዳጻ።_hamer_motion,111,111,25.0,False,0.0,14,1-12 110-111,8,1-6 110-111,0,,111,,True,222,0.0514,0.0156
+N7EMD6cW9QU_seg043_የበዓል_ቀን_hamer_motion,86,86,25.0,False,0.0,0,,3,84-86,1,,86,,True,172,0.1052,0.0201
+N7EMD6cW9QU_seg044_መንፈስ_ቀዱስ_hamer_motion,79,79,25.0,False,0.0,0,,6,1-5 79-79,0,,79,,True,158,0.1872,0.038
+N7EMD6cW9QU_seg045_ቅዱስ_ውሃ_hamer_motion,80,80,25.0,False,0.0,1,1-1,2,1-1 80-80,6,,80,,True,160,0.2158,0.0435
+N7EMD6cW9QU_seg046_ቀዱስ_hamer_motion,71,71,25.0,False,0.0,8,1-8,0,,0,,71,,True,142,0.0931,0.0189
+N7EMD6cW9QU_seg047_ቤት_hamer_motion,83,83,25.0,False,0.0,4,1-4,3,81-83,0,,83,,True,166,0.1227,0.0249
+N7EMD6cW9QU_seg048_ግብረ_ሰዶማዊ_hamer_motion,78,78,25.0,False,0.0,0,,5,1-4 78-78,1,,78,,True,156,0.1667,0.035
+N7EMD6cW9QU_seg049_ሐቀኛ_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,,True,142,0.1887,0.037
+N7EMD6cW9QU_seg050_ማር_hamer_motion,72,72,25.0,False,0.0,8,65-72,2,1-1 72-72,1,,72,,True,144,0.1426,0.0306
+N7EMD6cW9QU_seg051_ከብር_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.1343,0.0279
+N7EMD6cW9QU_seg052_ከብር_hamer_motion,87,87,25.0,False,0.0,1,87-87,1,87-87,0,,87,,True,174,0.159,0.0331
+N7EMD6cW9QU_seg053_ክብር_hamer_motion,56,56,25.0,False,0.0,9,1-9,0,,6,,56,,True,112,0.1398,0.0285
+N7EMD6cW9QU_seg054_ሹራብ_hamer_motion,97,97,25.0,False,0.0,0,,7,1-7,0,,97,,True,194,0.1059,0.023
+N7EMD6cW9QU_seg055_ተስፋ_hamer_motion,68,68,25.0,False,0.0,0,,0,,1,,68,6 11 58 63,True,136,0.0757,0.0159
+N7EMD6cW9QU_seg056_ሁፕስ_hamer_motion,85,85,25.0,False,0.0,0,,1,1-1,0,,85,6 11,True,170,0.1204,0.0236
+N7EMD6cW9QU_seg057_ቀንዶች_hamer_motion,84,84,25.0,False,0.0,0,,1,1-1,1,,84,,True,168,0.2051,0.0421
+N7EMD6cW9QU_seg058_ፈረስ_ግልቢያ_hamer_motion,107,107,25.0,False,0.0,0,,0,,0,,107,,True,214,0.1747,0.0357
+N7EMD6cW9QU_seg059_ፈረስ_hamer_motion,97,97,25.0,False,0.0,2,96-97,1,97-97,0,,97,,True,194,0.135,0.0277
+N7EMD6cW9QU_seg060_ቱቦ_hamer_motion,106,106,25.0,False,0.0,1,106-106,1,106-106,1,,106,,True,212,0.1786,0.0372
+N7EMD6cW9QU_seg061_ሆስፒታል_hamer_motion,99,99,25.0,False,0.0,13,22-34,0,,0,,99,,True,198,0.1335,0.028
+N7EMD6cW9QU_seg062_ሆቴል_hamer_motion,73,73,25.0,False,0.0,12,62-73,2,1-1 73-73,0,,73,,True,146,0.1584,0.0324
+N7EMD6cW9QU_seg063_ሞቃት_hamer_motion,64,64,25.0,False,0.0,0,,0,,1,,64,,True,128,0.0758,0.0164
+N7EMD6cW9QU_seg064_ሰአት_hamer_motion,81,81,25.0,False,0.0,27,1-11 66-81,1,1-1,0,,81,,True,162,0.1198,0.0248
+N7EMD6cW9QU_seg065_ስንት_hamer_motion,65,65,25.0,False,0.0,0,,0,,0,,65,,True,130,0.1184,0.0228
+N7EMD6cW9QU_seg066_ስንት_hamer_motion,63,63,25.0,False,0.0,10,1-6 60-63,0,,0,,63,,True,126,0.029,0.006
+N7EMD6cW9QU_seg067_እንዴት_hamer_motion,93,93,25.0,False,0.0,0,,0,,0,,93,,True,186,0.1174,0.0235
+N7EMD6cW9QU_seg068_ትሁት_hamer_motion,79,79,25.0,False,0.0,0,,1,1-1,23,,79,,True,158,0.1523,0.0305
+N7EMD6cW9QU_seg069_ረሃብ_hamer_motion,81,81,25.0,False,0.0,0,,1,81-81,0,,81,10,True,162,0.167,0.0321
+N7EMD6cW9QU_seg070_ችኮላ_hamer_motion,85,85,25.0,False,0.0,9,1-9,1,1-1,0,,85,,True,170,0.1865,0.0376
+N7EMD6cW9QU_seg071_ጎድቷል_hamer_motion,87,87,25.0,False,0.0,6,1-6,0,,0,,87,11,True,174,0.1232,0.0247
+N7EMD6cW9QU_seg072_ባል_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,10 71,True,174,0.1814,0.0356
+N7EMD6cW9QU_seg073_ባል_hamer_motion,100,100,25.0,False,0.0,0,,1,100-100,1,,100,11,True,200,0.1593,0.0313
+N7EMD6cW9QU_seg074_ዝም_በሉ_hamer_motion,50,50,25.0,False,0.0,7,1-7,2,1-2,1,,50,,True,100,0.0898,0.0197
+N7EMD6cW9QU_seg075_ጅብ_hamer_motion,79,79,25.0,False,0.0,2,1-2,1,1-1,0,,79,8 70 75,True,158,0.0501,0.0103
+U3hZzMB17Z8_seg001_ጭቅጨቃ_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,6 11,True,138,0.1295,0.0282
+U3hZzMB17Z8_seg002_ጥፍር_መቁረጫ_hamer_motion,142,142,25.0,False,0.0,0,,0,,1,,142,79,True,284,0.1014,0.0213
+U3hZzMB17Z8_seg003_ስም_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.0766,0.0154
+U3hZzMB17Z8_seg004_ሞግዚት_hamer_motion,91,91,25.0,False,0.0,2,1-2,0,,0,,91,,True,182,0.1844,0.0373
+U3hZzMB17Z8_seg005_ጠባብ_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,,True,158,0.1155,0.0234
+U3hZzMB17Z8_seg006_ተፈጥራዊ_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1942,0.0423
+U3hZzMB17Z8_seg007_ተፈጥሮ_hamer_motion,81,81,25.0,False,0.0,3,79-81,0,,0,,81,,True,162,0.2007,0.0423
+U3hZzMB17Z8_seg008_በቅርብ_hamer_motion,73,73,25.0,False,0.0,0,,0,,0,,73,,True,146,0.1129,0.0224
+U3hZzMB17Z8_seg009_አንገተ_hamer_motion,81,81,25.0,False,0.0,0,,7,1-6 81-81,0,,81,,True,162,0.1538,0.0316
+U3hZzMB17Z8_seg010_መርፌ_hamer_motion,138,138,25.0,False,0.0,0,,1,138-138,8,,138,,True,276,0.1003,0.0197
+U3hZzMB17Z8_seg011_አስፈላጊ_hamer_motion,147,147,25.0,False,0.0,2,146-147,0,,0,,147,79,True,294,0.1329,0.0272
+U3hZzMB17Z8_seg012_ኖርድር_hamer_motion,119,119,25.0,False,0.0,17,1-10 113-119,0,,0,,119,,True,238,0.1266,0.0268
+U3hZzMB17Z8_seg013_መረብ_hamer_motion,100,100,25.0,False,0.0,0,,4,97-100,6,,100,,True,200,0.1807,0.0357
+U3hZzMB17Z8_seg014_በጭራሽ_hamer_motion,65,65,25.0,False,0.0,0,,0,,0,,65,,True,130,0.1531,0.0315
+U3hZzMB17Z8_seg015_አዲስ_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,,True,142,0.1228,0.0244
+U3hZzMB17Z8_seg016_ዜና_hamer_motion,65,65,25.0,False,0.0,0,,0,,0,,65,,True,130,0.1256,0.0249
+U3hZzMB17Z8_seg017_ጋዜጣ_hamer_motion,53,53,25.0,False,0.0,1,53-53,0,,0,,53,,True,106,0.1195,0.0239
+U3hZzMB17Z8_seg018_ቀጥሎ_hamer_motion,63,63,25.0,False,0.0,5,1-3 62-63,0,,0,,63,,True,126,0.0909,0.0192
+U3hZzMB17Z8_seg019_ጥሩ_hamer_motion,70,70,25.0,False,0.0,0,,0,,16,,70,,True,140,0.1542,0.0308
+U3hZzMB17Z8_seg020_ለይ_hamer_motion,55,55,25.0,False,0.0,1,55-55,0,,5,,55,,True,110,0.2135,0.0434
+U3hZzMB17Z8_seg021_ምንም_hamer_motion,101,101,25.0,False,0.0,2,1-1 101-101,3,1-2 101-101,0,,101,,True,202,0.0887,0.0186
+U3hZzMB17Z8_seg022_የተለመደው_hamer_motion,70,70,25.0,False,0.0,2,69-70,0,,1,,70,,True,140,0.1217,0.0264
+U3hZzMB17Z8_seg023_አፍንጫ_hamer_motion,82,82,25.0,False,0.0,5,1-4 82-82,0,,1,,82,,True,164,0.0791,0.0159
+U3hZzMB17Z8_seg024_ማስታወሻዎች_hamer_motion,82,82,25.0,False,0.0,2,81-82,1,1-1,1,,82,,True,164,0.1528,0.0328
+U3hZzMB17Z8_seg025_ምንም_hamer_motion,45,45,25.0,False,0.0,2,44-45,0,,0,,45,,True,90,0.0993,0.0217
+U3hZzMB17Z8_seg026_ምንም_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.0919,0.0187
+U3hZzMB17Z8_seg027_ምንም_hamer_motion,169,169,25.0,False,0.0,12,1-9 167-169,2,1-2,0,,169,101,True,338,0.1238,0.0255
+U3hZzMB17Z8_seg028_አልሁን_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,,True,142,0.1091,0.023
+U3hZzMB17Z8_seg029_ቁጥር_hamer_motion,87,87,25.0,False,0.0,0,,0,,19,,87,,True,174,0.0905,0.0184
+U3hZzMB17Z8_seg030_ነርስ_hamer_motion,86,86,25.0,False,0.0,0,,0,,1,,86,,True,172,0.0896,0.0186
+aoiNumzoIVI_seg001_ጉዳት_hamer_motion,67,67,25.0,False,0.0,3,1-2 67-67,3,1-2 67-67,2,1-2,67,,True,130,0.1195,0.0257
+aoiNumzoIVI_seg002_ዳንስ_hamer_motion,95,95,25.0,False,0.0,0,,0,,0,,95,,True,190,0.1931,0.0384
+aoiNumzoIVI_seg003_አደገኛ_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,,True,142,0.1171,0.0238
+aoiNumzoIVI_seg004_አደገኛ_hamer_motion,18,18,25.0,False,0.0,0,,2,17-18,1,,18,,True,36,0.0883,0.0297
+aoiNumzoIVI_seg005_ጥቁር_hamer_motion,182,182,25.0,False,0.0,0,,1,182-182,17,,182,109,True,364,0.1313,0.0271
+aoiNumzoIVI_seg006_ሴት_ልጅ_hamer_motion,59,59,25.0,False,0.0,0,,2,1-2,0,,59,,True,118,0.1289,0.0298
+aoiNumzoIVI_seg007_ንጋት_hamer_motion,65,65,25.0,False,0.0,5,1-1 62-65,0,,5,,65,,True,130,0.1132,0.0211
+aoiNumzoIVI_seg008_ቀን_hamer_motion,89,89,25.0,False,0.0,1,89-89,1,89-89,0,,89,,True,178,0.1077,0.0214
+aoiNumzoIVI_seg009_መስማትና_ማየት_hamer_motion,81,81,25.0,False,0.0,4,78-81,0,,0,,81,,True,162,0.0666,0.0138
+aoiNumzoIVI_seg010_መስማት_የተሳነው_hamer_motion,67,67,25.0,False,0.0,3,1-3,0,,0,,67,,True,134,0.1426,0.0297
+aoiNumzoIVI_seg011_ታህሳስ_hamer_motion,50,50,25.0,False,0.0,10,1-2 43-50,0,,1,,50,,True,100,0.0815,0.016
+aoiNumzoIVI_seg012_መወሰን_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,9 47,True,158,0.1249,0.0263
+aoiNumzoIVI_seg013_መግለጫ_hamer_motion,111,111,25.0,False,0.0,0,,0,,0,,111,,True,222,0.115,0.0227
+aoiNumzoIVI_seg014_ለኣላማ_መሰዋት_hamer_motion,81,81,25.0,False,0.0,0,,3,1-3,0,,81,72,True,162,0.099,0.0219
+aoiNumzoIVI_seg015_ጥልቀተ_hamer_motion,75,75,25.0,False,0.0,5,1-2 73-75,0,,11,,75,,True,150,0.0932,0.0195
+aoiNumzoIVI_seg016_አጋዘን_hamer_motion,29,29,25.0,False,0.0,1,1-1,1,1-1,0,,29,,True,58,0.0859,0.0181
+aoiNumzoIVI_seg017_አጋዘን_hamer_motion,62,62,25.0,False,0.0,0,,0,,1,,62,,True,124,0.1483,0.0294
+aoiNumzoIVI_seg018_ተከላካይ_hamer_motion,103,103,25.0,False,0.0,1,103-103,1,103-103,0,,103,,True,206,0.166,0.0325
+aoiNumzoIVI_seg019_ዲግሪ_hamer_motion,94,94,25.0,False,0.0,2,93-94,0,,1,,94,,True,188,0.1635,0.0329
+aoiNumzoIVI_seg020_ልዑክ_hamer_motion,73,73,25.0,False,0.0,3,1-3,3,1-3,0,,73,69,True,146,0.1925,0.0385
+aoiNumzoIVI_seg021_ማጥፋት_hamer_motion,53,53,25.0,False,0.0,0,,0,,0,,53,,True,106,0.1544,0.0376
+aoiNumzoIVI_seg022_ጣፋጭ_hamer_motion,67,67,25.0,False,0.0,6,62-67,0,,0,,67,,True,134,0.0688,0.0146
+aoiNumzoIVI_seg023_ዲሞክራሲ_hamer_motion,75,75,25.0,False,0.0,5,71-75,2,74-75,0,,75,6,True,150,0.1198,0.0237
+aoiNumzoIVI_seg024_የጥርስ_ሐኪም_hamer_motion,85,85,25.0,False,0.0,26,14-39,0,,0,16-39,85,81,True,146,0.1116,0.0217
+aoiNumzoIVI_seg025_ምክትል_hamer_motion,95,95,25.0,False,0.0,0,,0,,0,,95,,True,190,0.1145,0.0237
+aoiNumzoIVI_seg026_የሚገባቸው_hamer_motion,137,137,25.0,False,0.0,1,137-137,1,137-137,0,,137,86,True,274,0.1281,0.0261
+aoiNumzoIVI_seg027_ልማት_hamer_motion,85,85,25.0,False,0.0,1,1-1,1,1-1,0,,85,,True,170,0.1029,0.0203
+aoiNumzoIVI_seg028_ማዳበር_hamer_motion,92,92,25.0,False,0.0,0,,1,1-1,1,,92,,True,184,0.1227,0.0265
+aoiNumzoIVI_seg029_ዲያቢሎስ_hamer_motion,95,95,25.0,False,0.0,0,,0,,0,,95,14 87,True,190,0.1143,0.0236
+aoiNumzoIVI_seg030_ምርመራ_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,,True,134,0.1166,0.0224
+aoiNumzoIVI_seg031_የሽንት_ጨርቀ_hamer_motion,31,31,25.0,False,0.0,2,30-31,0,,0,,31,,True,62,0.1335,0.0284
+aoiNumzoIVI_seg032_የሽንት_ጨርቅ_hamer_motion,50,50,25.0,False,0.0,1,50-50,0,,1,,50,,True,100,0.1222,0.0255
+aoiNumzoIVI_seg033_መዝገበ_ቃላት_ከ_hamer_motion,65,65,25.0,False,0.0,0,,2,64-65,0,,65,,True,130,0.1093,0.021
+aoiNumzoIVI_seg034_ሞቷል_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,,True,158,0.1302,0.0264
+aoiNumzoIVI_seg035_የተለየ_hamer_motion,61,61,25.0,False,0.0,0,,0,,0,,61,,True,122,0.1474,0.031
+aoiNumzoIVI_seg036_መቆፈር_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.1489,0.0308
+aoiNumzoIVI_seg037_ከጭብጥ_hamer_motion,77,77,25.0,False,0.0,0,,0,,0,,77,12,True,154,0.1546,0.0314
+aoiNumzoIVI_seg038_እራት_hamer_motion,61,61,25.0,False,0.0,6,1-6,0,,0,,61,,True,122,0.1385,0.0287
+aoiNumzoIVI_seg039_ዲፕለጆ_hamer_motion,96,96,25.0,False,0.0,1,1-1,4,93-96,1,,96,,True,192,0.1887,0.0379
+aoiNumzoIVI_seg040_አቅጣጫዎች_hamer_motion,83,83,25.0,False,0.0,5,79-83,0,,0,,83,,True,166,0.1547,0.0349
+aoiNumzoIVI_seg041_በቀጥታ_hamer_motion,69,69,25.0,False,0.0,8,62-69,2,68-69,0,,69,,True,138,0.1354,0.0301
+aoiNumzoIVI_seg042_ዳይሬክተር_hamer_motion,73,73,25.0,False,0.0,0,,1,73-73,0,,73,,True,146,0.1067,0.0241
+aoiNumzoIVI_seg043_ቆሻሻ_hamer_motion,79,79,25.0,False,0.0,0,,3,77-79,0,,79,,True,158,0.1618,0.0317
+aoiNumzoIVI_seg044_አልስማማም_hamer_motion,92,92,25.0,False,0.0,35,1-10 47-71,0,,1,,92,,True,184,0.1202,0.0244
+aoiNumzoIVI_seg045_ተወው_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,,True,134,0.136,0.0279
+aoiNumzoIVI_seg046_ደቀ_መዝሙር_hamer_motion,101,101,25.0,False,0.0,1,101-101,0,,0,,101,,True,202,0.1233,0.0242
+aoiNumzoIVI_seg047_ተግሣጽ_hamer_motion,82,82,25.0,False,0.0,3,80-82,4,79-82,1,,82,,True,164,0.073,0.0164
+aoiNumzoIVI_seg048_አለያይ_hamer_motion,71,71,25.0,False,0.0,2,1-2,0,,0,,71,,True,142,0.1418,0.0304
+aoiNumzoIVI_seg049_መድልዎ_hamer_motion,65,65,25.0,False,0.0,13,1-10 63-65,1,1-1,0,,65,,True,130,0.117,0.024
+aoiNumzoIVI_seg050_ተወያዩ_hamer_motion,63,63,25.0,False,0.0,0,,0,,0,,63,,True,126,0.1535,0.0307
+aoiNumzoIVI_seg051_በሸታ_hamer_motion,71,71,25.0,False,0.0,1,1-1,3,1-3,0,,71,,True,142,0.1109,0.0227
+aoiNumzoIVI_seg052_ኣስጠላ_hamer_motion,57,57,25.0,False,0.0,0,,0,,0,,57,,True,114,0.0807,0.0169
+aoiNumzoIVI_seg053_ማሰራጨት_hamer_motion,93,93,25.0,False,0.0,0,,4,1-1 91-93,0,,93,,True,186,0.2114,0.0431
+aoiNumzoIVI_seg054_ረብሻ_hamer_motion,68,68,25.0,False,0.0,0,,1,1-1,1,1-1,68,9,True,135,0.1701,0.0341
+aoiNumzoIVI_seg055_ረብሻ_hamer_motion,83,83,25.0,False,0.0,0,,1,83-83,0,,83,,True,166,0.1921,0.0403
+aoiNumzoIVI_seg056_ማካፈል_hamer_motion,79,79,25.0,False,0.0,2,78-79,2,78-79,0,,79,9,True,158,0.1222,0.0232
+aoiNumzoIVI_seg057_ፍቺ_hamer_motion,235,235,25.0,False,0.0,0,,0,,0,,235,82 154,True,470,0.1184,0.0252
+aoiNumzoIVI_seg058_ሐኪም_hamer_motion,93,93,25.0,False,0.0,1,93-93,0,,0,,93,,True,186,0.1043,0.0201
+aoiNumzoIVI_seg059_ዶክትሬት_hamer_motion,97,97,25.0,False,0.0,5,1-2 95-97,0,,0,,97,,True,194,0.1257,0.0261
+aoiNumzoIVI_seg060_ሐኪም_hamer_motion,80,80,25.0,False,0.0,0,,0,,1,,80,69,True,160,0.0944,0.0179
+aoiNumzoIVI_seg061_ውሻ_hamer_motion,105,105,25.0,False,0.0,5,101-105,0,,0,,105,,True,210,0.1275,0.0257
+aoiNumzoIVI_seg062_ዶላር_hamer_motion,93,93,25.0,False,0.0,0,,0,,0,,93,,True,186,0.0547,0.0109
+aoiNumzoIVI_seg063_አህያ_hamer_motion,97,97,25.0,False,0.0,0,,0,,0,,97,,True,194,0.1885,0.0377
+aoiNumzoIVI_seg064_በር_hamer_motion,72,72,25.0,False,0.0,3,1-3,0,,1,,72,68,True,144,0.1057,0.0217
+aoiNumzoIVI_seg065_ጥርጣሬ_hamer_motion,95,95,25.0,False,0.0,0,,0,,0,,95,,True,190,0.1194,0.0242
+aoiNumzoIVI_seg066_ርግብ_hamer_motion,91,91,25.0,False,0.0,0,,1,1-1,0,,91,8 13 78 83,True,182,0.0742,0.0155
+aoiNumzoIVI_seg067_ታተ_hamer_motion,44,44,25.0,False,0.0,0,,0,,1,,44,,True,88,0.1388,0.0315
+aoiNumzoIVI_seg068_ድራማ_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.1432,0.0318
+aoiNumzoIVI_seg069_መሳቢያ_hamer_motion,133,133,25.0,False,0.0,0,,0,,0,,133,69,True,266,0.1013,0.0221
+aoiNumzoIVI_seg070_ህልም_hamer_motion,101,101,25.0,False,0.0,0,,0,,0,,101,,True,202,0.103,0.0218
+aoiNumzoIVI_seg071_አለባበስ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.1156,0.0242
+aoiNumzoIVI_seg072_አልኮል_hamer_motion,75,75,25.0,False,0.0,0,,1,1-1,0,,75,,True,150,0.1462,0.0321
+aoiNumzoIVI_seg073_መጠጥ_hamer_motion,65,65,25.0,False,0.0,11,1-10 65-65,3,63-65,0,,65,,True,130,0.1442,0.0295
+aoiNumzoIVI_seg074_ነጠብጣብ_hamer_motion,99,99,25.0,False,0.0,1,1-1,1,1-1,0,,99,,True,198,0.1374,0.0272
+aoiNumzoIVI_seg075_መንዳት_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,,True,162,0.0981,0.0192
+aoiNumzoIVI_seg076_መንዳተ_hamer_motion,68,68,25.0,False,0.0,0,,0,,1,,68,,True,136,0.1126,0.0248
+aoiNumzoIVI_seg077_ከበሮ_hamer_motion,81,81,25.0,False,0.0,1,81-81,2,80-81,0,,81,10 71,True,162,0.1361,0.0287
+aoiNumzoIVI_seg078_ሰካርም_hamer_motion,78,78,25.0,False,0.0,0,,1,78-78,1,,78,,True,156,0.209,0.0434
+aoiNumzoIVI_seg079_ደረቀ_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,,True,158,0.1479,0.0304
+aoiNumzoIVI_seg080_ለቧራ_hamer_motion,93,93,25.0,False,0.0,1,93-93,0,,0,,93,,True,186,0.1278,0.026
+dKmuuzSrggk_seg001_ማሽን_hamer_motion,74,74,25.0,False,0.0,3,72-74,0,,1,,74,8,True,148,0.111,0.0212
+dKmuuzSrggk_seg002_አብድ_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,,True,134,0.1625,0.0319
+dKmuuzSrggk_seg003_ማርያም_hamer_motion,105,105,25.0,False,0.0,46,23-36 41-53 67-85,0,,0,67-85,105,100,True,191,0.1218,0.0243
+dKmuuzSrggk_seg004_መጽሔት_hamer_motion,49,49,25.0,False,0.0,8,1-1 43-49,0,,0,,49,,True,98,0.1151,0.0235
+dKmuuzSrggk_seg005_ተል_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.1415,0.0282
+dKmuuzSrggk_seg006_በቆሎ_hamer_motion,79,79,25.0,False,0.0,5,1-5,0,,0,,79,,True,158,0.1101,0.0214
+dKmuuzSrggk_seg007_አከናውን_hamer_motion,77,77,25.0,False,0.0,0,,0,,0,,77,,True,154,0.0755,0.0168
+dKmuuzSrggk_seg008_ወባ_hamer_motion,92,92,25.0,False,0.0,0,,0,,1,,92,,True,184,0.1245,0.026
+dKmuuzSrggk_seg009_ወንድ_hamer_motion,62,62,25.0,False,0.0,4,59-62,1,1-1,1,,62,,True,124,0.1482,0.0316
+dKmuuzSrggk_seg010_ወንድ_hamer_motion,63,63,25.0,False,0.0,4,60-63,0,,0,,63,,True,126,0.1476,0.0301
+dKmuuzSrggk_seg011_አደራጅ_hamer_motion,62,62,25.0,False,0.0,0,,6,1-6,1,,62,11 55,True,124,0.1221,0.0249
+dKmuuzSrggk_seg012_ሥራ_አስኪያጅ_hamer_motion,69,69,25.0,False,0.0,1,1-1,2,1-1 69-69,0,,69,,True,138,0.1111,0.0253
+dKmuuzSrggk_seg013_ማንን_hamer_motion,87,87,25.0,False,0.0,5,83-87,0,,0,,87,,True,174,0.1575,0.0297
+dKmuuzSrggk_seg014_ሰው_hamer_motion,63,63,25.0,False,0.0,1,63-63,2,62-63,0,,63,,True,126,0.1779,0.0373
+dKmuuzSrggk_seg015_ብዙ_hamer_motion,71,71,25.0,False,0.0,6,1-6,0,,0,,71,11,True,142,0.1594,0.0311
+dKmuuzSrggk_seg016_ካርታ_hamer_motion,65,65,25.0,False,0.0,1,1-1,1,1-1,0,,65,,True,130,0.1584,0.0352
+dKmuuzSrggk_seg017_ምልክት_hamer_motion,79,79,25.0,False,0.0,0,,2,78-79,5,,79,,True,158,0.1716,0.0336
+dKmuuzSrggk_seg018_ገበያ_hamer_motion,98,98,25.0,False,0.0,5,1-1 95-98,1,1-1,1,,98,,True,196,0.126,0.0264
+dKmuuzSrggk_seg019_ጋብቻ_hamer_motion,84,84,25.0,False,0.0,1,84-84,1,84-84,1,,84,9 14 66,True,168,0.1008,0.0189
+dKmuuzSrggk_seg020_ሂሳብ_hamer_motion,93,93,25.0,False,0.0,5,89-93,8,86-93,0,,93,80,True,186,0.1259,0.0271
+dKmuuzSrggk_seg021_ፍራሸ_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,,True,162,0.1055,0.0224
+dKmuuzSrggk_seg022_ምን_hamer_motion,62,62,25.0,False,0.0,0,,1,62-62,1,,62,,True,124,0.1527,0.0312
+dKmuuzSrggk_seg023_መለካት_hamer_motion,89,89,25.0,False,0.0,0,,0,,0,,89,,True,178,0.1254,0.0249
+dKmuuzSrggk_seg024_ስጋ_hamer_motion,99,99,25.0,False,0.0,0,,0,,0,,99,9 84,True,198,0.1191,0.0241
+dKmuuzSrggk_seg025_ሜካኒከ_hamer_motion,101,101,25.0,False,0.0,0,,0,,0,,101,,True,202,0.1209,0.0234
+dKmuuzSrggk_seg026_ስብሰባ_hamer_motion,177,177,25.0,False,0.0,0,,0,,0,,177,85,True,354,0.1094,0.0231
+dKmuuzSrggk_seg027_መገናኘት_hamer_motion,83,83,25.0,False,0.0,10,1-2 76-83,0,,0,,83,10 65,True,166,0.1484,0.0291
+dKmuuzSrggk_seg028_አባል_hamer_motion,63,63,25.0,False,0.0,8,1-8,0,,0,,63,,True,126,0.1404,0.0281
+dKmuuzSrggk_seg029_ማህደረ_ትውስታ_hamer_motion,71,71,25.0,False,0.0,2,1-1 71-71,0,,0,,71,,True,142,0.153,0.0331
+dKmuuzSrggk_seg030_አኔ_hamer_motion,73,73,25.0,False,0.0,0,,0,,0,,73,,True,146,0.1224,0.0243
+dKmuuzSrggk_seg031_የወር_አበባ_ነ_hamer_motion,81,81,25.0,False,0.0,3,1-3,0,,18,,81,,True,162,0.1061,0.0206
+dKmuuzSrggk_seg032_መልእከት_hamer_motion,95,95,25.0,False,0.0,0,,0,,0,,95,,True,190,0.1157,0.0245
+dKmuuzSrggk_seg033_ብረት_hamer_motion,84,84,25.0,False,0.0,5,1-5,0,,1,,84,,True,168,0.1423,0.0285
+dKmuuzSrggk_seg034_ዘዴ_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1259,0.0248
+dKmuuzSrggk_seg035_ሜትር_hamer_motion,74,74,25.0,False,0.0,4,71-74,5,1-5,1,,74,8,True,148,0.1312,0.0236
+dKmuuzSrggk_seg036_ማዕከላዊ_ቦታ_hamer_motion,67,67,25.0,False,0.0,1,67-67,0,,0,,67,,True,134,0.1743,0.0372
+dKmuuzSrggk_seg037_ወተት_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,12,True,166,0.1192,0.0228
+dKmuuzSrggk_seg038_ወፍጮ_hamer_motion,85,85,25.0,False,0.0,1,85-85,0,,0,,85,8 13 32 41 51,True,170,0.1228,0.0247
+dKmuuzSrggk_seg039_ስጋ_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.1472,0.0293
+dKmuuzSrggk_seg040_የእኔ_hamer_motion,64,64,25.0,False,0.0,1,64-64,0,,1,,64,,True,128,0.1146,0.0242
+dKmuuzSrggk_seg041_ሚሂባስ_hamer_motion,64,64,25.0,False,0.0,0,,0,,1,,64,,True,128,0.1243,0.0262
+dKmuuzSrggk_seg042_ደቂቃ_hamer_motion,87,87,25.0,False,0.0,5,1-3 86-87,0,,0,,87,,True,174,0.1333,0.0279
+dKmuuzSrggk_seg043_ተአምር_hamer_motion,61,61,25.0,False,0.0,6,56-61,5,57-61,19,,61,,True,122,0.1069,0.024
+dKmuuzSrggk_seg044_መስታወተ_hamer_motion,84,84,25.0,False,0.0,0,,1,1-1,1,,84,,True,168,0.1199,0.0266
+dKmuuzSrggk_seg045_የፅንስ_መጨንገፍ_hamer_motion,83,83,25.0,False,0.0,2,1-2,1,1-1,0,,83,,True,166,0.1387,0.029
+dKmuuzSrggk_seg046_ተንኮል_hamer_motion,68,68,25.0,False,0.0,5,1-3 67-68,3,1-1 67-68,1,,68,,True,136,0.0965,0.0213
+dKmuuzSrggk_seg047_ስህተተ_hamer_motion,61,61,25.0,False,0.0,0,,1,61-61,0,,61,,True,122,0.1109,0.0227
+dKmuuzSrggk_seg048_ኣቶ_hamer_motion,79,79,25.0,False,0.0,1,79-79,1,79-79,0,,79,,True,158,0.1693,0.0347
+dKmuuzSrggk_seg049_ማሾፍ_hamer_motion,68,68,25.0,False,0.0,0,,0,,1,,68,,True,136,0.1154,0.0254
+dKmuuzSrggk_seg050_ዘመናዊ_hamer_motion,69,69,25.0,False,0.0,1,69-69,1,69-69,0,,69,,True,138,0.1231,0.0254
+dKmuuzSrggk_seg051_ሰኛ_hamer_motion,60,60,25.0,False,0.0,10,1-10,0,,1,,60,,True,120,0.0837,0.0165
+dKmuuzSrggk_seg052_ገንዘብ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.134,0.0263
+dKmuuzSrggk_seg053_ጦጣ_hamer_motion,77,77,25.0,False,0.0,0,,0,,0,,77,8,True,154,0.1355,0.0266
+dKmuuzSrggk_seg054_ወር_hamer_motion,65,65,25.0,False,0.0,0,,0,,0,,65,,True,130,0.0746,0.0163
+dKmuuzSrggk_seg055_ጨረቃ_hamer_motion,61,61,25.0,False,0.0,1,1-1,1,61-61,0,,61,,True,122,0.1277,0.0254
+dKmuuzSrggk_seg056_መወልወያ_hamer_motion,87,87,25.0,False,0.0,3,1-3,4,84-87,0,,87,,True,174,0.1263,0.0269
+dKmuuzSrggk_seg057_ተጨማሪ_hamer_motion,92,92,25.0,False,0.0,1,92-92,1,92-92,1,,92,,True,184,0.1404,0.0289
+dKmuuzSrggk_seg058_ጠዋት_hamer_motion,69,69,25.0,False,0.0,1,69-69,1,69-69,0,,69,,True,138,0.1073,0.0223
+dKmuuzSrggk_seg059_ኣርማታ_hamer_motion,85,85,25.0,False,0.0,2,1-1 85-85,0,,0,,85,,True,170,0.1458,0.0294
+dKmuuzSrggk_seg060_መስጊድ_hamer_motion,90,90,25.0,False,0.0,5,1-5,0,,1,,90,,True,180,0.189,0.0383
+dKmuuzSrggk_seg061_እናት_hamer_motion,89,89,25.0,False,0.0,0,,0,,0,,89,,True,178,0.1326,0.0257
+dKmuuzSrggk_seg062_ሞተርሳይክል_hamer_motion,63,63,25.0,False,0.0,0,,1,63-63,0,,63,,True,126,0.0907,0.0195
+dKmuuzSrggk_seg063_ኣይጥ_hamer_motion,157,157,25.0,False,0.0,1,157-157,0,,0,,157,71,True,314,0.1187,0.0249
+dKmuuzSrggk_seg064_ለፍ_hamer_motion,40,40,25.0,False,0.0,5,1-3 39-40,0,,1,,40,,True,80,0.0597,0.0133
+dKmuuzSrggk_seg065_አንቀሳቅስ_hamer_motion,77,77,25.0,False,0.0,0,,0,,0,,77,,True,154,0.1254,0.0246
+dKmuuzSrggk_seg066_ፊልም_hamer_motion,77,77,25.0,False,0.0,0,,3,1-3,0,,77,,True,154,0.1148,0.0227
+dKmuuzSrggk_seg067_ማባዛት_hamer_motion,97,97,25.0,False,0.0,0,,0,,0,,97,12,True,194,0.0488,0.01
+dKmuuzSrggk_seg068_ነፍስ_ግድያ_hamer_motion,93,93,25.0,False,0.0,1,93-93,1,93-93,12,93-93,93,,True,184,0.1246,0.0276
+dKmuuzSrggk_seg069_ሙዚቃ_hamer_motion,84,84,25.0,False,0.0,1,1-1,1,1-1,3,1-1,84,,True,166,0.1056,0.0222
+dKmuuzSrggk_seg070_ሙስሊም_hamer_motion,74,74,25.0,False,0.0,0,,0,,1,,74,,True,148,0.1047,0.0226
+dKmuuzSrggk_seg071_እኔ_ራሴ_hamer_motion,82,82,25.0,False,0.0,0,,0,,1,,82,,True,164,0.1651,0.0338
+dKmuuzSrggk_seg072_ራሴ_hamer_motion,73,73,25.0,False,0.0,17,1-17,0,,0,,73,,True,146,0.1423,0.029
+fgmlI1R8s7s_seg001_ሐይቅ_hamer_motion,87,87,25.0,False,0.0,1,87-87,0,,0,,87,,True,174,0.127,0.0252
+fgmlI1R8s7s_seg002_መብራት_hamer_motion,82,82,25.0,False,0.0,0,,2,81-82,1,,82,,True,164,0.1036,0.0215
+fgmlI1R8s7s_seg003_ባለንብረት_hamer_motion,73,73,25.0,False,0.0,0,,0,,0,,73,,True,146,0.1187,0.025
+fgmlI1R8s7s_seg004_መሬት_hamer_motion,69,69,25.0,False,0.0,1,69-69,0,,0,,69,,True,138,0.1163,0.0258
+fgmlI1R8s7s_seg005_ቋንቋ_hamer_motion,55,55,25.0,False,0.0,7,49-55,0,,0,,55,,True,110,0.0915,0.0185
+fgmlI1R8s7s_seg006_ላፕቶፕ_hamer_motion,86,86,25.0,False,0.0,3,1-2 86-86,0,,1,,86,81,True,172,0.1159,0.0252
+fgmlI1R8s7s_seg007_ትልቅ_hamer_motion,62,62,25.0,False,0.0,17,1-9 55-62,5,1-4 62-62,1,,62,,True,124,0.1293,0.027
+fgmlI1R8s7s_seg008_መጨረሻ_hamer_motion,150,150,25.0,False,0.0,1,1-1,0,,1,,150,85,True,300,0.1222,0.0249
+fgmlI1R8s7s_seg009_መሳቅ_hamer_motion,77,77,25.0,False,0.0,0,,0,,0,,77,,True,154,0.1385,0.0288
+fgmlI1R8s7s_seg010_ልብስ_hamer_motion,65,65,25.0,False,0.0,0,,3,63-65,0,,65,,True,130,0.1129,0.0236
+fgmlI1R8s7s_seg011_ሰነፍ_hamer_motion,77,77,25.0,False,0.0,0,,0,,0,,77,,True,154,0.0697,0.0138
+fgmlI1R8s7s_seg012_ቀጠል_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1229,0.0252
+fgmlI1R8s7s_seg013_ውጣ_hamer_motion,147,147,25.0,False,0.0,5,1-1 144-147,1,147-147,0,,147,67,True,294,0.1133,0.0235
+fgmlI1R8s7s_seg014_ትምርታዊ_መግለጫ_hamer_motion,70,70,25.0,False,0.0,7,1-7,0,,1,,70,,True,140,0.121,0.0279
+fgmlI1R8s7s_seg015_ግራ_hamer_motion,88,88,25.0,False,0.0,1,1-1,1,1-1,1,,88,12,True,176,0.1015,0.0202
+fgmlI1R8s7s_seg016_አግር_hamer_motion,85,85,25.0,False,0.0,1,1-1,0,,0,,85,,True,170,0.0849,0.0168
+fgmlI1R8s7s_seg017_ሎሚ_hamer_motion,99,99,25.0,False,0.0,10,1-5 95-99,0,,0,,99,,True,198,0.1284,0.0253
+fgmlI1R8s7s_seg018_አበደረ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.1277,0.0264
+fgmlI1R8s7s_seg019_ርዝመተ_hamer_motion,77,77,25.0,False,0.0,1,77-77,0,,0,,77,,True,154,0.1296,0.0259
+fgmlI1R8s7s_seg020_ገብር_hamer_motion,63,63,25.0,False,0.0,8,1-8,0,,0,,63,,True,126,0.1479,0.0293
+fgmlI1R8s7s_seg021_ፃብር_hamer_motion,20,20,25.0,False,0.0,0,,0,,1,,20,,True,40,0.1296,0.027
+fgmlI1R8s7s_seg022_ያነበ_hamer_motion(1),83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.0804,0.0152
+fgmlI1R8s7s_seg022_ያነበ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.0804,0.0152
+fgmlI1R8s7s_seg023_ደብዳቤ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,26,True,166,0.156,0.0314
+fgmlI1R8s7s_seg024_ሰላጣ_hamer_motion,97,97,25.0,False,0.0,0,,0,,0,,97,11,True,194,0.1051,0.0223
+fgmlI1R8s7s_seg025_ቤተ_መፃህፍት_hamer_motion,121,121,25.0,False,0.0,1,121-121,0,,0,,121,69,True,242,0.1107,0.0245
+fgmlI1R8s7s_seg026_ውሸት_hamer_motion,61,61,25.0,False,0.0,0,,1,1-1,0,,61,,True,122,0.1573,0.0319
+fgmlI1R8s7s_seg027_ሕይወት_hamer_motion,27,27,25.0,False,0.0,0,,0,,0,,27,,True,54,0.1611,0.0328
+fgmlI1R8s7s_seg028_ሕይወት_hamer_motion,65,65,25.0,False,0.0,1,65-65,0,,0,,65,,True,130,0.0616,0.0124
+fgmlI1R8s7s_seg029_ብሩህ_hamer_motion,70,70,25.0,False,0.0,0,,0,,1,,70,,True,140,0.1179,0.0237
+fgmlI1R8s7s_seg030_መብረቅ_hamer_motion,51,51,25.0,False,0.0,0,,6,46-51,0,,51,,True,102,0.1781,0.0357
+fgmlI1R8s7s_seg031_ቀላል_hamer_motion,73,73,25.0,False,0.0,5,69-73,6,68-73,0,,73,,True,146,0.1327,0.0259
+fgmlI1R8s7s_seg032_አንደመውደደ_hamer_motion,97,97,25.0,False,0.0,5,93-97,0,,0,,97,,True,194,0.0905,0.0211
+fgmlI1R8s7s_seg033_ገደብ_hamer_motion,79,79,25.0,False,0.0,1,79-79,1,79-79,0,,79,11,True,158,0.0606,0.0134
+fgmlI1R8s7s_seg034_አንበሳ_hamer_motion,87,87,25.0,False,0.0,0,,0,,5,,87,,True,174,0.1388,0.0284
+fgmlI1R8s7s_seg035_ከንፍር_ማንበብ_hamer_motion,65,65,25.0,False,0.0,0,,0,,0,,65,,True,130,0.0946,0.0192
+fgmlI1R8s7s_seg036_ከንፈሮች_hamer_motion,79,79,25.0,False,0.0,1,1-1,1,1-1,0,,79,,True,158,0.1423,0.0286
+fgmlI1R8s7s_seg037_ፈጭ_ገንፎ_hamer_motion,81,81,25.0,False,0.0,6,76-81,0,,0,,81,,True,162,0.1692,0.0339
+fgmlI1R8s7s_seg038_አዳምጥ_hamer_motion,83,83,25.0,False,0.0,1,1-1,0,,0,,83,,True,166,0.0972,0.0187
+fgmlI1R8s7s_seg039_ዝርዝር_hamer_motion,83,83,25.0,False,0.0,1,83-83,0,,0,,83,,True,166,0.1183,0.0258
+fgmlI1R8s7s_seg040_ሊትር_hamer_motion,80,80,25.0,False,0.0,0,,0,,1,,80,,True,160,0.1171,0.0236
+fgmlI1R8s7s_seg041_ትንሸ_hamer_motion,61,61,25.0,False,0.0,0,,2,60-61,0,,61,,True,122,0.1429,0.0279
+fgmlI1R8s7s_seg042_ጉበት_hamer_motion,87,87,25.0,False,0.0,3,85-87,0,,0,,87,,True,174,0.1023,0.0209
+fgmlI1R8s7s_seg043_ቀበሌ_hamer_motion,87,87,25.0,False,0.0,3,85-87,0,,0,,87,,True,174,0.1111,0.0222
+fgmlI1R8s7s_seg044_መቆለፊያ_hamer_motion,182,182,25.0,False,0.0,0,,0,,1,,182,92 177,True,364,0.1029,0.0209
+fgmlI1R8s7s_seg045_ብቸኛ_hamer_motion,66,66,25.0,False,0.0,1,66-66,10,1-6 63-66,1,,66,,True,132,0.086,0.0188
+fgmlI1R8s7s_seg046_ድሮ_hamer_motion,65,65,25.0,False,0.0,0,,0,,0,,65,,True,130,0.1907,0.0402
+fgmlI1R8s7s_seg047_ረጅም_hamer_motion,86,86,25.0,False,0.0,0,,0,,1,,86,80,True,172,0.12,0.024
+fgmlI1R8s7s_seg048_መመሳሰል_hamer_motion,73,73,25.0,False,0.0,2,1-2,0,,0,,73,,True,146,0.1042,0.0217
+fgmlI1R8s7s_seg049_አይታ_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,,True,158,0.071,0.0155
+fgmlI1R8s7s_seg050_ጌታ_hamer_motion,78,78,25.0,False,0.0,1,78-78,0,,1,,78,,True,156,0.1737,0.0353
+fgmlI1R8s7s_seg051_ጮክ_ብሎ_hamer_motion,81,81,25.0,False,0.0,5,1-5,1,1-1,0,,81,,True,162,0.1245,0.0268
+fgmlI1R8s7s_seg052_ፍቅር_hamer_motion,77,77,25.0,False,0.0,0,,0,,0,,77,,True,154,0.065,0.0136
+fgmlI1R8s7s_seg053_ምሳ_hamer_motion,93,93,25.0,False,0.0,19,31-44 89-93,0,,0,,93,,True,186,0.1474,0.0304
+i5GRs-jBUVQ_seg001_ተረፈ_hamer_motion,89,89,25.0,False,0.0,0,,0,,0,,89,,True,178,0.0711,0.0152
+i5GRs-jBUVQ_seg002_መከፋት_hamer_motion,135,135,25.0,False,0.0,4,1-3 135-135,1,135-135,0,,135,75,True,270,0.094,0.0198
+i5GRs-jBUVQ_seg003_ቀዱስ_hamer_motion,71,71,25.0,False,0.0,9,1-4 67-71,0,,0,,71,,True,142,0.0927,0.0194
+i5GRs-jBUVQ_seg004_ደመወዝ_hamer_motion,93,93,25.0,False,0.0,4,90-93,0,,0,,93,,True,186,0.0801,0.0153
+i5GRs-jBUVQ_seg005_ምራቀ_hamer_motion,88,88,25.0,False,0.0,15,1-1 58-70 88-88,2,1-2,1,,88,,True,176,0.2125,0.0435
+i5GRs-jBUVQ_seg006_ጨው_hamer_motion,99,99,25.0,False,0.0,0,,0,,5,,99,11,True,198,0.2486,0.05
+i5GRs-jBUVQ_seg007_ሳምቡሳ_hamer_motion,85,85,25.0,False,0.0,4,82-85,2,84-85,0,,85,,True,170,0.1193,0.0238
+i5GRs-jBUVQ_seg008_ስጎ_hamer_motion,153,153,25.0,False,0.0,4,150-153,5,1-1 150-153,0,,153,73,True,306,0.0576,0.0117
+i5GRs-jBUVQ_seg009_ቁጠባዎች_hamer_motion,66,66,25.0,False,0.0,1,1-1,0,,1,,66,,True,132,0.1156,0.0236
+i5GRs-jBUVQ_seg010_ቁጠባዎች_hamer_motion,99,99,25.0,False,0.0,0,,0,,0,,99,,True,198,0.0724,0.0146
+i5GRs-jBUVQ_seg011_ተሰሚነት_hamer_motion,73,73,25.0,False,0.0,2,1-2,3,71-73,0,,73,,True,146,0.1165,0.0238
+i5GRs-jBUVQ_seg012_ጉበት_hamer_motion,82,82,25.0,False,0.0,6,1-6,0,,1,,82,,True,164,0.2017,0.0441
+i5GRs-jBUVQ_seg013_ፈራ_hamer_motion,87,87,25.0,False,0.0,0,,3,85-87,0,,87,,True,174,0.1751,0.0353
+i5GRs-jBUVQ_seg014_ሻርፕ_hamer_motion,60,60,25.0,False,0.0,0,,0,,1,,60,,True,120,0.105,0.0218
+i5GRs-jBUVQ_seg015_መበተን_hamer_motion,64,64,25.0,False,0.0,0,,0,,1,,64,,True,128,0.1533,0.0308
+i5GRs-jBUVQ_seg016_ትምህርት_hamer_motion,83,83,25.0,False,0.0,5,1-1 80-83,1,1-1,0,,83,,True,166,0.1972,0.0411
+i5GRs-jBUVQ_seg017_ባይንስ_hamer_motion,73,73,25.0,False,0.0,3,71-73,4,70-73,0,,73,11,True,146,0.0783,0.0169
+i5GRs-jBUVQ_seg018_መቀስ_hamer_motion,79,79,25.0,False,0.0,3,77-79,0,,0,,79,13,True,158,0.1911,0.0355
+i5GRs-jBUVQ_seg019_ጩኸት_hamer_motion,116,116,25.0,False,0.0,2,1-1 116-116,1,1-1,1,,116,,True,232,0.1099,0.0229
+i5GRs-jBUVQ_seg020_ካቻቢቴ_hamer_motion,93,93,25.0,False,0.0,4,1-1 91-93,0,,0,,93,,True,186,0.1516,0.0302
+i5GRs-jBUVQ_seg021_ባሕር_hamer_motion,94,94,25.0,False,0.0,1,1-1,1,1-1,1,,94,,True,188,0.1501,0.0314
+i5GRs-jBUVQ_seg022_ፍለጋ_hamer_motion,84,84,25.0,False,0.0,8,1-1 78-84,2,1-1 84-84,6,84-84,84,,True,167,0.113,0.0239
+i5GRs-jBUVQ_seg023_ሁለተኛ_ደረጃ_hamer_motion,117,117,25.0,False,0.0,6,112-117,8,1-8,7,,117,,True,234,0.1093,0.0228
+i5GRs-jBUVQ_seg024_ሁለተኛ_ደረጃ_hamer_motion,135,135,25.0,False,0.0,2,134-135,1,135-135,15,,135,,True,270,0.1383,0.0268
+i5GRs-jBUVQ_seg025_ሰከንዶች_hamer_motion,88,88,25.0,False,0.0,0,,0,,1,,88,,True,176,0.115,0.0238
+i5GRs-jBUVQ_seg026_ጸሐፊ_hamer_motion,99,99,25.0,False,0.0,1,99-99,0,,0,,99,,True,198,0.1099,0.0217
+i5GRs-jBUVQ_seg027_ጸሐፊ_hamer_motion,63,63,25.0,False,0.0,11,1-5 58-63,3,1-3,0,,63,,True,126,0.1377,0.0272
+i5GRs-jBUVQ_seg028_ምስጢር_hamer_motion,76,76,25.0,False,0.0,0,,0,,1,,76,,True,152,0.1228,0.0263
+i5GRs-jBUVQ_seg029_ዘበኛ_hamer_motion,81,81,25.0,False,0.0,1,1-1,0,,0,,81,,True,162,0.1095,0.0213
+i5GRs-jBUVQ_seg030_ይመስለኛል_hamer_motion,70,70,25.0,False,0.0,0,,0,,1,,70,,True,140,0.1078,0.0245
+i5GRs-jBUVQ_seg031_ተመልከት_hamer_motion,63,63,25.0,False,0.0,23,1-4 31-47 62-63,0,,0,,63,,True,126,0.1049,0.0214
+i5GRs-jBUVQ_seg032_ራስ_ወዳድነት_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.1373,0.0283
+i5GRs-jBUVQ_seg033_ይሽጡ_hamer_motion,69,69,25.0,False,0.0,3,67-69,1,69-69,0,,69,12,True,138,0.1087,0.0207
+i5GRs-jBUVQ_seg034_ላከ_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.1277,0.0256
+i5GRs-jBUVQ_seg035_ከፍተኛ_hamer_motion,71,71,25.0,False,0.0,3,69-71,0,,0,,71,,True,142,0.1508,0.0305
+i5GRs-jBUVQ_seg036_ዓረፍተ_ነገር_hamer_motion,83,83,25.0,False,0.0,9,1-8 83-83,1,83-83,0,,83,,True,166,0.0886,0.0183
+i5GRs-jBUVQ_seg037_ከባድኮስታራ_hamer_motion,115,115,25.0,False,0.0,2,114-115,1,115-115,0,,115,50,True,230,0.1059,0.0228
+i5GRs-jBUVQ_seg038_አገልግሎት_hamer_motion,150,150,25.0,False,0.0,0,,0,,1,,150,75,True,300,0.0862,0.0174
+i5GRs-jBUVQ_seg039_መስፋት_hamer_motion,88,88,25.0,False,0.0,2,87-88,0,,1,,88,,True,176,0.1239,0.0249
+i5GRs-jBUVQ_seg040_ወሲብ_hamer_motion,101,101,25.0,False,0.0,27,1-19 94-101,3,99-101,0,,101,,True,202,0.1635,0.0338
+i5GRs-jBUVQ_seg041_ወሲብ_hamer_motion,67,67,25.0,False,0.0,15,1-5 58-67,1,67-67,0,,67,,True,134,0.1091,0.0229
+i5GRs-jBUVQ_seg042_ፆታወሲብ_hamer_motion,73,73,25.0,False,0.0,7,1-5 72-73,2,72-73,0,,73,,True,146,0.1494,0.0313
+i5GRs-jBUVQ_seg043_ጥላ_hamer_motion,109,109,25.0,False,0.0,0,,6,1-6,0,,109,41 46 100 105,True,218,0.1294,0.0256
+i5GRs-jBUVQ_seg044_እፍረት_hamer_motion,73,73,25.0,False,0.0,0,,0,,19,,73,,True,146,0.1153,0.0239
+i5GRs-jBUVQ_seg045_ሻምኙ_hamer_motion,103,103,25.0,False,0.0,0,,0,,0,,103,,True,206,0.1429,0.0288
+i5GRs-jBUVQ_seg046_ማጋራት_hamer_motion,91,91,25.0,False,0.0,12,80-91,2,90-91,0,,91,13 77,True,182,0.1115,0.0215
+i5GRs-jBUVQ_seg047_ማጋራት_hamer_motion,56,56,25.0,False,0.0,0,,4,1-4,1,,56,,True,112,0.1001,0.0251
+i5GRs-jBUVQ_seg048_ጥፍሮች_hamer_motion,75,75,25.0,False,0.0,1,75-75,3,1-2 75-75,0,,75,,True,150,0.1249,0.0256
+i5GRs-jBUVQ_seg049_መላጨት_hamer_motion,96,96,25.0,False,0.0,0,,0,,1,,96,,True,192,0.1094,0.0225
+i5GRs-jBUVQ_seg050_በጎች_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,,True,158,0.1668,0.0323
+i5GRs-jBUVQ_seg051_መርከብ_hamer_motion,89,89,25.0,False,0.0,1,89-89,1,89-89,0,,89,,True,178,0.1172,0.0224
+i5GRs-jBUVQ_seg052_መርከብ_hamer_motion,97,97,25.0,False,0.0,0,,0,,0,,97,,True,194,0.128,0.0259
+i5GRs-jBUVQ_seg053_ሸሚዝ_hamer_motion,111,111,25.0,False,0.0,4,108-111,0,,0,,111,,True,222,0.0412,0.0086
+i5GRs-jBUVQ_seg054_ተደናግጠዋል_hamer_motion,59,59,25.0,False,0.0,5,55-59,2,1-2,0,,59,,True,118,0.1513,0.031
+i5GRs-jBUVQ_seg055_ጫማዎች_hamer_motion,79,79,25.0,False,0.0,1,79-79,1,79-79,0,,79,,True,158,0.0859,0.0172
+i5GRs-jBUVQ_seg056_መታ_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,,True,134,0.1389,0.0275
+i5GRs-jBUVQ_seg057_ሱቅ_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.0825,0.0162
+i5GRs-jBUVQ_seg058_አጭር_hamer_motion,75,75,25.0,False,0.0,2,1-2,0,,0,,75,,True,150,0.1289,0.0253
+i5GRs-jBUVQ_seg059_አጭር_hamer_motion,37,37,25.0,False,0.0,1,1-1,0,,0,,37,,True,74,0.0846,0.0182
+i5GRs-jBUVQ_seg060_አጭር_hamer_motion,29,29,25.0,False,0.0,2,28-29,0,,0,,29,,True,58,0.1429,0.0289
+i5GRs-jBUVQ_seg061_ትከሻዎች_hamer_motion,111,111,25.0,False,0.0,2,1-1 111-111,0,,0,,111,104,True,222,0.116,0.0232
+i5GRs-jBUVQ_seg062_ቢቻል_hamer_motion,65,65,25.0,False,0.0,0,,0,,0,,65,,True,130,0.0907,0.0217
+i5GRs-jBUVQ_seg063_ጩኸት_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.0986,0.0208
+i5GRs-jBUVQ_seg064_ገላ_መታጠብ_hamer_motion,36,36,25.0,False,0.0,0,,0,,1,,36,,True,72,0.1678,0.0377
+i5GRs-jBUVQ_seg065_ገላ_መታጠብ_hamer_motion,62,62,25.0,False,0.0,0,,0,,1,,62,,True,124,0.1078,0.022
+i5GRs-jBUVQ_seg066_አሳይ_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,,True,162,0.1239,0.0246
+i5GRs-jBUVQ_seg067_ዓይን_አፋር_hamer_motion,75,75,25.0,False,0.0,5,1-3 74-75,0,,0,,75,,True,150,0.1195,0.0253
+i5GRs-jBUVQ_seg068_የታመመ_hamer_motion,101,101,25.0,False,0.0,3,99-101,2,100-101,0,,101,,True,202,0.1224,0.0255
+i5GRs-jBUVQ_seg069_ወንፊት_hamer_motion,92,92,25.0,False,0.0,4,1-4,0,,1,,92,,True,184,0.1326,0.0272
+i5GRs-jBUVQ_seg070_መቆጣጠር_hamer_motion,73,73,25.0,False,0.0,0,,0,,0,,73,,True,146,0.2463,0.0497
+i5GRs-jBUVQ_seg071_ፊርማ_hamer_motion,199,199,25.0,False,0.0,3,197-199,0,,0,,199,68,True,398,0.1256,0.0276
+i5GRs-jBUVQ_seg072_ብር_hamer_motion,50,50,25.0,False,0.0,1,1-1,0,,1,,50,,True,100,0.1334,0.0266
+i5GRs-jBUVQ_seg073_ተመሳሳይ_hamer_motion,71,71,25.0,False,0.0,0,,1,1-1,0,,71,,True,142,0.0408,0.0087
+i5GRs-jBUVQ_seg074_ነጠላ_hamer_motion,68,68,25.0,False,0.0,3,1-3,1,1-1,1,,68,,True,136,0.1102,0.0219
+i5GRs-jBUVQ_seg075_ዘፈነ_hamer_motion,138,138,25.0,False,0.0,0,,2,137-138,1,,138,,True,276,0.1124,0.0228
+i5GRs-jBUVQ_seg076_ኃጢአት_hamer_motion,88,88,25.0,False,0.0,0,,0,,1,,88,11 16 72 78,True,176,0.1648,0.0341
+i5GRs-jBUVQ_seg077_እህት_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,,True,142,0.1155,0.0238
+i5GRs-jBUVQ_seg078_ተቀመጠ_hamer_motion,74,74,25.0,False,0.0,3,1-3,1,1-1,1,,74,,True,148,0.1529,0.0299
+i5GRs-jBUVQ_seg079_አጽም_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.0958,0.021
+i5GRs-jBUVQ_seg080_ችሎታ_hamer_motion,72,72,25.0,False,0.0,7,1-5 71-72,8,1-8,1,,72,,True,144,0.1935,0.0398
+i5GRs-jBUVQ_seg081_ችሎታ_hamer_motion,61,61,25.0,False,0.0,3,1-1 60-61,6,1-5 61-61,0,,61,,True,122,0.1429,0.0268
+i5GRs-jBUVQ_seg082_ዋዳ_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,,True,142,0.1217,0.024
+i5GRs-jBUVQ_seg083_ሰማይ_hamer_motion,87,87,25.0,False,0.0,0,,0,,22,,87,,True,174,0.144,0.0293
+i5GRs-jBUVQ_seg084_ባሪያ_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.0973,0.0198
+i5GRs-jBUVQ_seg085_ቁራጭ_hamer_motion,105,105,25.0,False,0.0,5,101-105,0,,0,,105,,True,210,0.1583,0.0323
+i5GRs-jBUVQ_seg086_ቁራጭ_hamer_motion,75,75,25.0,False,0.0,4,1-3 75-75,0,,0,,75,10 70,True,150,0.0997,0.0198
+i5GRs-jBUVQ_seg087_ቀርፋፋ_hamer_motion,53,53,25.0,False,0.0,8,46-53,0,,0,,53,,True,106,0.1097,0.0222
+i5GRs-jBUVQ_seg088_ትንሽ_hamer_motion,63,63,25.0,False,0.0,0,,0,,0,,63,,True,126,0.1443,0.0285
+i5GRs-jBUVQ_seg089_ሸታ_hamer_motion,73,73,25.0,False,0.0,0,,0,,0,,73,,True,146,0.1374,0.0278
+i5GRs-jBUVQ_seg090_ፈገግታ_hamer_motion,77,77,25.0,False,0.0,42,21-60 76-77,2,1-1 77-77,0,,77,,True,154,0.121,0.025
+i5GRs-jBUVQ_seg091_ለስላሳ_hamer_motion,81,81,25.0,False,0.0,9,1-3 76-81,3,1-3,0,,81,,True,162,0.08,0.0159
+i5GRs-jBUVQ_seg092_አባብ_hamer_motion,89,89,25.0,False,0.0,0,,0,,0,,89,,True,178,0.1407,0.0294
+i5GRs-jBUVQ_seg093_በረዶ_hamer_motion,103,103,25.0,False,0.0,0,,1,1-1,0,,103,,True,206,0.1172,0.0247
+i5GRs-jBUVQ_seg094_ሳሙና_hamer_motion,98,98,25.0,False,0.0,0,,0,,1,,98,,True,196,0.1414,0.0294
+i5GRs-jBUVQ_seg095_መጠጥ_ማይጠጣ_hamer_motion,74,74,25.0,False,0.0,0,,0,,1,,74,,True,148,0.1398,0.0287
+i5GRs-jBUVQ_seg096_ማህበራዊ_hamer_motion,89,89,25.0,False,0.0,0,,0,,0,,89,,True,178,0.1313,0.0271
+i5GRs-jBUVQ_seg097_ካልሶቹ_hamer_motion,63,63,25.0,False,0.0,0,,2,1-1 63-63,0,,63,11 16 49,True,126,0.1415,0.0284
+i5GRs-jBUVQ_seg098_ካልሶች_hamer_motion,103,103,25.0,False,0.0,1,1-1,0,,0,,103,,True,206,0.1011,0.0211
+i5GRs-jBUVQ_seg099_ሶፋ_hamer_motion,82,82,25.0,False,0.0,0,,2,81-82,1,,82,14,True,164,0.1369,0.027
+i5GRs-jBUVQ_seg100_ለስላሳ_መጠጥ_hamer_motion,105,105,25.0,False,0.0,21,24-39 101-105,4,1-1 103-105,0,,105,,True,210,0.1553,0.0317
+i5GRs-jBUVQ_seg101_ለስላሳ_hamer_motion,79,79,25.0,False,0.0,0,,1,1-1,0,,79,5 65,True,158,0.0843,0.0171
+i5GRs-jBUVQ_seg102_አፈር_hamer_motion,93,93,25.0,False,0.0,1,93-93,3,91-93,0,,93,12,True,186,0.1259,0.0247
+i5GRs-jBUVQ_seg103_ወታደር_hamer_motion,69,69,25.0,False,0.0,0,,4,66-69,0,,69,,True,138,0.0843,0.017
+i5GRs-jBUVQ_seg104_ወንድ_ልጅ_hamer_motion,102,102,25.0,False,0.0,0,,0,,6,,102,,True,204,0.1261,0.0256
+i5GRs-jBUVQ_seg105_በቅርቡ_hamer_motion,72,72,25.0,False,0.0,0,,0,,1,,72,,True,144,0.0949,0.0221
+i5GRs-jBUVQ_seg106_ጠንቋይ_hamer_motion,74,74,25.0,False,0.0,0,,0,,1,,74,18 33 42,True,148,0.1295,0.0252
+i5GRs-jBUVQ_seg107_ይቅርታአዝናለሁ_hamer_motion,87,87,25.0,False,0.0,6,82-87,0,,0,,87,,True,174,0.0869,0.0179
+i5GRs-jBUVQ_seg108_ነፍስ_hamer_motion,84,84,25.0,False,0.0,4,1-3 84-84,0,,1,,84,,True,168,0.1538,0.0321
+i5GRs-jBUVQ_seg109_ድምጽ_hamer_motion,61,61,25.0,False,0.0,0,,0,,0,,61,,True,122,0.1303,0.0258
+i5GRs-jBUVQ_seg110_ሾርባ_hamer_motion,99,99,25.0,False,0.0,0,,5,1-1 96-99,0,,99,11 16 90,True,198,0.1667,0.0378
+i5GRs-jBUVQ_seg111_ምንጩ_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1165,0.0226
+i5GRs-jBUVQ_seg112_መራራ_hamer_motion,79,79,25.0,False,0.0,1,1-1,0,,0,,79,,True,158,0.1033,0.0216
+i5GRs-jBUVQ_seg113_ዘሩ_hamer_motion,82,82,25.0,False,0.0,0,,0,,1,,82,7,True,164,0.1547,0.0318
+i5GRs-jBUVQ_seg114_ሶያ_hamer_motion,61,61,25.0,False,0.0,18,1-4 48-61,1,1-1,0,,61,,True,122,0.1085,0.0225
+i5GRs-jBUVQ_seg115_ኣካፋመቆፈር_hamer_motion,103,103,25.0,False,0.0,0,,1,1-1,0,,103,,True,206,0.1789,0.0366
+i5GRs-jBUVQ_seg116_ፊደል_hamer_motion,59,59,25.0,False,0.0,8,1-7 59-59,0,,0,,59,,True,118,0.1225,0.0254
+i5GRs-jBUVQ_seg117_ሸረሪት_hamer_motion,97,97,25.0,False,0.0,8,90-97,4,1-1 95-97,0,,97,10 25 79,True,194,0.1135,0.0246
+i5GRs-jBUVQ_seg118_መንፈስ_hamer_motion,71,71,25.0,False,0.0,2,70-71,1,1-1,0,,71,,True,142,0.1934,0.04
+i5GRs-jBUVQ_seg119_ማበላሸት_hamer_motion,61,61,25.0,False,0.0,1,1-1,3,59-61,0,,61,,True,122,0.1383,0.0296
+i5GRs-jBUVQ_seg120_ማንኪያ_hamer_motion,79,79,25.0,False,0.0,1,1-1,1,79-79,0,,79,,True,158,0.1626,0.0333
+i5GRs-jBUVQ_seg121_ስፖርት_hamer_motion,73,73,25.0,False,0.0,1,73-73,0,,0,,73,9,True,146,0.0647,0.0139
+i5GRs-jBUVQ_seg122_ተሠራጨ_hamer_motion,61,61,25.0,False,0.0,0,,0,,0,,61,57,True,122,0.1337,0.0275
+i5GRs-jBUVQ_seg123_ካሬ_hamer_motion,66,66,25.0,False,0.0,0,,0,,1,,66,,True,132,0.1034,0.0219
+i5GRs-jBUVQ_seg124_መተቷል_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1348,0.0278
+i5GRs-jBUVQ_seg125_ደረጃዎች_hamer_motion,103,103,25.0,False,0.0,0,,0,,0,,103,,True,206,0.1237,0.0262
+i5GRs-jBUVQ_seg126_ማህተም_hamer_motion,95,95,25.0,False,0.0,1,1-1,1,1-1,0,,95,,True,190,0.1775,0.0358
+i5GRs-jBUVQ_seg127_ቅመ_hamer_motion,89,89,25.0,False,0.0,0,,5,85-89,0,,89,,True,178,0.2063,0.0415
+i5GRs-jBUVQ_seg128_ማራገጫ_hamer_motion,98,98,25.0,False,0.0,2,97-98,0,,1,,98,9,True,196,0.1941,0.0389
+i5GRs-jBUVQ_seg129_ኮከብ_hamer_motion,71,71,25.0,False,0.0,1,71-71,0,,0,,71,7 12,True,142,0.1031,0.0205
+i5GRs-jBUVQ_seg130_መጀመር_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.0984,0.0197
+i5GRs-jBUVQ_seg131_ሐውልተ_hamer_motion,79,79,25.0,False,0.0,4,1-4,3,1-3,0,,79,,True,158,0.1202,0.0245
+i5GRs-jBUVQ_seg132_ቐዩ_hamer_motion,55,55,25.0,False,0.0,0,,0,,0,,55,,True,110,0.1335,0.0272
+i5GRs-jBUVQ_seg133_ቐዩ_hamer_motion,21,21,25.0,False,0.0,0,,0,,0,,21,,True,42,0.1042,0.021
+i5GRs-jBUVQ_seg134_ቐዩ_hamer_motion,75,75,25.0,False,0.0,9,1-7 74-75,1,75-75,0,,75,,True,150,0.1606,0.0321
+i5GRs-jBUVQ_seg135_የሚተላለፉ_hamer_motion,87,87,25.0,False,0.0,1,87-87,3,1-2 87-87,0,,87,,True,174,0.1636,0.0337
+i5GRs-jBUVQ_seg136_መስረቅ_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,63,True,150,0.1484,0.0312
+i5GRs-jBUVQ_seg137_በሽታዎች_hamer_motion,67,67,25.0,False,0.0,5,63-67,0,,0,,67,,True,134,0.1214,0.0275
+i5GRs-jBUVQ_seg138_ወጥ_hamer_motion,78,78,25.0,False,0.0,0,,7,1-6 78-78,1,,78,,True,156,0.0622,0.0126
+i5GRs-jBUVQ_seg139_ቋጣሪ_hamer_motion,79,79,25.0,False,0.0,0,,2,1-2,0,,79,,True,158,0.0827,0.0165
+i5GRs-jBUVQ_seg140_ማማሰል_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.1308,0.0293
+i5GRs-jBUVQ_seg141_ድንጋይ_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.1355,0.0277
+i5GRs-jBUVQ_seg142_ማቋረጥቁም_hamer_motion,82,82,25.0,False,0.0,4,1-4,0,,1,,82,,True,164,0.0883,0.0175
+i5GRs-jBUVQ_seg143_ማቋረ_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,13 21 64,True,158,0.082,0.0189
+i5GRs-jBUVQ_seg144_አውሎ_ነፋስ_hamer_motion,77,77,25.0,False,0.0,5,1-1 74-77,10,1-2 70-77,0,,77,,True,154,0.1419,0.0336
+i5GRs-jBUVQ_seg145_ታሪከ_hamer_motion,81,81,25.0,False,0.0,0,,3,1-2 81-81,0,,81,,True,162,0.0929,0.0187
+i5GRs-jBUVQ_seg146_ታሪክ_hamer_motion,112,112,25.0,False,0.0,0,,0,,1,,112,13,True,224,0.1242,0.026
+i5GRs-jBUVQ_seg147_ምድጃ_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,,True,142,0.1054,0.0239
+i5GRs-jBUVQ_seg148_በቀጥታ_hamer_motion,65,65,25.0,False,0.0,0,,1,65-65,0,,65,,True,130,0.1161,0.0257
+i5GRs-jBUVQ_seg149_ውጥረት_hamer_motion,88,88,25.0,False,0.0,0,,0,,1,,88,,True,176,0.1238,0.0264
+i5GRs-jBUVQ_seg150_ዘረጋ_hamer_motion,73,73,25.0,False,0.0,2,1-1 73-73,2,72-73,0,,73,,True,146,0.1513,0.0322
+i5GRs-jBUVQ_seg151_ጠንካራ_hamer_motion,63,63,25.0,False,0.0,2,1-1 63-63,0,,0,,63,,True,126,0.0985,0.0197
+i5GRs-jBUVQ_seg152_ተማሪ_hamer_motion,63,63,25.0,False,0.0,3,61-63,0,,0,,63,56,True,126,0.1275,0.0292
+i5GRs-jBUVQ_seg153_ጥናተ_hamer_motion,77,77,25.0,False,0.0,0,,1,77-77,0,,77,11,True,154,0.1443,0.0294
+i5GRs-jBUVQ_seg154_ደደብ_hamer_motion,55,55,25.0,False,0.0,0,,0,,0,,55,,True,110,0.1355,0.0311
+i5GRs-jBUVQ_seg155_ተካ_hamer_motion,65,65,25.0,False,0.0,0,,0,,0,,65,,True,130,0.1344,0.0281
+i5GRs-jBUVQ_seg156_ይቀንሱ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.0763,0.0159
+i5GRs-jBUVQ_seg157_ስኬት_hamer_motion,81,81,25.0,False,0.0,7,1-6 81-81,0,,0,,81,,True,162,0.088,0.0177
+i5GRs-jBUVQ_seg158_መምጠጥ_hamer_motion,85,85,25.0,False,0.0,1,1-1,0,,0,,85,,True,170,0.2829,0.0579
+i5GRs-jBUVQ_seg159_ድንገተኛ_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,,True,134,0.0731,0.0153
+i5GRs-jBUVQ_seg160_መከራ_hamer_motion,93,93,25.0,False,0.0,0,,4,90-93,0,,93,,True,186,0.1389,0.0264
+i5GRs-jBUVQ_seg161_ሸንኮራ_hamer_motion,83,83,25.0,False,0.0,10,1-10,0,,0,,83,,True,166,0.1289,0.026
+i5GRs-jBUVQ_seg162_ስኳር_hamer_motion,89,89,25.0,False,0.0,0,,1,89-89,10,,89,,True,178,0.1449,0.0297
+i5GRs-jBUVQ_seg163_በበጋ_hamer_motion,87,87,25.0,False,0.0,4,1-3 87-87,2,1-1 87-87,5,87-87,87,,True,173,0.1388,0.0284
+i5GRs-jBUVQ_seg164_ጠራሰበሽበ_hamer_motion,68,68,25.0,False,0.0,4,65-68,5,1-2 66-68,1,1-2,68,,True,134,0.1353,0.0281
+i5GRs-jBUVQ_seg165_ፀሓይ_hamer_motion,101,101,25.0,False,0.0,0,,1,101-101,0,,101,,True,202,0.1257,0.0253
+i5GRs-jBUVQ_seg166_ፀሐይ_hamer_motion,105,105,25.0,False,0.0,2,1-2,1,1-1,0,,105,,True,210,0.1007,0.0207
+i5GRs-jBUVQ_seg167_ጀንበር_hamer_motion,100,100,25.0,False,0.0,13,1-11 99-100,5,1-5,1,,100,,True,200,0.1024,0.0211
+i5GRs-jBUVQ_seg168_የበላይ_hamer_motion,101,101,25.0,False,0.0,1,1-1,1,1-1,0,,101,,True,202,0.1172,0.0218
+i5GRs-jBUVQ_seg169_ሱፐርማርኬት_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,,True,158,0.1799,0.0358
+i5GRs-jBUVQ_seg170_ድጋፍ_hamer_motion,83,83,25.0,False,0.0,2,1-2,0,,0,,83,,True,166,0.1281,0.0265
+i5GRs-jBUVQ_seg171_መብላጥማለፍ_hamer_motion,101,101,25.0,False,0.0,1,1-1,1,1-1,0,,101,,True,202,0.1231,0.0234
+i5GRs-jBUVQ_seg172_አስገረመ_hamer_motion,66,66,25.0,False,0.0,6,61-66,6,1-1 62-66,20,,66,,True,132,0.0995,0.0222
+i5GRs-jBUVQ_seg173_እጅ_hamer_motion,79,79,25.0,False,0.0,2,78-79,0,,0,,79,8,True,158,0.1048,0.0225
+i5GRs-jBUVQ_seg174_ተንጠልጥል_hamer_motion,77,77,25.0,False,0.0,1,1-1,2,1-2,0,,77,,True,154,0.0976,0.0204
+i5GRs-jBUVQ_seg175_ተጠራጣሪ_hamer_motion,75,75,25.0,False,0.0,3,73-75,0,,33,,75,,True,150,0.1168,0.0234
+i5GRs-jBUVQ_seg176_ተጠራጣሪ_hamer_motion,69,69,25.0,False,0.0,2,68-69,1,69-69,0,,69,11 49 54,True,138,0.1214,0.0251
+i5GRs-jBUVQ_seg177_ላብ_hamer_motion,77,77,25.0,False,0.0,2,76-77,0,,0,,77,8,True,154,0.1503,0.0312
+i5GRs-jBUVQ_seg178_መጥረግ_hamer_motion,83,83,25.0,False,0.0,6,1-2 80-83,1,83-83,0,,83,73 78,True,166,0.1699,0.0332
+i5GRs-jBUVQ_seg179_ጣፋጭ_hamer_motion,67,67,25.0,False,0.0,1,67-67,0,,0,,67,,True,134,0.0661,0.014
+i5GRs-jBUVQ_seg180_ሲሪንጅ_hamer_motion,93,93,25.0,False,0.0,0,,0,,0,,93,,True,186,0.1181,0.0231
+jFIqV04G4Bc_seg001_ጎመን_hamer_motion,79,79,25.0,False,0.0,2,1-1 79-79,0,,24,,79,,True,158,0.1996,0.039
+jFIqV04G4Bc_seg002_ኬከ_hamer_motion,93,93,25.0,False,0.0,0,,1,1-1,0,,93,,True,186,0.1437,0.0285
+jFIqV04G4Bc_seg003_ሂሳብ_hamer_motion,95,95,25.0,False,0.0,1,95-95,1,95-95,0,,95,,True,190,0.1225,0.0281
+jFIqV04G4Bc_seg004_የቀን_መቁጠሪያ_hamer_motion,96,96,25.0,False,0.0,0,,0,,1,,96,,True,192,0.1172,0.024
+jFIqV04G4Bc_seg005_ጥሪ_hamer_motion,63,63,25.0,False,0.0,4,60-63,0,,0,,63,10,True,126,0.1544,0.0307
+jFIqV04G4Bc_seg006_ጥሪ_hamer_motion,82,82,25.0,False,0.0,0,,1,82-82,1,,82,,True,164,0.1312,0.0268
+jFIqV04G4Bc_seg007_ግመል_hamer_motion,97,97,25.0,False,0.0,0,,0,,16,,97,,True,194,0.1941,0.0376
+jFIqV04G4Bc_seg008_ካሜራ_hamer_motion,83,83,25.0,False,0.0,2,82-83,0,,0,,83,7 12,True,166,0.1162,0.024
+jFIqV04G4Bc_seg009_ዘመቻ_hamer_motion,76,76,25.0,False,0.0,6,1-6,0,,1,,76,,True,152,0.1676,0.0346
+jFIqV04G4Bc_seg010_ካምፕ_hamer_motion,85,85,25.0,False,0.0,0,,0,,0,,85,,True,170,0.122,0.0238
+jFIqV04G4Bc_seg011_ካንሰር_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,,True,162,0.1733,0.0355
+jFIqV04G4Bc_seg012_ሻማ_hamer_motion,87,87,25.0,False,0.0,1,87-87,0,,0,,87,,True,174,0.158,0.031
+jFIqV04G4Bc_seg013_ከረሜላ_hamer_motion,85,85,25.0,False,0.0,0,,1,85-85,0,,85,,True,170,0.1958,0.0391
+jFIqV04G4Bc_seg014_ካናቢስ_hamer_motion,91,91,25.0,False,0.0,0,,5,1-5,0,,91,,True,182,0.1242,0.026
+jFIqV04G4Bc_seg015_ታንኳ_hamer_motion,105,105,25.0,False,0.0,6,100-105,1,105-105,0,,105,,True,210,0.1264,0.0238
+jFIqV04G4Bc_seg016_መግለጫ_ፅሁፎች_hamer_motion,161,161,25.0,False,0.0,4,1-2 160-161,0,,0,,161,91,True,322,0.1257,0.0266
+jFIqV04G4Bc_seg017_መኪና_hamer_motion,78,78,25.0,False,0.0,1,78-78,0,,1,,78,9 68,True,156,0.1118,0.0221
+jFIqV04G4Bc_seg018_ካርድ_hamer_motion,83,83,25.0,False,0.0,3,1-3,0,,0,,83,,True,166,0.1486,0.0298
+jFIqV04G4Bc_seg019_በተጠንዌቅ_hamer_motion,81,81,25.0,False,0.0,7,75-81,4,1-1 79-81,0,1-1,81,,True,161,0.156,0.032
+jFIqV04G4Bc_seg020_እንከብካቤ_hamer_motion,86,86,25.0,False,0.0,0,,1,1-1,1,,86,,True,172,0.1444,0.0286
+jFIqV04G4Bc_seg021_መኪና_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,10,True,166,0.1164,0.023
+jFIqV04G4Bc_seg022_ለናጢ_hamer_motion,83,83,25.0,False,0.0,1,1-1,0,,0,,83,,True,166,0.0978,0.0201
+jFIqV04G4Bc_seg023_ምንጣፍ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,26 60,True,166,0.1924,0.0382
+jFIqV04G4Bc_seg024_ካሮት_hamer_motion,107,107,25.0,False,0.0,2,106-107,2,106-107,0,,107,,True,214,0.1093,0.022
+jFIqV04G4Bc_seg025_ተሸከመ_hamer_motion,72,72,25.0,False,0.0,0,,0,,1,,72,,True,144,0.1973,0.0399
+jFIqV04G4Bc_seg026_ጋሪ_hamer_motion,77,77,25.0,False,0.0,0,,0,,0,,77,11 25 34 39,True,154,0.2024,0.0402
+jFIqV04G4Bc_seg027_ገንዘብ_ተቀባይ_hamer_motion,96,96,25.0,False,0.0,0,,0,,1,,96,,True,192,0.1629,0.031
+jFIqV04G4Bc_seg028_መያዝ_hamer_motion,73,73,25.0,False,0.0,0,,0,,0,,73,,True,146,0.2268,0.0457
+jFIqV04G4Bc_seg029_ካቶሊክ_hamer_motion,93,93,25.0,False,0.0,0,,3,91-93,0,,93,,True,186,0.1594,0.0326
+jFIqV04G4Bc_seg030_ድመት_hamer_motion,65,65,25.0,False,0.0,0,,5,1-5,0,,65,9 55 60,True,130,0.0366,0.0091
+jFIqV04G4Bc_seg031_ዋሻ_hamer_motion,99,99,25.0,False,0.0,0,,0,,40,,99,,True,198,0.1599,0.0318
+jFIqV04G4Bc_seg032_ጣሪያ_hamer_motion,97,97,25.0,False,0.0,1,97-97,1,1-1,0,,97,,True,194,0.1824,0.0368
+jFIqV04G4Bc_seg033_ማዕከላዊ_hamer_motion,87,87,25.0,False,0.0,3,1-3,5,1-1 84-87,0,,87,,True,174,0.1749,0.035
+jFIqV04G4Bc_seg034_ጥራጥሬዎች_hamer_motion,83,83,25.0,False,0.0,0,,3,81-83,0,,83,11 25 30 39 49,True,166,0.144,0.0301
+jFIqV04G4Bc_seg035_ጥራጥሬዎች_hamer_motion,57,57,25.0,False,0.0,0,,0,,0,,57,,True,114,0.1425,0.0281
+jFIqV04G4Bc_seg036_የምስክር_ወረቀት_hamer_motion,46,46,25.0,False,0.0,0,,0,,1,,46,,True,92,0.1786,0.037
+jFIqV04G4Bc_seg037_የምስክር_ወረቀት_hamer_motion,20,20,25.0,False,0.0,4,17-20,3,18-20,1,,20,,True,40,0.1244,0.0248
+jFIqV04G4Bc_seg038_ሰንሰለት_hamer_motion,107,107,25.0,False,0.0,0,,0,,0,,107,,True,214,0.1297,0.0257
+jFIqV04G4Bc_seg039_ወንበር_hamer_motion,93,93,25.0,False,0.0,2,92-93,1,93-93,0,,93,,True,186,0.0915,0.0179
+jFIqV04G4Bc_seg040_ሊቀመንበ፳_hamer_motion,74,74,25.0,False,0.0,4,1-1 72-74,2,1-2,1,,74,8,True,148,0.1051,0.0208
+jFIqV04G4Bc_seg041_ጠመኔ_hamer_motion,87,87,25.0,False,0.0,0,,0,,7,,87,,True,174,0.1881,0.0376
+jFIqV04G4Bc_seg042_ሻምፓኝ_hamer_motion,91,91,25.0,False,0.0,3,89-91,0,,28,,91,10,True,182,0.1283,0.0268
+jFIqV04G4Bc_seg043_ለውጥ_hamer_motion,71,71,25.0,False,0.0,4,1-1 69-71,1,1-1,0,,71,,True,142,0.0964,0.0178
+jFIqV04G4Bc_seg044_ለውጥ_hamer_motion,85,85,25.0,False,0.0,0,,0,,0,,85,,True,170,0.1417,0.0271
+jFIqV04G4Bc_seg045_ከሰል_hamer_motion,91,91,25.0,False,0.0,3,1-3,0,,0,,91,,True,182,0.1478,0.0327
+jFIqV04G4Bc_seg046_ኃይል_መሙያ_hamer_motion,95,95,25.0,False,0.0,0,,0,,0,,95,,True,190,0.1929,0.0404
+jFIqV04G4Bc_seg047_ውይይት_hamer_motion,68,68,25.0,False,0.0,2,67-68,0,,1,,68,,True,136,0.1007,0.0212
+jFIqV04G4Bc_seg048_ውይይት_hamer_motion,71,71,25.0,False,0.0,1,1-1,0,,0,,71,,True,142,0.1174,0.0235
+jFIqV04G4Bc_seg049_ርካሽ_hamer_motion,61,61,25.0,False,0.0,0,,1,61-61,0,,61,,True,122,0.1463,0.0288
+jFIqV04G4Bc_seg050_ርካሽ_hamer_motion,99,99,25.0,False,0.0,0,,0,,0,,99,,True,198,0.0994,0.0203
+jFIqV04G4Bc_seg051_ማታለል_hamer_motion,91,91,25.0,False,0.0,2,1-2,3,1-3,0,,91,,True,182,0.1228,0.0251
+jFIqV04G4Bc_seg052_ፍተሻ_hamer_motion,85,85,25.0,False,0.0,1,85-85,7,1-2 81-85,0,,85,,True,170,0.1423,0.0296
+jFIqV04G4Bc_seg053_ይፈትሹ_hamer_motion,76,76,25.0,False,0.0,0,,0,,1,,76,,True,152,0.1207,0.0236
+jFIqV04G4Bc_seg054_ኬሚስት_hamer_motion,82,82,25.0,False,0.0,1,82-82,4,1-3 82-82,1,,82,,True,164,0.154,0.0299
+jFIqV04G4Bc_seg055_ኬሚስትሪ_hamer_motion,67,67,25.0,False,0.0,0,,1,67-67,0,,67,,True,134,0.1271,0.0275
+jFIqV04G4Bc_seg056_ቴዝ_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,,True,162,0.0971,0.0198
+jFIqV04G4Bc_seg057_ማስቲካ_hamer_motion,99,99,25.0,False,0.0,0,,0,,0,,99,,True,198,0.1324,0.0247
+jFIqV04G4Bc_seg058_ዶሮ_hamer_motion,93,93,25.0,False,0.0,5,89-93,0,,0,,93,,True,186,0.2379,0.048
+jFIqV04G4Bc_seg059_ልጅ_hamer_motion,193,193,25.0,False,0.0,24,148-171,2,192-193,0,,193,79 140,True,386,0.1424,0.0299
+jFIqV04G4Bc_seg060_ሚጥሚጣ_hamer_motion,99,99,25.0,False,0.0,2,1-2,3,1-3,0,,99,,True,198,0.1064,0.0217
+jFIqV04G4Bc_seg061_ድንች_ጥብስ_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.1231,0.0278
+jFIqV04G4Bc_seg062_ይምረጡ_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,6,True,158,0.1407,0.0268
+jFIqV04G4Bc_seg063_ክርስቲያን_hamer_motion,79,79,25.0,False,0.0,32,15-42 76-79,0,,0,,79,,True,158,0.2522,0.0526
+jFIqV04G4Bc_seg064_ክርስቲያን_ር_hamer_motion,21,21,25.0,False,0.0,0,,0,,0,,21,,True,42,0.1798,0.0364
+jFIqV04G4Bc_seg065_የገና_በአል_hamer_motion,82,82,25.0,False,0.0,13,13-25,1,1-1,1,,82,,True,164,0.1369,0.0287
+jFIqV04G4Bc_seg066_ቤተ_ክርስቲያን_hamer_motion,94,94,25.0,False,0.0,0,,0,,1,,94,,True,188,0.0564,0.011
+jFIqV04G4Bc_seg067_ሲኒማ_hamer_motion,70,70,25.0,False,0.0,0,,1,70-70,1,,70,,True,140,0.0933,0.0185
+jFIqV04G4Bc_seg068_ከበብ_hamer_motion,80,80,25.0,False,0.0,16,58-73,2,79-80,1,,80,,True,160,0.1451,0.0314
+jFIqV04G4Bc_seg069_ግርዘት_ሴት_hamer_motion,69,69,25.0,False,0.0,7,63-69,3,67-69,0,,69,,True,138,0.1282,0.0286
+jFIqV04G4Bc_seg070_ግርዘት_hamer_motion,63,63,25.0,False,0.0,11,1-8 61-63,1,63-63,0,,63,,True,126,0.1475,0.0276
+jFIqV04G4Bc_seg071_ከተማ_hamer_motion,97,97,25.0,False,0.0,0,,0,,0,,97,,True,194,0.2324,0.047
+jFIqV04G4Bc_seg072_ከተማ_hamer_motion,185,185,25.0,False,0.0,3,183-185,3,183-185,0,,185,77,True,370,0.1068,0.0225
+jFIqV04G4Bc_seg073_ንጹህ_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.1143,0.0239
+jFIqV04G4Bc_seg074_ግልፅ_hamer_motion,83,83,25.0,False,0.0,1,1-1,4,80-83,0,,83,,True,166,0.0861,0.0181
+jFIqV04G4Bc_seg075_ብልህ_hamer_motion,303,303,25.0,False,0.0,26,110-135,0,,5,,303,97 207,True,606,0.1409,0.0302
+jFIqV04G4Bc_seg076_ልብሶች_hamer_motion,65,65,25.0,False,0.0,0,,4,1-4,0,,65,,True,130,0.1041,0.0201
+jFIqV04G4Bc_seg077_ልብሶች_hamer_motion,21,21,25.0,False,0.0,0,,0,,0,,21,,True,42,0.1186,0.0235
+jFIqV04G4Bc_seg078_ደመናዎች_hamer_motion,106,106,25.0,False,0.0,1,1-1,1,1-1,6,,106,,True,212,0.1468,0.032
+jFIqV04G4Bc_seg079_ክለብ_hamer_motion,74,74,25.0,False,0.0,2,73-74,1,1-1,1,,74,,True,148,0.0657,0.0131
+jFIqV04G4Bc_seg080_ኮተት_hamer_motion,89,89,25.0,False,0.0,0,,0,,0,,89,,True,178,0.0861,0.0179
+jFIqV04G4Bc_seg081_ኮኬይን_hamer_motion,94,94,25.0,False,0.0,0,,1,1-1,12,,94,,True,188,0.1165,0.0239
+jFIqV04G4Bc_seg082_የቡና_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.167,0.0354
+jFIqV04G4Bc_seg083_ቡና_hamer_motion,82,82,25.0,False,0.0,4,1-4,1,1-1,1,,82,,True,164,0.1002,0.0204
+jFIqV04G4Bc_seg084_ሳንቲሞች_hamer_motion,77,77,25.0,False,0.0,8,70-77,1,1-1,0,,77,,True,154,0.1274,0.0253
+jFIqV04G4Bc_seg085_ጉንፋን_hamer_motion,48,48,25.0,False,0.0,7,42-48,0,,1,,48,,True,96,0.1114,0.0242
+jFIqV04G4Bc_seg086_ብርድ_hamer_motion,75,75,25.0,False,0.0,3,1-3,0,,0,,75,,True,150,0.1222,0.0236
+jFIqV04G4Bc_seg087_ኮሌጅ_hamer_motion,81,81,25.0,False,0.0,6,76-81,0,,0,,81,,True,162,0.1608,0.0324
+jFIqV04G4Bc_seg088_ቀለም_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.0761,0.0178
+jFIqV04G4Bc_seg089_ምቾት_hamer_motion,92,92,25.0,False,0.0,2,91-92,5,1-3 91-92,1,,92,,True,184,0.113,0.0231
+jFIqV04G4Bc_seg090_ኮሚቴ_hamer_motion,49,49,25.0,False,0.0,19,24-42,2,1-1 49-49,0,,49,,True,98,0.1294,0.0256
+jFIqV04G4Bc_seg091_ካሳ_hamer_motion,79,79,25.0,False,0.0,1,79-79,2,78-79,0,78-79,79,,True,156,0.1376,0.0291
+jFIqV04G4Bc_seg092_ውድድር_hamer_motion,90,90,25.0,False,0.0,0,,0,,1,,90,,True,180,0.1392,0.0292
+jFIqV04G4Bc_seg093_ቅሬታ_hamer_motion,80,80,25.0,False,0.0,2,1-1 80-80,1,80-80,1,,80,,True,160,0.1885,0.0376
+jFIqV04G4Bc_seg094_ተጠናቀቀ_hamer_motion,76,76,25.0,False,0.0,0,,0,,1,,76,,True,152,0.1263,0.0248
+jFIqV04G4Bc_seg095_ኮምፒተድ_hamer_motion,87,87,25.0,False,0.0,0,,1,87-87,0,,87,13,True,174,0.1393,0.0273
+jFIqV04G4Bc_seg096_ኮንዶም_hamer_motion,92,92,25.0,False,0.0,3,90-92,2,1-1 92-92,1,,92,,True,184,0.1269,0.026
+jFIqV04G4Bc_seg097_ሚስጥራዊ_hamer_motion,64,64,25.0,False,0.0,10,55-64,3,62-64,1,,64,,True,128,0.168,0.0359
+jFIqV04G4Bc_seg098_ግጭት_hamer_motion,79,79,25.0,False,0.0,3,77-79,0,,0,,79,,True,158,0.1661,0.0347
+jFIqV04G4Bc_seg099_ማገናኘት_hamer_motion,161,161,25.0,False,0.0,11,1-11,0,,0,,161,157,True,322,0.1412,0.0307
+jFIqV04G4Bc_seg100_ማሸነፍ_hamer_motion,70,70,25.0,False,0.0,0,,9,1-9,1,,70,,True,140,0.1556,0.0333
+jFIqV04G4Bc_seg101_ሕገ_መንግሥት_ር_hamer_motion,95,95,25.0,False,0.0,11,1-6 91-95,2,94-95,0,,95,,True,190,0.1232,0.0265
+jFIqV04G4Bc_seg102_ቀጥል_hamer_motion,66,66,25.0,False,0.0,8,1-8,0,,1,,66,,True,132,0.1051,0.0227
+jFIqV04G4Bc_seg103_አስተዋጽያ_hamer_motion,81,81,25.0,False,0.0,0,,4,1-4,0,,81,17 22 41 71,True,162,0.1601,0.0315
+jFIqV04G4Bc_seg104_መቆጣጠር_hamer_motion,89,89,25.0,False,0.0,2,1-2,1,89-89,0,,89,,True,178,0.0986,0.0191
+jFIqV04G4Bc_seg105_ድስት_hamer_motion,82,82,25.0,False,0.0,1,1-1,9,1-5 79-82,1,,82,,True,164,0.1354,0.027
+jFIqV04G4Bc_seg106_ምግብ_ማዘጋጀት_hamer_motion,105,105,25.0,False,0.0,3,1-1 104-105,1,1-1,0,,105,,True,210,0.1136,0.0242
+jFIqV04G4Bc_seg107_ተባባሪ_hamer_motion,75,75,25.0,False,0.0,1,75-75,1,75-75,0,,75,8,True,150,0.1376,0.0278
+jFIqV04G4Bc_seg108_መዳብ_hamer_motion,79,79,25.0,False,0.0,1,1-1,0,,0,,79,,True,158,0.1325,0.028
+jFIqV04G4Bc_seg109_ቀጂ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.0904,0.0185
+jFIqV04G4Bc_seg110_ጥግ_hamer_motion,76,76,25.0,False,0.0,1,1-1,1,1-1,1,,76,,True,152,0.138,0.0278
+jFIqV04G4Bc_seg111_ወጪ_hamer_motion,53,53,25.0,False,0.0,2,52-53,4,1-1 51-53,0,,53,6,True,106,0.148,0.0296
+jFIqV04G4Bc_seg112_ጎጆ_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,10 15,True,150,0.1136,0.0225
+jFIqV04G4Bc_seg113_ቆጠራ_hamer_motion,89,89,25.0,False,0.0,0,,0,,0,,89,11,True,178,0.0827,0.0162
+jFIqV04G4Bc_seg114_አገር_hamer_motion,78,78,25.0,False,0.0,0,,1,78-78,1,,78,,True,156,0.1532,0.0335
+jFIqV04G4Bc_seg115_ገጠር_hamer_motion,79,79,25.0,False,0.0,0,,3,77-79,0,,79,,True,158,0.1666,0.0337
+jFIqV04G4Bc_seg116_ፍርድ_ቤት_hamer_motion,173,173,25.0,False,0.0,0,,5,1-3 172-173,0,,173,86,True,346,0.1359,0.0295
+jFIqV04G4Bc_seg117_ሸፋን_hamer_motion,82,82,25.0,False,0.0,0,,0,,1,,82,,True,164,0.0981,0.0188
+jFIqV04G4Bc_seg118_ፈሪ_hamer_motion,99,99,25.0,False,0.0,9,91-99,1,1-1,0,,99,,True,198,0.1279,0.0264
+jFIqV04G4Bc_seg119_ላም_hamer_motion,95,95,25.0,False,0.0,6,90-95,1,95-95,0,,95,,True,190,0.1618,0.0328
+jFIqV04G4Bc_seg120_የመፃፍያ_ከለር_hamer_motion,190,190,25.0,False,0.0,37,1-3 93-126,3,1-3,1,99-119,190,87,True,359,0.1264,0.0282
+jFIqV04G4Bc_seg121_አብድ_hamer_motion,101,101,25.0,False,0.0,8,1-8,0,,0,,101,,True,202,0.1177,0.0241
+jFIqV04G4Bc_seg122_ፍጠር_hamer_motion,69,69,25.0,False,0.0,0,,0,,7,,69,,True,138,0.1475,0.0307
+jFIqV04G4Bc_seg123_ወንጀል_hamer_motion,74,74,25.0,False,0.0,1,1-1,1,1-1,1,,74,,True,148,0.1491,0.0294
+jFIqV04G4Bc_seg124_ወንጀለኛ_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,,True,142,0.0881,0.0198
+jFIqV04G4Bc_seg125_መውቀስ_hamer_motion,75,75,25.0,False,0.0,0,,5,1-5,0,,75,,True,150,0.1811,0.0364
+jFIqV04G4Bc_seg126_አዞ_hamer_motion,81,81,25.0,False,0.0,13,4-16,0,,0,,81,10 74,True,162,0.1711,0.0347
+jFIqV04G4Bc_seg127_መስቀል_hamer_motion,71,71,25.0,False,0.0,4,1-2 70-71,3,1-2 71-71,7,,71,,True,142,0.1796,0.0365
+jFIqV04G4Bc_seg128_ሕዝብ_hamer_motion,159,159,25.0,False,0.0,1,159-159,1,159-159,0,,159,98,True,318,0.1154,0.0251
+jFIqV04G4Bc_seg129_ማልቀስ_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.0983,0.0214
+jFIqV04G4Bc_seg130_ባህል_hamer_motion,93,93,25.0,False,0.0,0,,1,1-1,0,,93,,True,186,0.1744,0.0348
+jFIqV04G4Bc_seg131_ቁም_ሣጥን_hamer_motion,80,80,25.0,False,0.0,1,1-1,0,,1,,80,,True,160,0.1367,0.0302
+jFIqV04G4Bc_seg132_ስርዓተ_ትምህርት_hamer_motion,173,173,25.0,False,0.0,18,150-165 172-173,1,173-173,10,,173,69,True,346,0.165,0.0352
+jFIqV04G4Bc_seg133_መጋረጃዎች_hamer_motion,94,94,25.0,False,0.0,0,,0,,1,,94,,True,188,0.0807,0.0186
+jFIqV04G4Bc_seg134_ደንበኛ_hamer_motion,65,65,25.0,False,0.0,2,1-2,0,,0,,65,,True,130,0.1139,0.0255
+jFIqV04G4Bc_seg135_መቁርጥ_hamer_motion,79,79,25.0,False,0.0,1,79-79,0,,0,,79,12,True,158,0.1882,0.0363
+lIpCHp3V5Do_seg001_ጥንቸል_hamer_motion,107,107,25.0,False,0.0,2,1-2,2,1-2,2,1-2,107,17,True,210,0.1518,0.0312
+lIpCHp3V5Do_seg002_ዘር_hamer_motion,67,67,25.0,False,0.0,0,,0,,9,,67,,True,134,0.1374,0.0275
+lIpCHp3V5Do_seg003_ሬዲዮ_hamer_motion,59,59,25.0,False,0.0,4,56-59,2,58-59,0,,59,,True,118,0.1634,0.0326
+lIpCHp3V5Do_seg004_የባቡር_ሐዲድ_hamer_motion,92,92,25.0,False,0.0,0,,0,,1,,92,,True,184,0.1847,0.0365
+lIpCHp3V5Do_seg005_ቀስተ_ደመና_hamer_motion,73,73,25.0,False,0.0,13,1-5 66-73,1,73-73,0,,73,,True,146,0.1697,0.0343
+lIpCHp3V5Do_seg006_ዝናብ_hamer_motion,93,93,25.0,False,0.0,0,,0,,0,,93,6 11,True,186,0.1198,0.0246
+lIpCHp3V5Do_seg007_ረመዳን_hamer_motion,87,87,25.0,False,0.0,1,1-1,1,1-1,0,,87,,True,174,0.1708,0.0361
+lIpCHp3V5Do_seg008_አስገድዶ_hamer_motion,67,67,25.0,False,0.0,3,1-1 66-67,0,,0,,67,,True,134,0.1726,0.0349
+lIpCHp3V5Do_seg009_አስገድዶ_hamer_motion,76,76,25.0,False,0.0,6,1-2 73-76,0,,1,,76,,True,152,0.1724,0.0334
+lIpCHp3V5Do_seg010_ራስተፈርያን_hamer_motion,78,78,25.0,False,0.0,0,,3,1-1 77-78,1,,78,,True,156,0.1389,0.0298
+lIpCHp3V5Do_seg011_አይጥ_hamer_motion,78,78,25.0,False,0.0,0,,0,,1,,78,,True,156,0.1809,0.0362
+lIpCHp3V5Do_seg012_ምላጭ_hamer_motion,83,83,25.0,False,0.0,1,83-83,0,,0,,83,,True,166,0.1515,0.0296
+lIpCHp3V5Do_seg013_ያንብቡ_hamer_motion,83,83,25.0,False,0.0,1,83-83,0,,0,,83,9 14 67,True,166,0.1286,0.0264
+lIpCHp3V5Do_seg014_ዝግጁ_hamer_motion,52,52,25.0,False,0.0,8,1-8,0,,1,,52,,True,104,0.1202,0.0235
+lIpCHp3V5Do_seg015_ምክንያት_hamer_motion,85,85,25.0,False,0.0,2,84-85,6,1-3 83-85,0,,85,,True,170,0.172,0.0338
+lIpCHp3V5Do_seg016_ሰሞኑን_hamer_motion,58,58,25.0,False,0.0,52,4-49 53-58,1,58-58,1,,58,,True,116,0.1011,0.0212
+lIpCHp3V5Do_seg017_ተቀበል_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1195,0.0222
+lIpCHp3V5Do_seg018_ማስታረቅ_hamer_motion,70,70,25.0,False,0.0,5,1-4 70-70,3,1-3,1,,70,,True,140,0.1089,0.0228
+lIpCHp3V5Do_seg019_ማገገም_hamer_motion,77,77,25.0,False,0.0,0,,0,,0,,77,,True,154,0.1002,0.0214
+lIpCHp3V5Do_seg020_ቀይ_hamer_motion,118,118,25.0,False,0.0,3,116-118,3,116-118,1,,118,,True,236,0.1632,0.0327
+lIpCHp3V5Do_seg021_ቀይ_hamer_motion,98,98,25.0,False,0.0,1,1-1,0,,1,,98,,True,196,0.0745,0.0147
+lIpCHp3V5Do_seg022_ቀይ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.0848,0.017
+lIpCHp3V5Do_seg023_መቀነስ_hamer_motion,77,77,25.0,False,0.0,0,,1,77-77,0,,77,,True,154,0.0708,0.0142
+lIpCHp3V5Do_seg024_ዳኛ_hamer_motion,76,76,25.0,False,0.0,0,,4,1-1 74-76,1,,76,,True,152,0.1112,0.0241
+lIpCHp3V5Do_seg025_ስደተኛ_hamer_motion,65,65,25.0,False,0.0,10,1-9 65-65,2,64-65,0,,65,,True,130,0.1336,0.0327
+lIpCHp3V5Do_seg026_ክልል_hamer_motion,146,146,25.0,False,0.0,4,143-146,0,,1,,146,55,True,292,0.1684,0.0334
+lIpCHp3V5Do_seg027_ደንብ_hamer_motion,89,89,25.0,False,0.0,3,1-3,0,,0,,89,18,True,178,0.0696,0.0146
+lIpCHp3V5Do_seg028_ግንኙነት_hamer_motion,66,66,25.0,False,0.0,0,,1,1-1,1,,66,,True,132,0.1483,0.0287
+lIpCHp3V5Do_seg029_ዘመድ_hamer_motion,88,88,25.0,False,0.0,5,1-1 85-88,1,88-88,1,,88,,True,176,0.1496,0.0301
+lIpCHp3V5Do_seg030_መልቀቅ_hamer_motion,63,63,25.0,False,0.0,8,1-3 59-63,0,,0,,63,,True,126,0.1344,0.0277
+lIpCHp3V5Do_seg031_ሃይማኖት_hamer_motion,75,75,25.0,False,0.0,0,,2,1-1 75-75,0,,75,9 61,True,150,0.1663,0.0332
+lIpCHp3V5Do_seg032_እምነት_hamer_motion,92,92,25.0,False,0.0,0,,0,,1,,92,9,True,184,0.112,0.023
+lIpCHp3V5Do_seg033_አስታውሱ_hamer_motion,80,80,25.0,False,0.0,3,1-1 79-80,2,1-2,6,,80,,True,160,0.1576,0.0318
+lIpCHp3V5Do_seg034_አስወግድ_hamer_motion,68,68,25.0,False,0.0,1,68-68,0,,1,,68,,True,136,0.1346,0.0285
+lIpCHp3V5Do_seg035_ማደስ_hamer_motion,88,88,25.0,False,0.0,1,1-1,0,,1,,88,,True,176,0.0864,0.0167
+lIpCHp3V5Do_seg036_ጥገና_hamer_motion,154,154,25.0,False,0.0,1,1-1,0,,1,,154,79,True,308,0.0906,0.0202
+lIpCHp3V5Do_seg037_ዘገባ_hamer_motion,87,87,25.0,False,0.0,3,1-3,0,,0,,87,,True,174,0.0968,0.0188
+lIpCHp3V5Do_seg038_ይወክሉት_hamer_motion,62,62,25.0,False,0.0,0,,0,,1,,62,,True,124,0.2593,0.0518
+lIpCHp3V5Do_seg039_ምርምር_hamer_motion,107,107,25.0,False,0.0,0,,0,,0,,107,,True,214,0.1077,0.0225
+lIpCHp3V5Do_seg040_ቦታ_ማስያዝ_hamer_motion,101,101,25.0,False,0.0,0,,0,,0,,101,,True,202,0.0716,0.0144
+lIpCHp3V5Do_seg041_አከብሮቹ_hamer_motion,83,83,25.0,False,0.0,18,1-17 83-83,0,,0,,83,,True,166,0.1564,0.032
+lIpCHp3V5Do_seg042_አከብሮች_hamer_motion,71,71,25.0,False,0.0,3,69-71,3,69-71,0,,71,,True,142,0.1389,0.0284
+lIpCHp3V5Do_seg043_ኃላፊነት_የሚሰማው_hamer_motion,96,96,25.0,False,0.0,3,1-3,3,1-1 95-96,1,,96,,True,192,0.1238,0.0249
+lIpCHp3V5Do_seg044_ምግብ_ቤት_hamer_motion,91,91,25.0,False,0.0,2,90-91,0,,0,,91,,True,182,0.1635,0.0311
+lIpCHp3V5Do_seg045_እረፍት_hamer_motion,98,98,25.0,False,0.0,0,,0,,1,,98,,True,196,0.1257,0.0277
+lIpCHp3V5Do_seg046_ውጤት_hamer_motion,85,85,25.0,False,0.0,1,1-1,3,1-3,0,,85,,True,170,0.1467,0.0299
+lIpCHp3V5Do_seg047_መመለስ_hamer_motion,109,109,25.0,False,0.0,1,109-109,0,,0,,109,,True,218,0.1369,0.028
+lIpCHp3V5Do_seg048_የጎድን_አጥንተ_hamer_motion,157,157,25.0,False,0.0,14,1-1 10-22,1,157-157,0,,157,71,True,314,0.1081,0.021
+lIpCHp3V5Do_seg049_ሩዝ_hamer_motion,78,78,25.0,False,0.0,0,,0,,1,,78,,True,156,0.1389,0.0292
+lIpCHp3V5Do_seg050_ሩዝ_hamer_motion,57,57,25.0,False,0.0,20,38-57,0,,0,,57,,True,114,0.1286,0.0282
+lIpCHp3V5Do_seg051_ጠመንጃ_hamer_motion,165,165,25.0,False,0.0,0,,0,,0,,165,72,True,330,0.1134,0.0254
+lIpCHp3V5Do_seg052_ጻድቀ_hamer_motion,105,105,25.0,False,0.0,4,102-105,0,,0,,105,9,True,210,0.1023,0.0219
+lIpCHp3V5Do_seg053_ደውልቀለበገ_hamer_motion,96,96,25.0,False,0.0,2,95-96,3,94-96,1,,96,8,True,192,0.0752,0.0154
+lIpCHp3V5Do_seg054_ወንዝ_hamer_motion,105,105,25.0,False,0.0,15,1-6 97-105,0,,0,,105,97,True,210,0.1577,0.0314
+lIpCHp3V5Do_seg055_መንገድ_hamer_motion,95,95,25.0,False,0.0,10,1-3 89-95,1,1-1,0,,95,,True,190,0.1378,0.027
+lIpCHp3V5Do_seg056_መንገድ_hamer_motion,76,76,25.0,False,0.0,0,,0,,1,,76,,True,152,0.1123,0.0232
+lIpCHp3V5Do_seg057_መንኮራኩር_hamer_motion,72,72,25.0,False,0.0,1,1-1,1,1-1,8,,72,,True,144,0.1821,0.0357
+lIpCHp3V5Do_seg058_ዐለተ_hamer_motion,84,84,25.0,False,0.0,9,1-4 80-84,0,,1,,84,,True,168,0.0988,0.0198
+lIpCHp3V5Do_seg059_ጣራ_hamer_motion,97,97,25.0,False,0.0,0,,0,,0,,97,,True,194,0.1902,0.0389
+lIpCHp3V5Do_seg060_ጣራ_hamer_motion,75,75,25.0,False,0.0,0,,1,75-75,0,,75,,True,150,0.1146,0.0242
+lIpCHp3V5Do_seg061_ሥሮች_hamer_motion,89,89,25.0,False,0.0,0,,3,87-89,0,,89,71,True,178,0.1972,0.0412
+lIpCHp3V5Do_seg062_ገመድ_hamer_motion,73,73,25.0,False,0.0,3,71-73,1,73-73,0,,73,,True,146,0.1239,0.0254
+lIpCHp3V5Do_seg063_ጎማ_hamer_motion,81,81,25.0,False,0.0,2,1-2,1,1-1,0,,81,,True,162,0.1438,0.0296
+lIpCHp3V5Do_seg064_ባለጌ_hamer_motion,74,74,25.0,False,0.0,1,74-74,1,74-74,1,,74,16 61,True,148,0.1299,0.0259
+lIpCHp3V5Do_seg065_ወሬ_ነው_hamer_motion,78,78,25.0,False,0.0,1,78-78,2,77-78,1,,78,,True,156,0.1319,0.027
+lIpCHp3V5Do_seg066_ርጠ_hamer_motion,68,68,25.0,False,0.0,0,,1,68-68,1,,68,,True,136,0.1205,0.0241
+lIpCHp3V5Do_seg067_ገጠር_hamer_motion,77,77,25.0,False,0.0,0,,0,,5,,77,,True,154,0.1794,0.0365
+lljcDn1sCPw_seg001_ባቢ_hamer_motion,105,105,25.0,False,0.0,6,100-105,1,105-105,0,,105,,True,210,0.0845,0.0167
+lljcDn1sCPw_seg002_ጀርባ_hamer_motion,83,83,25.0,False,0.0,5,79-83,15,69-83,0,,83,,True,166,0.1761,0.0401
+lljcDn1sCPw_seg003_መጥር_hamer_motion,61,61,25.0,False,0.0,0,,0,,0,,61,,True,122,0.103,0.0221
+lljcDn1sCPw_seg004_ሻንጣ_hamer_motion,73,73,25.0,False,0.0,2,1-2,1,1-1,0,,73,,True,146,0.1218,0.0254
+lljcDn1sCPw_seg005_ዳቦ_ጋጋሪ_hamer_motion,69,69,25.0,False,0.0,1,69-69,0,,0,,69,,True,138,0.1151,0.025
+lljcDn1sCPw_seg006_ሚዛን_hamer_motion,94,94,25.0,False,0.0,0,,0,,1,,94,21,True,188,0.1586,0.0328
+lljcDn1sCPw_seg007_ኳስ_hamer_motion,93,93,25.0,False,0.0,0,,5,1-5,0,1-5,93,,True,181,0.1221,0.0251
+lljcDn1sCPw_seg008_ፊኛ_hamer_motion,101,101,25.0,False,0.0,0,,0,,0,,101,,True,202,0.1369,0.0277
+lljcDn1sCPw_seg009_ሙዝ_hamer_motion,80,80,25.0,False,0.0,0,,0,,1,,80,,True,160,0.0947,0.0194
+lljcDn1sCPw_seg010_ፋሻ_hamer_motion,75,75,25.0,False,0.0,1,1-1,1,1-1,0,,75,,True,150,0.1158,0.0255
+lljcDn1sCPw_seg011_ባንክ_hamer_motion,87,87,25.0,False,0.0,4,1-4,0,,0,,87,,True,174,0.0907,0.0181
+lljcDn1sCPw_seg012_ባንክ_hamer_motion,60,60,25.0,False,0.0,0,,0,,1,,60,55,True,120,0.084,0.0175
+lljcDn1sCPw_seg013_ኪሳራ_hamer_motion,41,41,25.0,False,0.0,5,37-41,0,,0,,41,,True,82,0.0877,0.019
+lljcDn1sCPw_seg014_ታግዷል_hamer_motion,51,51,25.0,False,0.0,13,1-9 48-51,6,1-3 49-51,0,,51,,True,102,0.1458,0.031
+lljcDn1sCPw_seg015_ፀጉር_አስተካካይ_hamer_motion,69,69,25.0,False,0.0,14,38-51,0,,0,,69,,True,138,0.1973,0.0411
+lljcDn1sCPw_seg016_ገብስ_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,,True,162,0.2096,0.042
+lljcDn1sCPw_seg017_ቡና_ቤት_hamer_motion,55,55,25.0,False,0.0,15,1-8 49-55,3,53-55,0,,55,,True,110,0.0719,0.0152
+lljcDn1sCPw_seg018_መሃን_hamer_motion,35,35,25.0,False,0.0,7,29-35,1,35-35,0,,35,,True,70,0.1419,0.0296
+lljcDn1sCPw_seg019_መሰረታዊ_hamer_motion,99,99,25.0,False,0.0,4,1-2 98-99,6,1-1 95-99,0,,99,,True,198,0.1284,0.0273
+lljcDn1sCPw_seg020_ቅርጫት_hamer_motion,86,86,25.0,False,0.0,2,85-86,1,86-86,1,,86,,True,172,0.1233,0.0258
+lljcDn1sCPw_seg021_ገላ_መታጠብ_hamer_motion,104,104,25.0,False,0.0,0,,0,,1,,104,,True,208,0.1271,0.0248
+lljcDn1sCPw_seg022_የሌሊት_ወፍ_hamer_motion,138,138,25.0,False,0.0,0,,0,,10,,138,11 16,True,276,0.1131,0.0226
+lljcDn1sCPw_seg023_ባቄላ_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,,True,134,0.2053,0.0428
+lljcDn1sCPw_seg024_ጊም_hamer_motion,85,85,25.0,False,0.0,0,,0,,0,,85,,True,170,0.1085,0.0218
+lljcDn1sCPw_seg025_ቆንጆ_hamer_motion,57,57,25.0,False,0.0,33,1-3 19-48,2,1-1 57-57,9,,57,,True,114,0.1114,0.0221
+lljcDn1sCPw_seg026_ምክንያቱም_hamer_motion,139,139,25.0,False,0.0,0,,1,139-139,0,,139,71,True,278,0.1465,0.0294
+lljcDn1sCPw_seg027_ይሆናል_hamer_motion,59,59,25.0,False,0.0,1,59-59,9,1-1 52-59,0,,59,,True,118,0.1323,0.0298
+lljcDn1sCPw_seg028_ጎብ_hamer_motion,71,71,25.0,False,0.0,21,41-61,1,71-71,0,,71,,True,142,0.1495,0.0301
+lljcDn1sCPw_seg029_ቢራ_hamer_motion,57,57,25.0,False,0.0,0,,5,1-5,0,,57,,True,114,0.144,0.0295
+lljcDn1sCPw_seg030_መለመን_hamer_motion,63,63,25.0,False,0.0,0,,0,,0,,63,,True,126,0.1401,0.0292
+lljcDn1sCPw_seg031_ጀርባ_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1104,0.0218
+lljcDn1sCPw_seg032_አመኑ_hamer_motion,113,113,25.0,False,0.0,0,,0,,0,,113,,True,226,0.1338,0.0267
+lljcDn1sCPw_seg033_ደወል_hamer_motion,83,83,25.0,False,0.0,7,1-5 82-83,0,,0,,83,,True,166,0.1163,0.0258
+lljcDn1sCPw_seg034_ከታች_hamer_motion,79,79,25.0,False,0.0,3,77-79,1,79-79,0,,79,,True,158,0.109,0.0222
+lljcDn1sCPw_seg035_ቀበቶ_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.0843,0.0174
+lljcDn1sCPw_seg036_ምርጥ_hamer_motion,65,65,25.0,False,0.0,0,,8,1-8,0,,65,,True,130,0.1534,0.0353
+lljcDn1sCPw_seg037_መካከል_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.1381,0.0279
+lljcDn1sCPw_seg038_መጽሐፍ_ቀዱስ_hamer_motion,59,59,25.0,False,0.0,0,,0,,0,,59,,True,118,0.1036,0.023
+lljcDn1sCPw_seg039_ብስክሌት_hamer_motion,73,73,25.0,False,0.0,0,,0,,0,,73,,True,146,0.1553,0.0313
+lljcDn1sCPw_seg040_ጨረታ_hamer_motion,92,92,25.0,False,0.0,0,,0,,1,,92,,True,184,0.0923,0.0177
+lljcDn1sCPw_seg041_ትልቅ_hamer_motion,77,77,25.0,False,0.0,1,1-1,3,1-3,0,,77,,True,154,0.1035,0.0204
+lljcDn1sCPw_seg042_ትልቅ_hamer_motion,75,75,25.0,False,0.0,0,,1,75-75,0,,75,,True,150,0.1554,0.0314
+lljcDn1sCPw_seg043_ቢሲዮን_hamer_motion,53,53,25.0,False,0.0,3,51-53,1,53-53,0,,53,,True,106,0.1363,0.0287
+lljcDn1sCPw_seg044_ወፍ_hamer_motion,77,77,25.0,False,0.0,6,1-3 75-77,2,1-2,0,,77,,True,154,0.1658,0.0351
+lljcDn1sCPw_seg045_ብር_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.1151,0.0231
+lljcDn1sCPw_seg046_ብር_hamer_motion,49,49,25.0,False,0.0,3,47-49,1,49-49,0,,49,,True,98,0.091,0.0182
+lljcDn1sCPw_seg047_የልደት_hamer_motion,173,173,25.0,False,0.0,1,173-173,0,,0,,173,19 94 104 109 114 150,True,346,0.1126,0.0224
+lljcDn1sCPw_seg048_ብስኩት_hamer_motion,86,86,25.0,False,0.0,4,1-4,0,,1,,86,,True,172,0.084,0.017
+lljcDn1sCPw_seg049_ነከሰ_hamer_motion,57,57,25.0,False,0.0,6,52-57,8,1-6 56-57,0,,57,,True,114,0.1815,0.037
+lljcDn1sCPw_seg050_ትንሽ_hamer_motion,51,51,25.0,False,0.0,14,1-4 42-51,9,1-6 49-51,0,,51,,True,102,0.1303,0.0282
+lljcDn1sCPw_seg051_መራራ_hamer_motion,101,101,25.0,False,0.0,2,1-2,0,,0,,101,,True,202,0.1381,0.0275
+lljcDn1sCPw_seg052_ጥቁር_ሰሌዳ_hamer_motion,87,87,25.0,False,0.0,15,1-1 60-73,0,,0,,87,,True,174,0.1393,0.0299
+lljcDn1sCPw_seg053_ጥቁር_hamer_motion,79,79,25.0,False,0.0,5,75-79,0,,0,,79,,True,158,0.0943,0.0198
+lljcDn1sCPw_seg054_ብርድ_ልብስ_hamer_motion,79,79,25.0,False,0.0,1,1-1,0,,0,,79,,True,158,0.1097,0.0228
+lljcDn1sCPw_seg055_በረከት_hamer_motion,81,81,25.0,False,0.0,4,1-4,0,,0,,81,17,True,162,0.0873,0.019
+lljcDn1sCPw_seg056_ዓይነ_hamer_motion,101,101,25.0,False,0.0,0,,5,1-5,19,,101,,True,202,0.115,0.0234
+lljcDn1sCPw_seg057_አግድ_hamer_motion,85,85,25.0,False,0.0,0,,3,83-85,0,,85,,True,170,0.2143,0.0418
+lljcDn1sCPw_seg058_ደም_hamer_motion,82,82,25.0,False,0.0,3,80-82,0,,1,,82,,True,164,0.1386,0.0282
+lljcDn1sCPw_seg059_ሰማያዊ_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,,True,162,0.0586,0.0116
+lljcDn1sCPw_seg060_ጀልባ_hamer_motion,88,88,25.0,False,0.0,0,,0,,1,,88,,True,176,0.1244,0.0258
+lljcDn1sCPw_seg061_አካል_hamer_motion,71,71,25.0,False,0.0,1,71-71,0,,0,,71,,True,142,0.1062,0.0211
+lljcDn1sCPw_seg062_ማፍላት_hamer_motion,89,89,25.0,False,0.0,0,,0,,0,,89,20 39 48,True,178,0.1424,0.0283
+lljcDn1sCPw_seg063_ቀረቀረብሎን_hamer_motion,87,87,25.0,False,0.0,5,1-1 84-87,0,,0,,87,,True,174,0.139,0.0269
+lljcDn1sCPw_seg064_ቦምብ_hamer_motion,77,77,25.0,False,0.0,0,,9,1-8 77-77,0,,77,,True,154,0.1421,0.03
+lljcDn1sCPw_seg065_አጥንት_hamer_motion,73,73,25.0,False,0.0,3,71-73,1,73-73,0,,73,,True,146,0.1249,0.0267
+lljcDn1sCPw_seg066_ቦታ_ማስያዣ_hamer_motion,108,108,25.0,False,0.0,4,105-108,4,105-108,1,,108,,True,216,0.1647,0.0341
+lljcDn1sCPw_seg067_መጽሐፍ_hamer_motion,99,99,25.0,False,0.0,0,,0,,0,,99,,True,198,0.1165,0.0236
+lljcDn1sCPw_seg068_አሰልቺ_ነው_hamer_motion,79,79,25.0,False,0.0,7,73-79,0,,0,,79,,True,158,0.1512,0.0298
+lljcDn1sCPw_seg069_የተወለደ_hamer_motion,73,73,25.0,False,0.0,3,1-2 73-73,1,1-1,0,,73,,True,146,0.1103,0.0233
+lljcDn1sCPw_seg070_ብድር_hamer_motion,79,79,25.0,False,0.0,1,79-79,0,,0,,79,,True,158,0.0702,0.0137
+lljcDn1sCPw_seg071_አለቃ_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,,True,134,0.0824,0.0171
+lljcDn1sCPw_seg072_ሁለቱንም_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,,True,134,0.1436,0.0286
+lljcDn1sCPw_seg073_ጠርመሻ_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,,True,142,0.1616,0.0325
+lljcDn1sCPw_seg074_ጎድጓዳ_ሳህን_hamer_motion,57,57,25.0,False,0.0,1,1-1,1,1-1,0,,57,,True,114,0.1083,0.0226
+lljcDn1sCPw_seg075_ቡጢ_hamer_motion,50,50,25.0,False,0.0,3,1-3,3,1-2 50-50,1,,50,,True,100,0.073,0.0185
+lljcDn1sCPw_seg076_ሳጥን_hamer_motion,49,49,25.0,False,0.0,0,,0,,0,,49,,True,98,0.1014,0.022
+lljcDn1sCPw_seg077_ሳጥን_hamer_motion,29,29,25.0,False,0.0,0,,0,,0,,29,,True,58,0.119,0.023
+lljcDn1sCPw_seg078_ወንድ_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.2041,0.0412
+lljcDn1sCPw_seg079_ወንድ_hamer_motion,61,61,25.0,False,0.0,1,61-61,0,,0,,61,5,True,122,0.1427,0.0296
+lljcDn1sCPw_seg080_ብሬይል_hamer_motion,93,93,25.0,False,0.0,1,1-1,0,,0,,93,,True,186,0.137,0.0319
+lljcDn1sCPw_seg081_ጡት_መያዣ_hamer_motion,96,96,25.0,False,0.0,3,1-2 96-96,0,,1,,96,,True,192,0.0835,0.0181
+lljcDn1sCPw_seg082_ቀርንጫፍ_hamer_motion,66,66,25.0,False,0.0,3,64-66,3,64-66,1,,66,,True,132,0.0816,0.0179
+lljcDn1sCPw_seg083_ደፋርሮኞሽ_hamer_motion,90,90,25.0,False,0.0,0,,0,,1,,90,,True,180,0.0786,0.0168
+lljcDn1sCPw_seg084_ቁርስ_hamer_motion,73,73,25.0,False,0.0,0,,0,,0,,73,,True,146,0.1408,0.0282
+lljcDn1sCPw_seg085_ጡት_ማጥባት_hamer_motion,77,77,25.0,False,0.0,5,73-77,0,,0,,77,,True,154,0.15,0.0323
+lljcDn1sCPw_seg086_ጡት_hamer_motion,91,91,25.0,False,0.0,4,1-4,0,,0,,91,,True,182,0.0948,0.0196
+lljcDn1sCPw_seg087_ትንፋሽ_hamer_motion,103,103,25.0,False,0.0,15,1-1 84-96 103-103,10,1-10,0,,103,,True,206,0.1386,0.0279
+lljcDn1sCPw_seg088_ሙሽራ_hamer_motion,91,91,25.0,False,0.0,1,91-91,2,1-1 91-91,0,,91,,True,182,0.0999,0.0216
+lljcDn1sCPw_seg089_ድልድይ_hamer_motion,87,87,25.0,False,0.0,4,1-4,2,1-2,0,,87,,True,174,0.1849,0.0362
+lljcDn1sCPw_seg090_ብሩህ_hamer_motion,63,63,25.0,False,0.0,1,63-63,1,63-63,5,63-63,63,,True,125,0.1152,0.0257
+lljcDn1sCPw_seg091_ማሰራጨት_hamer_motion,88,88,25.0,False,0.0,2,1-2,0,,1,,88,,True,176,0.1518,0.0324
+lljcDn1sCPw_seg092_ወንድም_hamer_motion,105,105,25.0,False,0.0,0,,0,,0,,105,,True,210,0.1113,0.0243
+lljcDn1sCPw_seg093_ቡቃያ_hamer_motion,97,97,25.0,False,0.0,3,95-97,3,95-97,0,,97,,True,194,0.1575,0.0317
+lljcDn1sCPw_seg094_ብናማ_hamer_motion,105,105,25.0,False,0.0,10,1-7 103-105,1,105-105,0,,105,,True,210,0.0986,0.0193
+lljcDn1sCPw_seg095_ብሩሽ_hamer_motion,68,68,25.0,False,0.0,0,,3,1-3,1,,68,,True,136,0.101,0.0215
+lljcDn1sCPw_seg096_አረፋ_hamer_motion,107,107,25.0,False,0.0,0,,0,,0,,107,,True,214,0.1445,0.0301
+lljcDn1sCPw_seg097_ባልዲ_hamer_motion,57,57,25.0,False,0.0,0,,0,,0,,57,,True,114,0.2269,0.0422
+lljcDn1sCPw_seg098_ገንቢ_hamer_motion,97,97,25.0,False,0.0,3,95-97,0,,0,,97,,True,194,0.0874,0.0176
+lljcDn1sCPw_seg099_ሕንፃ_hamer_motion,28,28,25.0,False,0.0,0,,1,28-28,1,,28,,True,56,0.1335,0.0285
+lljcDn1sCPw_seg100_ሕንፃ_hamer_motion,26,26,25.0,False,0.0,0,,0,,1,,26,,True,52,0.0848,0.0254
+lljcDn1sCPw_seg101_ሕንፃ_hamer_motion,20,20,25.0,False,0.0,0,,0,,1,,20,,True,40,0.0851,0.0225
+lljcDn1sCPw_seg102_መገንባት_hamer_motion,97,97,25.0,False,0.0,0,,0,,0,,97,,True,194,0.1912,0.0389
+lljcDn1sCPw_seg103_ልምፖል_hamer_motion,107,107,25.0,False,0.0,0,,4,1-4,0,,107,,True,214,0.0933,0.0198
+lljcDn1sCPw_seg104_ጉልበተኛ_hamer_motion,63,63,25.0,False,0.0,17,1-1 48-63,2,62-63,0,,63,,True,126,0.1179,0.0253
+lljcDn1sCPw_seg105_ቡን_hamer_motion,73,73,25.0,False,0.0,9,1-6 71-73,0,,0,,73,,True,146,0.1667,0.034
+lljcDn1sCPw_seg106_ይቃጠላል_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.1231,0.0264
+lljcDn1sCPw_seg107_ተቀበረ_hamer_motion,79,79,25.0,False,0.0,4,1-1 77-79,4,1-1 77-79,0,,79,12 17,True,158,0.137,0.0273
+lljcDn1sCPw_seg108_ንግድ_hamer_motion,68,68,25.0,False,0.0,1,68-68,7,1-3 65-68,1,,68,,True,136,0.1289,0.0264
+lljcDn1sCPw_seg109_ስራ_የሚበዛበት_hamer_motion,75,75,25.0,False,0.0,2,1-2,6,70-75,0,,75,,True,150,0.1049,0.0201
+lljcDn1sCPw_seg110_ግን_hamer_motion,67,67,25.0,False,0.0,1,67-67,1,67-67,0,,67,,True,134,0.1204,0.0282
+lljcDn1sCPw_seg111_ቢራቢሮ_hamer_motion,99,99,25.0,False,0.0,0,,1,1-1,0,,99,,True,198,0.066,0.0133
+lljcDn1sCPw_seg112_አዝራሮች_hamer_motion,68,68,25.0,False,0.0,2,1-2,0,,1,,68,,True,136,0.0627,0.0128
+lljcDn1sCPw_seg113_ግዛ_hamer_motion,57,57,25.0,False,0.0,0,,0,,0,,57,,True,114,0.1155,0.0245
+mKFTCcNwMAo_seg001_ክተትባት_hamer_motion,87,87,25.0,False,0.0,72,8-76 85-87,3,85-87,0,,87,,True,174,0.1441,0.0287
+mKFTCcNwMAo_seg002_ብልት_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.2194,0.044
+mKFTCcNwMAo_seg003_ሸለቆ_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.1502,0.031
+mKFTCcNwMAo_seg004_አትከልት_hamer_motion,101,101,25.0,False,0.0,1,1-1,0,,0,,101,,True,202,0.1698,0.0346
+mKFTCcNwMAo_seg005_በጣም_hamer_motion,71,71,25.0,False,0.0,10,1-10,0,,0,,71,7,True,142,0.0705,0.0144
+mKFTCcNwMAo_seg006_ንዝረት_hamer_motion,115,115,25.0,False,0.0,1,115-115,1,115-115,0,,115,,True,230,0.243,0.0492
+mKFTCcNwMAo_seg007_ምክትል_ፕሬዚዳንት_hamer_motion,102,102,25.0,False,0.0,0,,0,,1,,102,,True,204,0.1186,0.0241
+mKFTCcNwMAo_seg008_ድል_hamer_motion,80,80,25.0,False,0.0,0,,0,,1,,80,,True,160,0.1357,0.027
+mKFTCcNwMAo_seg009_ቪዲዮ_hamer_motion,87,87,25.0,False,0.0,8,1-1 81-87,4,84-87,25,,87,7,True,174,0.1646,0.0345
+mKFTCcNwMAo_seg010_መንደር_hamer_motion,108,108,25.0,False,0.0,2,1-1 108-108,1,1-1,1,,108,,True,216,0.1498,0.0324
+mKFTCcNwMAo_seg011_መንደር_hamer_motion,89,89,25.0,False,0.0,1,89-89,6,1-3 87-89,0,,89,,True,178,0.1958,0.0385
+mKFTCcNwMAo_seg012_ቫይረስ_hamer_motion,85,85,25.0,False,0.0,0,,0,,0,,85,8,True,170,0.1454,0.0288
+mKFTCcNwMAo_seg013_ቪዛ_hamer_motion,80,80,25.0,False,0.0,4,77-80,0,,1,,80,,True,160,0.1139,0.0241
+mKFTCcNwMAo_seg014_ራዕይ_hamer_motion,86,86,25.0,False,0.0,0,,0,,1,,86,16 25 73,True,172,0.0983,0.0203
+mKFTCcNwMAo_seg015_ጉብኝት_hamer_motion,107,107,25.0,False,0.0,0,,0,,0,,107,,True,214,0.0964,0.0213
+mKFTCcNwMAo_seg016_የቃላት_ዝርዝር_hamer_motion,92,92,25.0,False,0.0,15,1-9 87-92,5,1-1 89-92,1,,92,,True,184,0.0929,0.0176
+mKFTCcNwMAo_seg017_ድምጽ_hamer_motion,74,74,25.0,False,0.0,12,1-9 72-74,4,1-1 72-74,1,,74,,True,148,0.112,0.0243
+mKFTCcNwMAo_seg018_የአሳተ_ጎመራ_hamer_motion,84,84,25.0,False,0.0,2,1-1 84-84,5,1-5,1,,84,,True,168,0.1687,0.0371
+mKFTCcNwMAo_seg019_በፈቃደኝነት_hamer_motion,78,78,25.0,False,0.0,1,1-1,4,1-1 76-78,1,,78,,True,156,0.1417,0.0283
+mKFTCcNwMAo_seg020_ጉውከክ_hamer_motion,85,85,25.0,False,0.0,1,1-1,2,1-2,0,,85,,True,170,0.0795,0.0175
+mKFTCcNwMAo_seg021_ድምጽ_መስጠት_hamer_motion,126,126,25.0,False,0.0,0,,0,,1,,126,,True,252,0.1723,0.0343
+mKFTCcNwMAo_seg022_ደሞዝ_hamer_motion,85,85,25.0,False,0.0,0,,1,85-85,0,,85,,True,170,0.1182,0.0247
+mKFTCcNwMAo_seg023_ወገብ_hamer_motion,82,82,25.0,False,0.0,1,82-82,0,,1,,82,,True,164,0.3874,0.118
+mKFTCcNwMAo_seg024_ጠብቅ_hamer_motion,96,96,25.0,False,0.0,1,96-96,1,96-96,1,,96,,True,192,0.1071,0.0212
+mKFTCcNwMAo_seg025_ዋሰቀሰ_hamer_motion,87,87,25.0,False,0.0,3,85-87,1,87-87,0,,87,,True,174,0.1572,0.0324
+mKFTCcNwMAo_seg026_የአግር_ጉዞ_hamer_motion,74,74,25.0,False,0.0,0,,0,,20,,74,,True,148,0.1947,0.0381
+mKFTCcNwMAo_seg027_የአግር_ጉዞ_hamer_motion,18,18,25.0,False,0.0,1,18-18,1,18-18,1,,18,,True,36,0.1295,0.0302
+mKFTCcNwMAo_seg028_ግድግዳ_hamer_motion,116,116,25.0,False,0.0,3,114-116,0,,1,,116,,True,232,0.1078,0.0219
+mKFTCcNwMAo_seg029_መፍሰግ_hamer_motion,96,96,25.0,False,0.0,0,,0,,1,,96,,True,192,0.1639,0.0323
+mKFTCcNwMAo_seg030_ፍላጎት_hamer_motion,81,81,25.0,False,0.0,8,1-3 77-81,3,79-81,0,,81,,True,162,0.1068,0.0214
+mKFTCcNwMAo_seg031_ጦርነት_hamer_motion,65,65,25.0,False,0.0,0,,0,,0,,65,7 12 57,True,130,0.1418,0.0289
+mKFTCcNwMAo_seg032_ሙቅ_hamer_motion,63,63,25.0,False,0.0,0,,0,,0,,63,,True,126,0.1035,0.0213
+mKFTCcNwMAo_seg033_ጦርነት_hamer_motion,80,80,25.0,False,0.0,1,80-80,1,80-80,1,,80,10,True,160,0.1215,0.0244
+mKFTCcNwMAo_seg034_ማስጠንቀቂያ_hamer_motion,85,85,25.0,False,0.0,6,1-4 84-85,9,1-4 81-85,0,,85,,True,170,0.1558,0.0312
+mKFTCcNwMAo_seg035_ማጠብ_hamer_motion,110,110,25.0,False,0.0,1,1-1,0,,1,,110,,True,220,0.149,0.0347
+mKFTCcNwMAo_seg036_ቆሻሻ_hamer_motion,65,65,25.0,False,0.0,0,,0,,0,,65,,True,130,0.1357,0.0269
+mKFTCcNwMAo_seg037_የእጅ_ሰኣት_hamer_motion,55,55,25.0,False,0.0,1,1-1,2,1-1 55-55,0,,55,,True,110,0.164,0.0357
+mKFTCcNwMAo_seg038_ማየት_hamer_motion,76,76,25.0,False,0.0,1,76-76,2,75-76,1,,76,,True,152,0.0635,0.0139
+mKFTCcNwMAo_seg039_የውሃ_ቧንቧ_hamer_motion,92,92,25.0,False,0.0,3,90-92,1,92-92,1,,92,,True,184,0.1544,0.0308
+mKFTCcNwMAo_seg040_ፏፏቴ_hamer_motion,86,86,25.0,False,0.0,0,,0,,1,,86,,True,172,0.1121,0.0258
+mKFTCcNwMAo_seg041_ውሃ_hamer_motion,71,71,25.0,False,0.0,0,,7,1-5 70-71,0,,71,,True,142,0.1052,0.0224
+mKFTCcNwMAo_seg042_መንገድ_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,,True,158,0.1312,0.0263
+mKFTCcNwMAo_seg043_ደካማ_hamer_motion,73,73,25.0,False,0.0,0,,0,,0,,73,,True,146,0.1359,0.0292
+mKFTCcNwMAo_seg044_የአየር_ሁኔታ_hamer_motion,192,192,25.0,False,0.0,1,1-1,0,,6,,192,115,True,384,0.1432,0.0296
+mKFTCcNwMAo_seg045_ሳምንት_hamer_motion,70,70,25.0,False,0.0,0,,0,,1,,70,,True,140,0.1473,0.0283
+mKFTCcNwMAo_seg046_ሚዛን_hamer_motion,105,105,25.0,False,0.0,0,,0,,0,,105,,True,210,0.1483,0.0297
+mKFTCcNwMAo_seg047_መጣህ_hamer_motion,87,87,25.0,False,0.0,1,87-87,1,87-87,0,,87,,True,174,0.1166,0.0232
+mKFTCcNwMAo_seg048_መልካም_hamer_motion,78,78,25.0,False,0.0,1,78-78,1,1-1,1,,78,,True,156,0.1474,0.0284
+mKFTCcNwMAo_seg049_እኛ_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.1399,0.0287
+mKFTCcNwMAo_seg050_እርጥብ_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,9 14 69,True,162,0.0896,0.0176
+mKFTCcNwMAo_seg051_ምን_hamer_motion,59,59,25.0,False,0.0,5,55-59,0,,0,,59,,True,118,0.0521,0.0108
+mKFTCcNwMAo_seg052_ስንዴ_hamer_motion,107,107,25.0,False,0.0,1,107-107,1,107-107,15,,107,41,True,214,0.1512,0.0309
+mKFTCcNwMAo_seg053_ተሽከርካሪ_ወንበር_hamer_motion,63,63,25.0,False,0.0,6,58-63,0,,0,,63,,True,126,0.2482,0.046
+mKFTCcNwMAo_seg054_ኣሽከረከር_hamer_motion,72,72,25.0,False,0.0,0,,0,,1,,72,,True,144,0.1341,0.0311
+mKFTCcNwMAo_seg055_መቼ_hamer_motion,75,75,25.0,False,0.0,2,74-75,1,75-75,0,,75,,True,150,0.087,0.0185
+mKFTCcNwMAo_seg056_የተ_hamer_motion,72,72,25.0,False,0.0,4,1-1 70-72,0,,1,,72,,True,144,0.114,0.0238
+mKFTCcNwMAo_seg057_የተ_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,,True,158,0.0968,0.0199
+mKFTCcNwMAo_seg058_ዊስኪ_hamer_motion,65,65,25.0,False,0.0,8,1-4 62-65,0,,0,,65,5 59,True,130,0.1039,0.0196
+mKFTCcNwMAo_seg059_በፉጨት_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,,True,134,0.1077,0.0221
+mKFTCcNwMAo_seg060_ገጭ_hamer_motion,61,61,25.0,False,0.0,4,1-2 60-61,2,1-2,0,,61,,True,122,0.0553,0.0115
+mKFTCcNwMAo_seg061_ማን_hamer_motion,89,89,25.0,False,0.0,0,,0,,0,,89,83,True,178,0.0851,0.0173
+mKFTCcNwMAo_seg062_እንዴት_hamer_motion,70,70,25.0,False,0.0,3,1-3,0,,12,,70,,True,140,0.0843,0.0172
+mKFTCcNwMAo_seg063_ሚስት_hamer_motion,67,67,25.0,False,0.0,1,67-67,2,1-2,0,,67,,True,134,0.1299,0.0261
+mKFTCcNwMAo_seg064_ፈቃደኛ_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.1427,0.029
+mKFTCcNwMAo_seg065_ፈቃድ_hamer_motion,75,75,25.0,False,0.0,0,,1,1-1,0,,75,,True,150,0.1521,0.0318
+mKFTCcNwMAo_seg066_ነፋስ_hamer_motion,51,51,25.0,False,0.0,0,,0,,0,,51,,True,102,0.1325,0.0291
+mKFTCcNwMAo_seg067_ነፋስ_hamer_motion,21,21,25.0,False,0.0,0,,0,,0,,21,,True,42,0.1458,0.0282
+mKFTCcNwMAo_seg068_መስኮት_hamer_motion,77,77,25.0,False,0.0,0,,0,,11,,77,,True,154,0.091,0.0195
+mKFTCcNwMAo_seg069_ወይን_hamer_motion,89,89,25.0,False,0.0,1,89-89,2,88-89,0,,89,,True,178,0.0983,0.0199
+mKFTCcNwMAo_seg070_ወይን_hamer_motion,67,67,25.0,False,0.0,6,62-67,3,1-2 67-67,0,,67,8,True,134,0.1871,0.0388
+mKFTCcNwMAo_seg071_አሸናፊ_hamer_motion,61,61,25.0,False,0.0,0,,0,,0,,61,,True,122,0.0846,0.0184
+mKFTCcNwMAo_seg072_ሸቦ_hamer_motion,97,97,25.0,False,0.0,2,1-1 97-97,0,,0,,97,,True,194,0.0752,0.0147
+mKFTCcNwMAo_seg073_ብልህ_hamer_motion,75,75,25.0,False,0.0,1,1-1,0,,0,,75,,True,150,0.1817,0.0361
+mKFTCcNwMAo_seg074_ምኞት_hamer_motion,109,109,25.0,False,0.0,0,,0,,0,,109,,True,218,0.1174,0.0246
+mKFTCcNwMAo_seg075_ጠንቋይ_hamer_motion,74,74,25.0,False,0.0,14,39-51 74-74,1,74-74,1,,74,13 32 41,True,148,0.1176,0.0235
+mKFTCcNwMAo_seg076_ከ_ጋር_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.1182,0.0261
+mKFTCcNwMAo_seg077_ያለ_hamer_motion,53,53,25.0,False,0.0,0,,0,,0,,53,,True,106,0.1154,0.0234
+mKFTCcNwMAo_seg078_ምስከር_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,,True,162,0.1378,0.0263
+mKFTCcNwMAo_seg079_ሴት_hamer_motion,93,93,25.0,False,0.0,4,1-1 91-93,3,1-1 92-93,0,,93,,True,186,0.1387,0.0279
+mKFTCcNwMAo_seg080_ግሩም_hamer_motion,51,51,25.0,False,0.0,0,,0,,0,,51,,True,102,0.102,0.0221
+mKFTCcNwMAo_seg081_ግሩም_hamer_motion,20,20,25.0,False,0.0,4,1-1 18-20,0,,1,,20,,True,40,0.1128,0.0253
+mKFTCcNwMAo_seg082_እንጨት_hamer_motion,97,97,25.0,False,0.0,0,,0,,0,,97,,True,194,0.1556,0.0298
+mKFTCcNwMAo_seg083_የእንጨት_ስራ_hamer_motion,88,88,25.0,False,0.0,0,,0,,1,,88,,True,176,0.0951,0.0199
+mKFTCcNwMAo_seg084_ቃል_hamer_motion,93,93,25.0,False,0.0,7,1-2 89-93,2,1-2,0,,93,,True,186,0.0486,0.0096
+mKFTCcNwMAo_seg085_ሠራተኛ_hamer_motion,79,79,25.0,False,0.0,3,1-3,0,,0,,79,,True,158,0.0915,0.0194
+mKFTCcNwMAo_seg086_ሥራ_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.1533,0.0295
+mKFTCcNwMAo_seg087_ዓለም_hamer_motion,87,87,25.0,False,0.0,2,86-87,1,87-87,17,,87,,True,174,0.1544,0.0307
+mKFTCcNwMAo_seg088_ጭንቀት_hamer_motion,80,80,25.0,False,0.0,0,,5,1-5,1,,80,21 26,True,160,0.1215,0.0264
+mKFTCcNwMAo_seg089_ጭንቀት_hamer_motion,75,75,25.0,False,0.0,1,1-1,1,1-1,0,,75,,True,150,0.1681,0.0399
+mKFTCcNwMAo_seg090_ጭንቀት_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1198,0.0252
+mKFTCcNwMAo_seg091_ቁስል_hamer_motion,73,73,25.0,False,0.0,1,73-73,0,,0,,73,,True,146,0.1544,0.0315
+mKFTCcNwMAo_seg092_ጠመዘዘ_hamer_motion,83,83,25.0,False,0.0,1,83-83,0,,0,,83,,True,166,0.069,0.0155
+mKFTCcNwMAo_seg093_ስህተት_hamer_motion,63,63,25.0,False,0.0,0,,0,,0,,63,,True,126,0.1016,0.0212
+mKFTCcNwMAo_seg094_መጻፍ_hamer_motion,68,68,25.0,False,0.0,0,,0,,1,,68,,True,136,0.1149,0.022
+nYZo0w9XJhM_seg001_ሕመም_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.0638,0.0132
+nYZo0w9XJhM_seg002_ቀለም_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.0861,0.017
+nYZo0w9XJhM_seg003_ፓንኬክ_hamer_motion,71,71,25.0,False,0.0,1,71-71,1,71-71,0,,71,,True,142,0.091,0.0198
+nYZo0w9XJhM_seg004_ሱሪ_hamer_motion,72,72,25.0,False,0.0,3,1-1 71-72,0,,1,,72,,True,144,0.1117,0.0216
+nYZo0w9XJhM_seg005_ፓፓያ_hamer_motion,101,101,25.0,False,0.0,1,101-101,1,101-101,0,,101,,True,202,0.1905,0.0379
+nYZo0w9XJhM_seg006_ወረቀት_hamer_motion,94,94,25.0,False,0.0,1,94-94,4,1-3 94-94,1,,94,,True,188,0.1038,0.0207
+nYZo0w9XJhM_seg007_ሞጽ_hamer_motion,78,78,25.0,False,0.0,1,1-1,0,,1,,78,9,True,156,0.0651,0.0134
+nYZo0w9XJhM_seg008_ወላጅ_hamer_motion,81,81,25.0,False,0.0,1,1-1,1,1-1,17,,81,,True,162,0.1355,0.0272
+nYZo0w9XJhM_seg009_ፓርላማ_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,,True,134,0.1222,0.0268
+nYZo0w9XJhM_seg010_ማለፍ_hamer_motion,74,74,25.0,False,0.0,0,,0,,1,,74,16 30 35,True,148,0.123,0.026
+nYZo0w9XJhM_seg011_ፓስፖርት_hamer_motion,49,49,25.0,False,0.0,1,49-49,1,49-49,0,,49,,True,98,0.1117,0.0211
+nYZo0w9XJhM_seg012_ፓስታ_hamer_motion,91,91,25.0,False,0.0,0,,2,1-1 91-91,0,,91,,True,182,0.1316,0.0264
+nYZo0w9XJhM_seg013_ያለፈ_hamer_motion,68,68,25.0,False,0.0,13,1-12 68-68,1,68-68,1,,68,,True,136,0.1291,0.0294
+nYZo0w9XJhM_seg014_ተዕግስት_hamer_motion,105,105,25.0,False,0.0,4,102-105,0,,0,,105,,True,210,0.1032,0.0207
+nYZo0w9XJhM_seg015_መክፈል_hamer_motion,53,53,25.0,False,0.0,1,1-1,0,,0,,53,,True,106,0.0861,0.0199
+nYZo0w9XJhM_seg016_ሰላም_hamer_motion,89,89,25.0,False,0.0,3,87-89,1,89-89,0,,89,14,True,178,0.1063,0.0245
+nYZo0w9XJhM_seg017_ኮከ_hamer_motion,85,85,25.0,False,0.0,3,83-85,0,,0,,85,,True,170,0.0955,0.0183
+nYZo0w9XJhM_seg018_ኦቾሎኒ_hamer_motion,67,67,25.0,False,0.0,5,63-67,0,,0,,67,,True,134,0.1082,0.0227
+nYZo0w9XJhM_seg019_ቁዳ_hamer_motion,73,73,25.0,False,0.0,1,73-73,0,,0,,73,,True,146,0.0901,0.0174
+nYZo0w9XJhM_seg020_ሸንትን_hamer_motion,67,67,25.0,False,0.0,2,1-2,2,1-1 67-67,0,,67,,True,134,0.1948,0.0389
+nYZo0w9XJhM_seg021_መቀረጫ_hamer_motion,72,72,25.0,False,0.0,11,1-7 69-72,1,1-1,1,,72,,True,144,0.1001,0.0219
+nYZo0w9XJhM_seg022_እርሳስ_hamer_motion,65,65,25.0,False,0.0,0,,5,1-4 65-65,0,,65,,True,130,0.068,0.0134
+nYZo0w9XJhM_seg023_ብልት_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,,True,142,0.0955,0.0184
+nYZo0w9XJhM_seg024_ብዕር_hamer_motion,83,83,25.0,False,0.0,6,1-6,0,,0,,83,,True,166,0.1232,0.0262
+nYZo0w9XJhM_seg025_ጡረታ_hamer_motion,103,103,25.0,False,0.0,2,102-103,0,,0,,103,,True,206,0.109,0.0228
+nYZo0w9XJhM_seg026_ጡረታ_hamer_motion,44,44,25.0,False,0.0,5,1-5,1,1-1,1,,44,,True,88,0.0854,0.0176
+nYZo0w9XJhM_seg027_ሰዎች_hamer_motion,80,80,25.0,False,0.0,1,80-80,2,79-80,1,,80,,True,160,0.136,0.0278
+nYZo0w9XJhM_seg028_በመቶ_hamer_motion,75,75,25.0,False,0.0,3,1-3,0,,0,,75,,True,150,0.1434,0.0294
+nYZo0w9XJhM_seg029_ፍጹም_hamer_motion,53,53,25.0,False,0.0,1,1-1,0,,0,,53,,True,106,0.1502,0.0314
+nYZo0w9XJhM_seg030_ቋሚ_hamer_motion,77,77,25.0,False,0.0,1,77-77,1,77-77,0,,77,,True,154,0.1564,0.0306
+nYZo0w9XJhM_seg031_ግለሰብ_hamer_motion,97,97,25.0,False,0.0,0,,0,,0,,97,,True,194,0.1358,0.0275
+nYZo0w9XJhM_seg032_ፋርማሲ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.1463,0.0295
+nYZo0w9XJhM_seg033_ፍልስፍና_hamer_motion,66,66,25.0,False,0.0,7,60-66,0,,8,,66,,True,132,0.1414,0.0287
+nYZo0w9XJhM_seg034_ስልክ_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,,True,134,0.1502,0.0269
+nYZo0w9XJhM_seg035_ፎቶግራፍ_hamer_motion,81,81,25.0,False,0.0,0,,0,,5,,81,8 13,True,162,0.1094,0.0216
+nYZo0w9XJhM_seg036_ፎቶኮፒ_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1199,0.0234
+nYZo0w9XJhM_seg037_ፒያና_hamer_motion,77,77,25.0,False,0.0,9,1-2 71-77,1,77-77,0,,77,,True,154,0.1428,0.0296
+nYZo0w9XJhM_seg038_መምረጥ_hamer_motion,70,70,25.0,False,0.0,0,,0,,1,,70,,True,140,0.1441,0.034
+nYZo0w9XJhM_seg039_አርግብ_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.1657,0.0334
+nYZo0w9XJhM_seg040_አሳማ_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1776,0.0359
+nYZo0w9XJhM_seg041_ተራስ_hamer_motion,90,90,25.0,False,0.0,9,1-9,4,1-4,1,,90,,True,180,0.1153,0.0277
+nYZo0w9XJhM_seg042_የማጨስ_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,,True,162,0.21,0.0434
+nYZo0w9XJhM_seg043_የውሃ_ቱቦ_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.1756,0.0369
+nYZo0w9XJhM_seg044_ቦታ_hamer_motion,85,85,25.0,False,0.0,0,,0,,0,,85,,True,170,0.1181,0.0244
+nYZo0w9XJhM_seg045_ሽሩባፀጉር_መሰራገ_hamer_motion,77,77,25.0,False,0.0,0,,0,,0,,77,,True,154,0.0561,0.0132
+nYZo0w9XJhM_seg046_ዕቅድ_hamer_motion,91,91,25.0,False,0.0,6,1-2 88-91,0,,5,,91,73,True,182,0.1718,0.0341
+nYZo0w9XJhM_seg047_ፕላኔት_hamer_motion,84,84,25.0,False,0.0,0,,0,,1,,84,,True,168,0.1906,0.0395
+nYZo0w9XJhM_seg048_ዕቅድ_hamer_motion,103,103,25.0,False,0.0,0,,0,,0,,103,,True,206,0.1129,0.0229
+nYZo0w9XJhM_seg049_ሳህን_hamer_motion,99,99,25.0,False,0.0,0,,0,,0,,99,,True,198,0.135,0.0262
+nYZo0w9XJhM_seg050_በማጫወት_ካርዶች_hamer_motion,43,43,25.0,False,0.0,0,,3,41-43,0,,43,,True,86,0.1066,0.0217
+nYZo0w9XJhM_seg051_ተጫወተ_hamer_motion,90,90,25.0,False,0.0,0,,0,,1,,90,,True,180,0.1397,0.0293
+nYZo0w9XJhM_seg052_አባክህሽ_hamer_motion,92,92,25.0,False,0.0,0,,2,1-2,1,,92,,True,184,0.1075,0.0225
+nYZo0w9XJhM_seg053_ብዙ_hamer_motion,18,18,25.0,False,0.0,0,,0,,1,,18,,True,36,0.2353,0.0436
+nYZo0w9XJhM_seg054_ብዙ_hamer_motion,47,47,25.0,False,0.0,0,,0,,0,,47,,True,94,0.1478,0.0307
+nYZo0w9XJhM_seg055_ቧንቧ_hamer_motion,96,96,25.0,False,0.0,0,,0,,8,,96,,True,192,0.1804,0.0352
+nYZo0w9XJhM_seg056_ያጥብ_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,,True,158,0.1309,0.027
+nYZo0w9XJhM_seg057_ፖሊስ_hamer_motion,86,86,25.0,False,0.0,12,1-12,3,1-3,1,,86,80,True,172,0.135,0.0273
+nYZo0w9XJhM_seg058_ተሁት_hamer_motion,64,64,25.0,False,0.0,0,,0,,1,,64,60,True,128,0.1409,0.0286
+nYZo0w9XJhM_seg059_ፖለቲካ_hamer_motion,61,61,25.0,False,0.0,3,1-1 60-61,5,57-61,0,,61,,True,122,0.1552,0.0345
+nYZo0w9XJhM_seg060_ደሃደካማ_hamer_motion,83,83,25.0,False,0.0,1,1-1,26,1-1 51-71 80-83,0,53-71,83,,True,147,0.1527,0.03
+nYZo0w9XJhM_seg061_ፖፕ_ኩርን_hamer_motion,77,77,25.0,False,0.0,2,76-77,4,1-4,0,,77,,True,154,0.1306,0.0279
+nYZo0w9XJhM_seg062_ገንፎ_hamer_motion,78,78,25.0,False,0.0,6,1-6,0,,1,,78,,True,156,0.1871,0.0373
+nYZo0w9XJhM_seg063_ወደብ_hamer_motion,67,67,25.0,False,0.0,0,,0,,7,,67,10,True,134,0.1252,0.0255
+nYZo0w9XJhM_seg064_አዎንታዊ_hamer_motion,59,59,25.0,False,0.0,2,1-1 59-59,1,59-59,0,,59,,True,118,0.1172,0.0258
+nYZo0w9XJhM_seg065_ሊሆን_hamer_motion,72,72,25.0,False,0.0,4,1-1 70-72,3,1-1 71-72,1,,72,12,True,144,0.1163,0.0252
+nYZo0w9XJhM_seg066_የተለጠፈ_hamer_motion,48,48,25.0,False,0.0,1,48-48,3,1-1 47-48,1,,48,,True,96,0.0977,0.0205
+nYZo0w9XJhM_seg067_ድንች_hamer_motion,74,74,25.0,False,0.0,0,,0,,1,,74,,True,148,0.1183,0.0233
+nYZo0w9XJhM_seg068_ፓውንፌኗ_hamer_motion,99,99,25.0,False,0.0,0,,0,,0,,99,,True,198,0.0826,0.016
+nYZo0w9XJhM_seg069_ማፍሰስ_hamer_motion,74,74,25.0,False,0.0,13,1-2 64-74,18,14-29 73-74,1,,74,,True,148,0.1253,0.0265
+nYZo0w9XJhM_seg070_ኃይል_hamer_motion,73,73,25.0,False,0.0,5,1-2 71-73,1,73-73,0,,73,,True,146,0.1233,0.0252
+nYZo0w9XJhM_seg071_ልምምድ_hamer_motion,74,74,25.0,False,0.0,11,1-7 71-74,0,,1,,74,,True,148,0.0926,0.0183
+nYZo0w9XJhM_seg072_ምስጋና_hamer_motion,115,115,25.0,False,0.0,0,,0,,0,,115,111,True,230,0.0897,0.0179
+nYZo0w9XJhM_seg073_ጸልዩ_hamer_motion,97,97,25.0,False,0.0,0,,0,,0,,97,,True,194,0.0841,0.0166
+nYZo0w9XJhM_seg074_አርጉዝ_hamer_motion,63,63,25.0,False,0.0,0,,0,,0,,63,,True,126,0.1387,0.0281
+nYZo0w9XJhM_seg075_ዝግጅት_hamer_motion,79,79,25.0,False,0.0,2,78-79,1,79-79,0,,79,,True,158,0.1238,0.0254
+nYZo0w9XJhM_seg076_አቀራረብ_hamer_motion,88,88,25.0,False,0.0,2,1-1 88-88,0,,1,,88,,True,176,0.067,0.0142
+nYZo0w9XJhM_seg077_ፕሬዚደንተ_hamer_motion,74,74,25.0,False,0.0,1,74-74,0,,1,,74,,True,148,0.0697,0.0143
+nYZo0w9XJhM_seg078_ጫና_hamer_motion,74,74,25.0,False,0.0,6,1-1 70-74,2,73-74,1,,74,,True,148,0.1117,0.0236
+nYZo0w9XJhM_seg079_ቆንጆ_hamer_motion,60,60,25.0,False,0.0,47,1-3 10-50 58-60,3,58-60,6,,60,,True,120,0.1003,0.021
+nYZo0w9XJhM_seg080_ዋጋ_hamer_motion,55,55,25.0,False,0.0,4,52-55,0,,0,,55,7 22,True,110,0.1484,0.0305
+nYZo0w9XJhM_seg081_ዌስ_hamer_motion,71,71,25.0,False,0.0,1,1-1,1,1-1,0,,71,,True,142,0.0672,0.0137
+nYZo0w9XJhM_seg082_የመጀመሪያ_ደረጃ_hamer_motion,88,88,25.0,False,0.0,3,1-1 87-88,8,81-88,1,,88,,True,176,0.1947,0.0394
+nYZo0w9XJhM_seg083_ልዑል_hamer_motion,39,39,25.0,False,0.0,0,,2,1-2,0,,39,,True,78,0.146,0.0293
+nYZo0w9XJhM_seg084_ልዕልት_hamer_motion,45,45,25.0,False,0.0,0,,4,1-4,0,,45,,True,90,0.1231,0.0266
+nYZo0w9XJhM_seg085_አታሚ_hamer_motion,79,79,25.0,False,0.0,2,1-2,1,1-1,0,,79,,True,158,0.1925,0.0413
+nYZo0w9XJhM_seg086_አትም_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,8 13 66,True,166,0.1502,0.0307
+nYZo0w9XJhM_seg087_እስር_hamer_motion,93,93,25.0,False,0.0,0,,0,,0,,93,,True,186,0.0927,0.0189
+nYZo0w9XJhM_seg088_እስር_ቤት_hamer_motion,96,96,25.0,False,0.0,0,,0,,45,,96,,True,192,0.1323,0.0267
+nYZo0w9XJhM_seg089_ተግር_hamer_motion,79,79,25.0,False,0.0,1,1-1,1,1-1,0,,79,,True,158,0.177,0.0381
+nYZo0w9XJhM_seg090_ሙያ_hamer_motion,65,65,25.0,False,0.0,2,1-2,3,1-2 65-65,0,1-1,65,,True,129,0.1547,0.0292
+nYZo0w9XJhM_seg091_ተርፍ_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.1054,0.0215
+nYZo0w9XJhM_seg092_ፕሮግራም_hamer_motion,67,67,25.0,False,0.0,5,1-2 65-67,4,1-1 65-67,5,,67,,True,134,0.1657,0.0357
+nYZo0w9XJhM_seg093_ፕሮጀክት_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,11,True,142,0.0963,0.0203
+nYZo0w9XJhM_seg094_ፕሮጀክተር_hamer_motion,82,82,25.0,False,0.0,1,82-82,6,77-82,1,,82,,True,164,0.1433,0.03
+nYZo0w9XJhM_seg095_ቃል_hamer_motion,82,82,25.0,False,0.0,1,82-82,2,1-1 82-82,1,,82,12,True,164,0.1672,0.0333
+nYZo0w9XJhM_seg096_ማስረጃ_hamer_motion,71,71,25.0,False,0.0,0,,4,1-4,0,,71,,True,142,0.104,0.0244
+nYZo0w9XJhM_seg097_ተንቢት_ተናገር_hamer_motion,86,86,25.0,False,0.0,1,86-86,2,1-1 86-86,1,,86,,True,172,0.1268,0.0283
+nYZo0w9XJhM_seg098_መጠበቀ_hamer_motion,132,132,25.0,False,0.0,46,1-1 9-53,0,,1,,132,64,True,264,0.1378,0.031
+nYZo0w9XJhM_seg099_መጠበቅ_hamer_motion,103,103,25.0,False,0.0,1,103-103,0,,0,,103,7 12,True,206,0.0855,0.019
+nYZo0w9XJhM_seg100_ኩራት_hamer_motion,49,49,25.0,False,0.0,9,1-4 45-49,0,,0,,49,,True,98,0.1022,0.0227
+nYZo0w9XJhM_seg101_ይፋ_ማድረግ_hamer_motion,83,83,25.0,False,0.0,1,1-1,2,1-2,5,,83,,True,166,0.1568,0.0315
+nYZo0w9XJhM_seg102_አትም_hamer_motion,81,81,25.0,False,0.0,3,1-3,1,1-1,0,,81,7 12,True,162,0.1619,0.0322
+nYZo0w9XJhM_seg103_ጎትት_hamer_motion,103,103,25.0,False,0.0,0,,0,,25,,103,,True,206,0.1242,0.0274
+nYZo0w9XJhM_seg104_ቅጣት_hamer_motion,93,93,25.0,False,0.0,0,,0,,11,,93,,True,186,0.2186,0.0442
+nYZo0w9XJhM_seg105_ቦርሳ_hamer_motion,145,145,25.0,False,0.0,3,1-3,0,,0,,145,,True,290,0.1074,0.0227
+nYZo0w9XJhM_seg106_መግፋት_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,,True,142,0.1213,0.0251
+nYZo0w9XJhM_seg107_መጣ_hamer_motion,73,73,25.0,False,0.0,0,,0,,0,,73,,True,146,0.1116,0.0224
+nYZo0w9XJhM_seg108_ሩብ_hamer_motion,63,63,25.0,False,0.0,0,,0,,0,,63,,True,126,0.1284,0.0259
+nYZo0w9XJhM_seg109_ንግሥት_hamer_motion,62,62,25.0,False,0.0,3,1-3,1,1-1,1,,62,,True,124,0.2409,0.0503
+nYZo0w9XJhM_seg110_ንግሥት_hamer_motion,18,18,25.0,False,0.0,1,1-1,0,,1,,18,,True,36,0.2194,0.0445
+nYZo0w9XJhM_seg111_ጥያቄ_hamer_motion,73,73,25.0,False,0.0,15,1-1 10-23,0,,5,,73,,True,146,0.1174,0.0236
+nYZo0w9XJhM_seg112_ጸጥ_አለ_hamer_motion,230,230,25.0,False,0.0,3,1-2 230-230,11,220-230,20,,230,75 158,True,460,0.1364,0.0285
+nYZo0w9XJhM_seg113_ጥያቄ_hamer_motion,79,79,25.0,False,0.0,0,,0,,5,,79,,True,158,0.114,0.0232
+nYZo0w9XJhM_seg114_ቁርአን_hamer_motion,92,92,25.0,False,0.0,0,,0,,1,,92,,True,184,0.1165,0.0227
+rGK4KZ1Kro0_seg001_መካድ_hamer_motion,83,83,25.0,False,0.0,5,1-3 82-83,3,1-2 83-83,2,1-2,83,,True,162,0.112,0.0229
+rGK4KZ1Kro0_seg002_ችሎታ_hamer_motion,68,68,25.0,False,0.0,0,,0,,1,,68,10 28 51,True,136,0.1154,0.0231
+rGK4KZ1Kro0_seg003_አጠፋ_hamer_motion,72,72,25.0,False,0.0,0,,0,,1,,72,,True,144,0.1301,0.0276
+rGK4KZ1Kro0_seg004_ማስወረድ_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,60,True,134,0.1219,0.0253
+rGK4KZ1Kro0_seg005_ስለ_hamer_motion,59,59,25.0,False,0.0,3,57-59,0,,0,,59,,True,118,0.1771,0.04
+rGK4KZ1Kro0_seg006_ከላይ_hamer_motion,73,73,25.0,False,0.0,1,73-73,0,,0,,73,,True,146,0.1004,0.0212
+rGK4KZ1Kro0_seg007_መቀበል_hamer_motion,58,58,25.0,False,0.0,0,,0,,1,,58,,True,116,0.1245,0.0236
+rGK4KZ1Kro0_seg008_አደጋ_hamer_motion,89,89,25.0,False,0.0,0,,0,,0,,89,11,True,178,0.1234,0.0241
+rGK4KZ1Kro0_seg009_ተጨማሯ_hamer_motion,77,77,25.0,False,0.0,0,,0,,0,,77,11,True,154,0.0892,0.018
+rGK4KZ1Kro0_seg010_መጨመር_ል_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.1105,0.0235
+rGK4KZ1Kro0_seg011_አድራሻ_hamer_motion,65,65,25.0,False,0.0,4,1-4,0,,0,,65,,True,130,0.1551,0.0322
+rGK4KZ1Kro0_seg012_አዋቂ_hamer_motion,113,113,25.0,False,0.0,0,,3,1-1 112-113,0,,113,52,True,226,0.1497,0.032
+rGK4KZ1Kro0_seg013_አስተዋውቅ_hamer_motion,77,77,25.0,False,0.0,0,,10,1-10,0,,77,,True,154,0.1169,0.0219
+rGK4KZ1Kro0_seg014_ምክር_መስጠት_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,61,True,134,0.0885,0.0189
+rGK4KZ1Kro0_seg015_አውሮፕላን_hamer_motion,67,67,25.0,False,0.0,3,65-67,4,1-1 65-67,0,,67,,True,134,0.1864,0.0399
+rGK4KZ1Kro0_seg016_መፍራት_hamer_motion,78,78,25.0,False,0.0,0,,0,,1,,78,14,True,156,0.134,0.0267
+rGK4KZ1Kro0_seg017_አፍሪካ_hamer_motion,63,63,25.0,False,0.0,37,20-56,1,63-63,0,,63,,True,126,0.1076,0.0222
+rGK4KZ1Kro0_seg018_በድጋሚ_hamer_motion,91,91,25.0,False,0.0,0,,0,,5,,91,,True,182,0.1649,0.035
+rGK4KZ1Kro0_seg019_ኣንፃር_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.1289,0.0306
+rGK4KZ1Kro0_seg020_አድሜ_hamer_motion,81,81,25.0,False,0.0,0,,0,,7,,81,,True,162,0.1303,0.0277
+rGK4KZ1Kro0_seg021_አጀንዳ_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,8 13 74,True,174,0.1777,0.0358
+rGK4KZ1Kro0_seg022_ተስማማ_hamer_motion,85,85,25.0,False,0.0,0,,0,,0,,85,11 68,True,170,0.1234,0.0223
+rGK4KZ1Kro0_seg023_ግብርና_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.1041,0.0206
+rGK4KZ1Kro0_seg024_ዓላማው_hamer_motion,111,111,25.0,False,0.0,4,108-111,0,,0,,111,,True,222,0.1429,0.0314
+rGK4KZ1Kro0_seg025_ሁኔታ_hamer_motion,95,95,25.0,False,0.0,5,1-5,0,,0,,95,,True,190,0.0838,0.0184
+rGK4KZ1Kro0_seg026_አየር_ኃይል_hamer_motion,119,119,25.0,False,0.0,1,119-119,1,119-119,9,,119,,True,238,0.1485,0.0305
+rGK4KZ1Kro0_seg027_ለየር_hamer_motion,49,49,25.0,False,0.0,0,,6,1-6,0,,49,,True,98,0.1339,0.028
+rGK4KZ1Kro0_seg028_አየር_ማረፊያ_hamer_motion,109,109,25.0,False,0.0,4,106-109,11,1-9 108-109,5,,109,,True,218,0.2177,0.0446
+rGK4KZ1Kro0_seg029_ማንቂያ_hamer_motion,70,70,25.0,False,0.0,2,69-70,0,,1,,70,,True,140,0.1219,0.0246
+rGK4KZ1Kro0_seg030_አልኮል_hamer_motion,126,126,25.0,False,0.0,1,1-1,0,,1,,126,,True,252,0.1111,0.0224
+rGK4KZ1Kro0_seg031_በሕይወት_ያለንቁ_hamer_motion,67,67,25.0,False,0.0,0,,0,,0,,67,,True,134,0.157,0.0323
+rGK4KZ1Kro0_seg032_ሁሉም_hamer_motion,73,73,25.0,False,0.0,1,1-1,0,,0,,73,,True,146,0.1415,0.0306
+rGK4KZ1Kro0_seg033_ፍቀድ_hamer_motion,90,90,25.0,False,0.0,3,1-3,1,1-1,1,,90,84,True,180,0.0903,0.0181
+rGK4KZ1Kro0_seg034_ብቻ_hamer_motion,66,66,25.0,False,0.0,1,66-66,6,1-1 62-66,1,,66,,True,132,0.0868,0.0196
+rGK4KZ1Kro0_seg035_ፊደል_hamer_motion,55,55,25.0,False,0.0,16,1-9 49-55,0,,0,,55,,True,110,0.1247,0.0256
+rGK4KZ1Kro0_seg036_ሁልጊዜ_hamer_motion,143,143,25.0,False,0.0,5,1-3 142-143,0,,0,,143,73,True,286,0.1137,0.0254
+rGK4KZ1Kro0_seg037_አሜን_hamer_motion,56,56,25.0,False,0.0,0,,0,,1,,56,,True,112,0.1424,0.0286
+rGK4KZ1Kro0_seg038_አሜሪካ_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.1934,0.0397
+rGK4KZ1Kro0_seg039_አሜሪካዊ_hamer_motion,83,83,25.0,False,0.0,4,1-1 81-83,3,81-83,0,,83,,True,166,0.136,0.0275
+rGK4KZ1Kro0_seg040_አማርኛ_hamer_motion,70,70,25.0,False,0.0,2,1-2,0,,1,,70,,True,140,0.1607,0.0319
+rGK4KZ1Kro0_seg041_እና_hamer_motion,51,51,25.0,False,0.0,0,,0,,0,,51,,True,102,0.0967,0.0198
+rGK4KZ1Kro0_seg042_መልአክ_hamer_motion,81,81,25.0,False,0.0,22,1-17 77-81,1,81-81,0,,81,17 66,True,162,0.0903,0.0206
+rGK4KZ1Kro0_seg043_ተቆጣ_hamer_motion,59,59,25.0,False,0.0,2,1-1 59-59,1,59-59,0,,59,,True,118,0.1048,0.0211
+rGK4KZ1Kro0_seg044_እንስሳ_hamer_motion,83,83,25.0,False,0.0,1,1-1,0,,0,,83,,True,166,0.1466,0.029
+rGK4KZ1Kro0_seg045_ማስታወቅ_hamer_motion,61,61,25.0,False,0.0,6,56-61,3,59-61,0,,61,,True,122,0.1021,0.0214
+rGK4KZ1Kro0_seg046_ሌላ_hamer_motion,75,75,25.0,False,0.0,5,1-1 72-75,1,75-75,0,,75,,True,150,0.1304,0.0267
+rGK4KZ1Kro0_seg047_መልስ_hamer_motion,83,83,25.0,False,0.0,0,,1,83-83,0,,83,,True,166,0.1652,0.0295
+rGK4KZ1Kro0_seg048_ጉንዳን_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,11 70 75,True,162,0.0985,0.0211
+rGK4KZ1Kro0_seg049_ማንኛውም_hamer_motion,77,77,25.0,False,0.0,3,75-77,1,77-77,5,,77,,True,154,0.1395,0.0286
+rGK4KZ1Kro0_seg050_ማንኛውም_hamer_motion,94,94,25.0,False,0.0,5,1-2 92-94,0,,1,,94,,True,188,0.0925,0.0232
+rGK4KZ1Kro0_seg051_ፖም_hamer_motion,88,88,25.0,False,0.0,1,1-1,0,,1,,88,,True,176,0.1288,0.026
+rGK4KZ1Kro0_seg052_ቀጠሮ_hamer_motion,79,79,25.0,False,0.0,2,78-79,4,1-4,0,,79,,True,158,0.0859,0.0184
+rGK4KZ1Kro0_seg053_አረብኛ_hamer_motion,77,77,25.0,False,0.0,21,1-2 43-59 76-77,0,,21,,77,,True,154,0.122,0.0252
+rGK4KZ1Kro0_seg054_ክንድ_hamer_motion,87,87,25.0,False,0.0,7,1-6 87-87,0,,0,,87,,True,174,0.0816,0.0164
+rGK4KZ1Kro0_seg055_ሠራዊት_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.0933,0.0195
+rGK4KZ1Kro0_seg056_ማበር_hamer_motion,68,68,25.0,False,0.0,1,1-1,0,,1,,68,,True,136,0.1578,0.0333
+rGK4KZ1Kro0_seg057_መድረስ_hamer_motion,59,59,25.0,False,0.0,9,51-59,1,1-1,0,,59,,True,118,0.1463,0.0291
+rGK4KZ1Kro0_seg058_የኪነጥበብ_ሰው_hamer_motion,48,48,25.0,False,0.0,9,40-48,0,,1,,48,,True,96,0.1153,0.0305
+rGK4KZ1Kro0_seg059_ስነጥበብ_hamer_motion,74,74,25.0,False,0.0,0,,3,1-1 73-74,1,,74,12,True,148,0.1822,0.035
+rGK4KZ1Kro0_seg060_ወደላይ_አሳድግ_hamer_motion,110,110,25.0,False,0.0,0,,0,,1,,110,,True,220,0.1592,0.0323
+rGK4KZ1Kro0_seg061_ይጠይቁ_hamer_motion,69,69,25.0,False,0.0,1,69-69,4,66-69,11,,69,,True,138,0.1183,0.024
+rGK4KZ1Kro0_seg062_ማህበር_hamer_motion,89,89,25.0,False,0.0,5,1-5,8,1-8,0,,89,,True,178,0.1256,0.0249
+rGK4KZ1Kro0_seg063_ተኩረተ_hamer_motion,49,49,25.0,False,0.0,0,,0,,9,,49,,True,98,0.1276,0.0296
+rGK4KZ1Kro0_seg064_ተኩረተ_hamer_motion,47,47,25.0,False,0.0,2,46-47,1,47-47,0,,47,,True,94,0.1038,0.0211
+rGK4KZ1Kro0_seg065_ጨረታ_hamer_motion,62,62,25.0,False,0.0,6,1-1 58-62,3,60-62,1,,62,,True,124,0.1113,0.0235
+rGK4KZ1Kro0_seg066_ኣከስት_hamer_motion,59,59,25.0,False,0.0,1,59-59,0,,0,,59,,True,118,0.1866,0.0374
+rGK4KZ1Kro0_seg067_አቦካዶ_hamer_motion,111,111,25.0,False,0.0,0,,0,,0,,111,,True,222,0.1362,0.0299
+rGK4KZ1Kro0_seg068_መጥረብያ_hamer_motion,90,90,25.0,False,0.0,1,90-90,0,,1,,90,25 75 80,True,180,0.2342,0.0458
+tnEXOxu8DeQ_seg001_አያንዳንዳቸው_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1176,0.025
+tnEXOxu8DeQ_seg002_ንበር_hamer_motion,131,131,25.0,False,0.0,14,1-8 126-131,0,,0,,131,,True,262,0.1937,0.0399
+tnEXOxu8DeQ_seg003_ቀደም_ብሎ_hamer_motion,70,70,25.0,False,0.0,4,67-70,0,,1,,70,,True,140,0.1146,0.0221
+tnEXOxu8DeQ_seg004_ጆሮ_hamer_motion,83,83,25.0,False,0.0,5,79-83,1,1-1,0,,83,,True,166,0.0879,0.0177
+tnEXOxu8DeQ_seg005_ገቢ_hamer_motion,87,87,25.0,False,0.0,3,85-87,2,86-87,0,,87,,True,174,0.1056,0.0216
+tnEXOxu8DeQ_seg006_ምድር_hamer_motion,98,98,25.0,False,0.0,1,98-98,5,1-5,1,,98,,True,196,0.126,0.0264
+tnEXOxu8DeQ_seg007_የመሬት_hamer_motion,74,74,25.0,False,0.0,0,,3,72-74,1,,74,,True,148,0.1143,0.0239
+tnEXOxu8DeQ_seg008_ፋሲካ_hamer_motion,65,65,25.0,False,0.0,1,1-1,0,,0,,65,,True,130,0.1049,0.0209
+tnEXOxu8DeQ_seg009_ቀላል_hamer_motion,70,70,25.0,False,0.0,0,,1,70-70,1,,70,,True,140,0.1392,0.0271
+tnEXOxu8DeQ_seg010_መመገብ_hamer_motion,81,81,25.0,False,0.0,3,1-2 81-81,0,,0,,81,,True,162,0.1059,0.0212
+tnEXOxu8DeQ_seg011_ትምህርቹ_hamer_motion,93,93,25.0,False,0.0,1,1-1,0,,0,,93,,True,186,0.193,0.038
+tnEXOxu8DeQ_seg012_ውጤታማ_hamer_motion,61,61,25.0,False,0.0,5,1-5,4,1-4,0,,61,,True,122,0.1342,0.0289
+tnEXOxu8DeQ_seg013_እንቁላል_hamer_motion,77,77,25.0,False,0.0,0,,0,,0,,77,9 59,True,154,0.1323,0.0258
+tnEXOxu8DeQ_seg014_አንቁላል_hamer_motion,129,129,25.0,False,0.0,3,1-3,2,128-129,0,,129,76,True,258,0.1637,0.0365
+tnEXOxu8DeQ_seg015_መለጠጥ_hamer_motion,93,93,25.0,False,0.0,1,1-1,4,1-4,0,,93,,True,186,0.1226,0.0258
+tnEXOxu8DeQ_seg016_ምርጫ_hamer_motion,126,126,25.0,False,0.0,0,,0,,1,,126,122,True,252,0.1533,0.0308
+tnEXOxu8DeQ_seg017_የኤሌክተሪክ_hamer_motion,105,105,25.0,False,0.0,0,,0,,0,,105,,True,210,0.1019,0.0201
+tnEXOxu8DeQ_seg018_ዝሆን_hamer_motion,101,101,25.0,False,0.0,1,101-101,0,,38,,101,,True,202,0.1266,0.0244
+tnEXOxu8DeQ_seg019_ማጥፋት_hamer_motion,61,61,25.0,False,0.0,1,61-61,0,,0,,61,,True,122,0.1309,0.0266
+tnEXOxu8DeQ_seg020_ኢሜይል_hamer_motion,98,98,25.0,False,0.0,1,98-98,1,98-98,1,,98,,True,196,0.061,0.0128
+tnEXOxu8DeQ_seg021_አስቸኳይ_ሁኔታ_hamer_motion,67,67,25.0,False,0.0,2,1-1 67-67,0,,0,,67,,True,134,0.1317,0.0274
+tnEXOxu8DeQ_seg022_ስሜት_hamer_motion,59,59,25.0,False,0.0,1,1-1,0,,0,,59,,True,118,0.1206,0.0243
+tnEXOxu8DeQ_seg023_ችግራቸውን_ይረዳሉ_hamer_motion,93,93,25.0,False,0.0,9,85-93,20,1-12 86-93,0,,93,,True,186,0.1273,0.0285
+tnEXOxu8DeQ_seg024_ሥራ_hamer_motion,65,65,25.0,False,0.0,0,,6,1-6,0,,65,11 50,True,130,0.1445,0.033
+tnEXOxu8DeQ_seg025_ባዶ_hamer_motion,55,55,25.0,False,0.0,5,51-55,0,,0,,55,,True,110,0.0849,0.0168
+tnEXOxu8DeQ_seg026_ማበረታታት_hamer_motion,83,83,25.0,False,0.0,1,83-83,1,83-83,0,,83,,True,166,0.1325,0.0261
+tnEXOxu8DeQ_seg027_ተሳታፊ_hamer_motion,62,62,25.0,False,0.0,5,58-62,5,58-62,1,,62,,True,124,0.1151,0.0243
+tnEXOxu8DeQ_seg028_ሞተር_hamer_motion,70,70,25.0,False,0.0,0,,0,,1,,70,,True,140,0.1212,0.0241
+tnEXOxu8DeQ_seg029_እንግሊዝኛ_hamer_motion,71,71,25.0,False,0.0,4,1-4,1,1-1,0,,71,,True,142,0.0691,0.0141
+tnEXOxu8DeQ_seg030_ይበቃል_hamer_motion,83,83,25.0,False,0.0,0,,1,83-83,15,,83,,True,166,0.2016,0.0407
+tnEXOxu8DeQ_seg031_ይበቃል_hamer_motion,59,59,25.0,False,0.0,6,54-59,3,1-1 58-59,0,,59,9,True,118,0.1216,0.0234
+tnEXOxu8DeQ_seg032_እርግጠኛ_hamer_motion,45,45,25.0,False,0.0,0,,2,1-2,0,,45,,True,90,0.1302,0.0292
+tnEXOxu8DeQ_seg033_ግባ_hamer_motion,51,51,25.0,False,0.0,12,1-7 47-51,0,,0,,51,,True,102,0.1388,0.0294
+tnEXOxu8DeQ_seg034_መዝናኛ_hamer_motion,103,103,25.0,False,0.0,3,101-103,0,,0,,103,,True,206,0.1357,0.0252
+tnEXOxu8DeQ_seg035_ኤንቬሎፕ_hamer_motion,107,107,25.0,False,0.0,4,1-1 105-107,2,1-1 107-107,0,,107,,True,214,0.1254,0.0253
+tnEXOxu8DeQ_seg036_አካባቢ_hamer_motion,93,93,25.0,False,0.0,2,92-93,0,,0,92-93,93,,True,184,0.171,0.0372
+tnEXOxu8DeQ_seg037_ምቀኝነት_hamer_motion,70,70,25.0,False,0.0,35,1-5 41-70,4,67-70,1,1-5 41-70,70,,True,105,0.111,0.0231
+tnEXOxu8DeQ_seg038_የሚጥል_በሽታ_hamer_motion,69,69,25.0,False,0.0,1,1-1,0,,0,1-1,69,,True,137,0.126,0.0256
+tnEXOxu8DeQ_seg039_ጥምቀት_hamer_motion,85,85,25.0,False,0.0,0,,0,,0,,85,11,True,170,0.1745,0.0341
+tnEXOxu8DeQ_seg040_እኩል_hamer_motion,107,107,25.0,False,0.0,0,,1,107-107,0,,107,,True,214,0.0831,0.0167
+tnEXOxu8DeQ_seg041_ዘመን_hamer_motion,73,73,25.0,False,0.0,2,72-73,0,,0,,73,,True,146,0.1269,0.0285
+tnEXOxu8DeQ_seg042_ማጥፊያ_hamer_motion,93,93,25.0,False,0.0,2,92-93,7,87-93,0,,93,6 11 78,True,186,0.1213,0.0248
+tnEXOxu8DeQ_seg043_ስህተት_hamer_motion,62,62,25.0,False,0.0,1,1-1,3,1-1 61-62,1,,62,,True,124,0.1244,0.0286
+tnEXOxu8DeQ_seg044_ማምለጥ_hamer_motion,69,69,25.0,False,0.0,11,1-7 66-69,8,62-69,0,,69,8,True,138,0.1663,0.0344
+tnEXOxu8DeQ_seg045_ዘለአለማዊ_hamer_motion,129,129,25.0,False,0.0,2,128-129,5,125-129,0,,129,55,True,258,0.1536,0.0307
+tnEXOxu8DeQ_seg046_አውሮፓ_hamer_motion,67,67,25.0,False,0.0,15,1-2 50-62,8,1-8,0,,67,,True,134,0.2133,0.0435
+tnEXOxu8DeQ_seg047_ኣውሮፓዊ_hamer_motion,64,64,25.0,False,0.0,9,1-8 64-64,2,63-64,1,,64,,True,128,0.2012,0.0416
+tnEXOxu8DeQ_seg048_ኣውርፓዊ_hamer_motion,53,53,25.0,False,0.0,2,52-53,2,52-53,0,,53,,True,106,0.1661,0.0391
+tnEXOxu8DeQ_seg049_አውሮፓ_hamer_motion,57,57,25.0,False,0.0,30,15-28 33-47 57-57,0,,0,,57,,True,114,0.1541,0.0338
+tnEXOxu8DeQ_seg050_ምሽት_hamer_motion,51,51,25.0,False,0.0,1,1-1,0,,0,,51,,True,102,0.103,0.0211
+tnEXOxu8DeQ_seg051_ሁሱም_hamer_motion,87,87,25.0,False,0.0,0,,0,,0,,87,,True,174,0.1199,0.0269
+tnEXOxu8DeQ_seg052_ሰው_hamer_motion,180,180,25.0,False,0.0,50,1-10 40-62 111-127,0,,1,,180,66 131,True,360,0.1472,0.0332
+tnEXOxu8DeQ_seg053_ከፉ_hamer_motion,85,85,25.0,False,0.0,2,1-2,2,1-2,0,,85,,True,170,0.1242,0.0256
+tnEXOxu8DeQ_seg054_ክፉ_hamer_motion,65,65,25.0,False,0.0,4,62-65,5,1-3 64-65,0,,65,,True,130,0.1051,0.0217
+tnEXOxu8DeQ_seg055_ፈተና_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,6 11 64,True,142,0.0931,0.0189
+tnEXOxu8DeQ_seg056_ለምሳሌ_hamer_motion,67,67,25.0,False,0.0,1,1-1,0,,0,,67,,True,134,0.1095,0.026
+tnEXOxu8DeQ_seg057_ካልሆነ_በስተቀር_hamer_motion,61,61,25.0,False,0.0,0,,0,,0,,61,,True,122,0.1007,0.0188
+tnEXOxu8DeQ_seg058_ላውውጥ_hamer_motion,77,77,25.0,False,0.0,2,1-1 77-77,1,1-1,0,,77,,True,154,0.1028,0.022
+tnEXOxu8DeQ_seg059_ይቅርታ_hamer_motion,89,89,25.0,False,0.0,0,,0,,0,,89,85,True,178,0.1003,0.021
+tnEXOxu8DeQ_seg060_አስፈፃሚ_hamer_motion,82,82,25.0,False,0.0,0,,0,,1,,82,,True,164,0.1493,0.0297
+tnEXOxu8DeQ_seg061_ተሞከሮ_hamer_motion,93,93,25.0,False,0.0,2,92-93,4,1-1 91-93,0,,93,,True,186,0.1571,0.0323
+tnEXOxu8DeQ_seg062_ባለሙያ_hamer_motion,69,69,25.0,False,0.0,15,1-15,3,1-3,0,,69,,True,138,0.1876,0.0384
+tnEXOxu8DeQ_seg063_ኣስረዳ_hamer_motion,104,104,25.0,False,0.0,0,,0,,1,,104,,True,208,0.1771,0.0353
+tnEXOxu8DeQ_seg064_ግልጽ_hamer_motion,85,85,25.0,False,0.0,8,1-5 83-85,3,83-85,0,,85,,True,170,0.0701,0.0145
+tnEXOxu8DeQ_seg065_ግልጽ_hamer_motion,59,59,25.0,False,0.0,0,,3,1-3,0,,59,,True,118,0.1358,0.0262
+tnEXOxu8DeQ_seg066_ተጨማሪ_hamer_motion,75,75,25.0,False,0.0,1,1-1,0,,0,,75,,True,150,0.1997,0.0399
+tnEXOxu8DeQ_seg067_ዓይን_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.1403,0.0286
+y3FGR_0Uv0c_seg001_አመት_hamer_motion,83,83,25.0,False,0.0,0,,0,,5,,83,,True,166,0.126,0.0285
+y3FGR_0Uv0c_seg002_ቢጫ_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,,True,162,0.059,0.0127
+y3FGR_0Uv0c_seg003_አዎ_hamer_motion,69,69,25.0,False,0.0,4,1-3 69-69,3,1-3,0,,69,,True,138,0.1093,0.0238
+y3FGR_0Uv0c_seg004_ትላንትና_hamer_motion,97,97,25.0,False,0.0,5,93-97,0,,0,,97,,True,194,0.1419,0.0277
+y3FGR_0Uv0c_seg005_አንተ_hamer_motion,155,155,25.0,False,0.0,2,1-2,0,,0,,155,72,True,310,0.1482,0.0299
+y3FGR_0Uv0c_seg006_ወጣት_hamer_motion,67,67,25.0,False,0.0,3,1-1 66-67,4,1-1 65-67,0,,67,,True,134,0.1254,0.0271
+y3FGR_0Uv0c_seg007_የእርስዎ_hamer_motion,76,76,25.0,False,0.0,1,76-76,2,75-76,1,,76,,True,152,0.1692,0.0362
+y3FGR_0Uv0c_seg008_አራስዎ_hamer_motion,54,54,25.0,False,0.0,1,54-54,0,,1,,54,,True,108,0.1361,0.0264
+y3FGR_0Uv0c_seg009_የእርስዎ_hamer_motion,75,75,25.0,False,0.0,1,75-75,0,,0,,75,,True,150,0.1659,0.0341
+y3FGR_0Uv0c_seg010_ወጣት_hamer_motion,68,68,25.0,False,0.0,1,68-68,0,,1,,68,,True,136,0.1008,0.0213
+y3FGR_0Uv0c_seg011_የሜዳ_ኣህያ_hamer_motion,103,103,25.0,False,0.0,0,,0,,0,,103,,True,206,0.1609,0.0328
+y3FGR_0Uv0c_seg012_የሜዳ_hamer_motion,21,21,25.0,False,0.0,0,,0,,0,,21,,True,42,0.1584,0.0311
+y3FGR_0Uv0c_seg013_ቪፕ_hamer_motion,59,59,25.0,False,0.0,0,,0,,0,,59,,True,118,0.1125,0.0224
+yVa_ARg-xKs_seg001_አኔ_hamer_motion,73,73,25.0,False,0.0,0,,0,,0,,73,,True,146,0.1154,0.023
+yVa_ARg-xKs_seg002_አይስ_ከሬም_hamer_motion,75,75,25.0,False,0.0,38,1-37 75-75,6,1-1 71-75,0,,75,,True,150,0.1394,0.0305
+yVa_ARg-xKs_seg003_በረዶ_hamer_motion,97,97,25.0,False,0.0,1,97-97,2,96-97,0,,97,90,True,194,0.13,0.0272
+yVa_ARg-xKs_seg004_ሐሳብ_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.1419,0.0286
+yVa_ARg-xKs_seg005_የመታወቂያ_ወረቀት_hamer_motion,81,81,25.0,False,0.0,6,76-81,6,76-81,0,,81,,True,162,0.0955,0.021
+yVa_ARg-xKs_seg006_ስራ_ፈት_hamer_motion,95,95,25.0,False,0.0,1,1-1,3,93-95,0,,95,,True,190,0.0952,0.0204
+yVa_ARg-xKs_seg007_ከሆነ_hamer_motion,68,68,25.0,False,0.0,0,,4,1-4,1,,68,60,True,136,0.1012,0.0235
+yVa_ARg-xKs_seg008_ትላ_በል_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.1009,0.0209
+yVa_ARg-xKs_seg009_የማይችል_hamer_motion,71,71,25.0,False,0.0,0,,0,,0,,71,,True,142,0.1308,0.027
+yVa_ARg-xKs_seg010_ታመመ_hamer_motion,87,87,25.0,False,0.0,7,81-87,1,1-1,0,,87,,True,174,0.1219,0.0249
+yVa_ARg-xKs_seg011_ሕመም_hamer_motion,108,108,25.0,False,0.0,4,1-1 106-108,0,,1,,108,,True,216,0.1172,0.0249
+yVa_ARg-xKs_seg012_ኢማም_hamer_motion,124,124,25.0,False,0.0,0,,1,124-124,1,,124,,True,248,0.1295,0.026
+yVa_ARg-xKs_seg013_ያልበሰለ_hamer_motion,88,88,25.0,False,0.0,27,48-74,4,1-4,1,,88,,True,176,0.1652,0.0337
+yVa_ARg-xKs_seg014_ወዲያዉኑ_hamer_motion,52,52,25.0,False,0.0,0,,2,1-1 52-52,1,,52,47,True,104,0.139,0.0292
+yVa_ARg-xKs_seg015_ሥነ_ምግባር_የጎደለወ_hamer_motion,75,75,25.0,False,0.0,0,,2,1-2,0,,75,,True,150,0.1331,0.029
+yVa_ARg-xKs_seg016_ክትባት_hamer_motion,95,95,25.0,False,0.0,6,90-95,0,,0,,95,,True,190,0.1166,0.0227
+yVa_ARg-xKs_seg017_የሌለባቸው_hamer_motion,85,85,25.0,False,0.0,2,1-1 85-85,0,,0,,85,,True,170,0.126,0.0258
+yVa_ARg-xKs_seg018_የሌለባቸው_hamer_motion,81,81,25.0,False,0.0,25,13-35 80-81,8,74-81,0,,81,,True,162,0.0916,0.0209
+yVa_ARg-xKs_seg019_ተግብር_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,,True,158,0.1481,0.0287
+yVa_ARg-xKs_seg020_አስፈላጊ_hamer_motion,55,55,25.0,False,0.0,1,55-55,2,1-2,0,,55,,True,110,0.1279,0.0281
+yVa_ARg-xKs_seg021_የማይቻል_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.0915,0.02
+yVa_ARg-xKs_seg022_አሻሽል_hamer_motion,89,89,25.0,False,0.0,0,,0,,0,,89,,True,178,0.0974,0.019
+yVa_ARg-xKs_seg023_የምረቃ_hamer_motion,75,75,25.0,False,0.0,10,1-7 73-75,0,,0,,75,,True,150,0.1597,0.0344
+yVa_ARg-xKs_seg024_ጭማሪ_hamer_motion,70,70,25.0,False,0.0,1,70-70,0,,1,,70,,True,140,0.1265,0.0282
+yVa_ARg-xKs_seg025_ገለልተኛ_hamer_motion,89,89,25.0,False,0.0,1,89-89,1,1-1,0,,89,,True,178,0.1457,0.0278
+yVa_ARg-xKs_seg026_ግለሰብ_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.113,0.023
+yVa_ARg-xKs_seg027_ኢንዱስትሪ_hamer_motion,91,91,25.0,False,0.0,1,1-1,5,1-1 88-91,0,,91,,True,182,0.1072,0.0291
+yVa_ARg-xKs_seg028_ልጅ_ያልወለደ_hamer_motion,29,29,25.0,False,0.0,0,,0,,0,,29,,True,58,0.1707,0.0387
+yVa_ARg-xKs_seg029_ልጅ_ያልወለደ_hamer_motion,41,41,25.0,False,0.0,7,35-41,4,38-41,0,,41,,True,82,0.1113,0.0263
+yVa_ARg-xKs_seg030_መረጃ_hamer_motion,88,88,25.0,False,0.0,0,,0,,1,,88,,True,176,0.118,0.0239
+yVa_ARg-xKs_seg031_ውርስ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.1184,0.0231
+yVa_ARg-xKs_seg032_መውጋት_hamer_motion,97,97,25.0,False,0.0,2,96-97,0,,0,,97,,True,194,0.1192,0.0236
+yVa_ARg-xKs_seg033_እንጀራ_hamer_motion,65,65,25.0,False,0.0,0,,0,,0,,65,,True,130,0.2567,0.0524
+yVa_ARg-xKs_seg034_ጉዳት_hamer_motion,93,93,25.0,False,0.0,1,1-1,1,1-1,0,,93,26,True,186,0.1172,0.0241
+yVa_ARg-xKs_seg035_ውስጥ_hamer_motion,77,77,25.0,False,0.0,8,1-6 76-77,2,1-1 77-77,0,,77,,True,154,0.1938,0.0403
+yVa_ARg-xKs_seg036_ውስጥ_hamer_motion,87,87,25.0,False,0.0,2,1-2,11,1-7 84-87,0,,87,,True,174,0.0809,0.0175
+yVa_ARg-xKs_seg037_እንስራ_hamer_motion,85,85,25.0,False,0.0,2,1-1 85-85,0,,0,,85,,True,170,0.1081,0.021
+yVa_ARg-xKs_seg038_መመርመር_hamer_motion,65,65,25.0,False,0.0,0,,0,,0,,65,,True,130,0.1347,0.0258
+yVa_ARg-xKs_seg039_ተቋም_hamer_motion,109,109,25.0,False,0.0,1,1-1,0,,0,,109,9,True,218,0.072,0.0152
+yVa_ARg-xKs_seg040_ኢንሹራንስ_hamer_motion,70,70,25.0,False,0.0,5,1-3 69-70,1,70-70,1,,70,,True,140,0.0997,0.0249
+yVa_ARg-xKs_seg041_ማዋሃድ_hamer_motion,111,111,25.0,False,0.0,5,107-111,3,1-3,0,,111,,True,222,0.2309,0.0464
+yVa_ARg-xKs_seg042_ማዋሃድ_hamer_motion,107,107,25.0,False,0.0,0,,0,,39,,107,,True,214,0.2457,0.0475
+yVa_ARg-xKs_seg043_ፍላጎትወለድ_hamer_motion,109,109,25.0,False,0.0,0,,0,,0,,109,,True,218,0.1082,0.0215
+yVa_ARg-xKs_seg044_አለምአቀፍ_hamer_motion,76,76,25.0,False,0.0,0,,0,,1,,76,,True,152,0.0962,0.0243
+yVa_ARg-xKs_seg045_በይነመረብ_hamer_motion,99,99,25.0,False,0.0,0,,0,,0,,99,,True,198,0.0677,0.0146
+yVa_ARg-xKs_seg046_ተርጓሚ_hamer_motion,74,74,25.0,False,0.0,3,1-3,0,,1,,74,,True,148,0.0796,0.016
+yVa_ARg-xKs_seg047_መጠይቅ_hamer_motion,67,67,25.0,False,0.0,0,,1,67-67,11,,67,,True,134,0.1521,0.0333
+yVa_ARg-xKs_seg048_አንጀት_hamer_motion,43,43,25.0,False,0.0,2,42-43,4,1-4,0,,43,,True,86,0.1665,0.0331
+yVa_ARg-xKs_seg049_ማስተዋወቅ_hamer_motion,82,82,25.0,False,0.0,5,78-82,2,81-82,1,,82,11 16 65,True,164,0.101,0.0207
+yVa_ARg-xKs_seg050_ምርመራ_hamer_motion,145,145,25.0,False,0.0,0,,0,,0,,145,69,True,290,0.1379,0.0284
+yVa_ARg-xKs_seg051_ይጋብዙ_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,11 16,True,162,0.1475,0.0277
+yVa_ARg-xKs_seg052_የብረት_እቃ_hamer_motion,64,64,25.0,False,0.0,9,1-9,0,,1,,64,,True,128,0.1007,0.0202
+yVa_ARg-xKs_seg053_ብረት_hamer_motion,89,89,25.0,False,0.0,5,85-89,1,89-89,0,,89,10 69,True,178,0.173,0.0357
+yVa_ARg-xKs_seg054_ኃላፊነት_የሌለዉ_hamer_motion,117,117,25.0,False,0.0,0,,1,117-117,0,,117,,True,234,0.1271,0.0279
+yVa_ARg-xKs_seg055_ደሴት_hamer_motion,103,103,25.0,False,0.0,3,101-103,0,,0,,103,,True,206,0.1295,0.0254
+yVa_ARg-xKs_seg056_ደሴት_hamer_motion,87,87,25.0,False,0.0,9,79-87,0,,0,,87,,True,174,0.2188,0.0435
+yVa_ARg-xKs_seg057_ነው_hamer_motion,88,88,25.0,False,0.0,0,,0,,1,,88,,True,176,0.121,0.0245
+yscvNCapzE8_seg001_የማደሪያ_ድንኳን_hamer_motion,97,97,25.0,False,0.0,3,1-2 97-97,2,1-2,2,1-2,97,,True,190,0.0625,0.0127
+yscvNCapzE8_seg002_ኣፀያፊ_ቃላት_hamer_motion,114,114,25.0,False,0.0,10,105-114,0,,1,,114,50,True,228,0.1122,0.0249
+yscvNCapzE8_seg003_ልብስ_ሰፊ_hamer_motion,77,77,25.0,False,0.0,0,,0,,0,,77,,True,154,0.1301,0.0258
+yscvNCapzE8_seg004_መውሰድ_hamer_motion,66,66,25.0,False,0.0,0,,0,,1,,66,,True,132,0.1384,0.028
+yscvNCapzE8_seg005_ጎግግር_hamer_motion,65,65,25.0,False,0.0,0,,0,,0,,65,,True,130,0.1583,0.0318
+yscvNCapzE8_seg006_ቁመት_hamer_motion,75,75,25.0,False,0.0,1,75-75,1,75-75,0,,75,,True,150,0.1288,0.0263
+yscvNCapzE8_seg007_ረጅም_hamer_motion,77,77,25.0,False,0.0,1,1-1,1,77-77,0,,77,,True,154,0.143,0.0297
+yscvNCapzE8_seg008_ድንገተኛ_ቁጣ_hamer_motion,77,77,25.0,False,0.0,5,73-77,0,,0,,77,,True,154,0.1237,0.026
+yscvNCapzE8_seg009_ጣዕም_hamer_motion,73,73,25.0,False,0.0,3,1-3,1,1-1,0,,73,,True,146,0.0978,0.0194
+yscvNCapzE8_seg010_ታክሲ_hamer_motion,57,57,25.0,False,0.0,1,57-57,0,,0,,57,,True,114,0.1406,0.0275
+yscvNCapzE8_seg011_ታክሲ_hamer_motion,61,61,25.0,False,0.0,0,,0,,0,,61,,True,122,0.1004,0.0187
+yscvNCapzE8_seg012_ግብር_hamer_motion,53,53,25.0,False,0.0,2,52-53,0,,0,,53,6 46,True,106,0.1444,0.0292
+yscvNCapzE8_seg013_ማስተማር_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,9 14,True,182,0.0785,0.0163
+yscvNCapzE8_seg014_ቡድን_hamer_motion,81,81,25.0,False,0.0,4,1-3 81-81,3,1-3,0,,81,,True,162,0.0924,0.0209
+yscvNCapzE8_seg015_ሻይ_hamer_motion,103,103,25.0,False,0.0,0,,1,1-1,0,,103,88 93,True,206,0.1719,0.0342
+yscvNCapzE8_seg016_እንባ_hamer_motion,111,111,25.0,False,0.0,0,,0,,0,,111,,True,222,0.1198,0.0245
+yscvNCapzE8_seg017_ጥርሶች_hamer_motion,72,72,25.0,False,0.0,0,,0,,1,,72,,True,144,0.152,0.0301
+yscvNCapzE8_seg018_ጤፍ_hamer_motion,113,113,25.0,False,0.0,1,1-1,2,1-2,0,,113,12,True,226,0.1509,0.0296
+yscvNCapzE8_seg019_ሙቀት_hamer_motion,70,70,25.0,False,0.0,0,,0,,1,,70,,True,140,0.1066,0.0245
+yscvNCapzE8_seg020_ፈታኝ_hamer_motion,132,132,25.0,False,0.0,0,,0,,1,,132,83,True,264,0.2734,0.0552
+yscvNCapzE8_seg021_ድንኳን_hamer_motion,81,81,25.0,False,0.0,1,81-81,0,,0,,81,,True,162,0.1155,0.0234
+yscvNCapzE8_seg022_ሸብርተኝነት_hamer_motion,70,70,25.0,False,0.0,2,69-70,0,,1,,70,,True,140,0.1921,0.0385
+yscvNCapzE8_seg023_ሙከራ_hamer_motion,71,71,25.0,False,0.0,1,71-71,1,1-1,0,,71,,True,142,0.1359,0.0272
+yscvNCapzE8_seg024_አመሰግናለሁ_hamer_motion,93,93,25.0,False,0.0,14,56-69,0,,7,,93,,True,186,0.1201,0.0235
+yscvNCapzE8_seg025_የአነሱ_hamer_motion,75,75,25.0,False,0.0,6,1-2 72-75,0,,0,,75,,True,150,0.1369,0.0277
+yscvNCapzE8_seg026_ከዚያ_hamer_motion,82,82,25.0,False,0.0,2,81-82,2,81-82,1,,82,,True,164,0.1074,0.0214
+yscvNCapzE8_seg027_እዛ_ላይ_hamer_motion,83,83,25.0,False,0.0,1,83-83,0,,0,,83,,True,166,0.131,0.027
+yscvNCapzE8_seg028_ወፍራም_hamer_motion,59,59,25.0,False,0.0,2,58-59,16,1-11 55-59,0,,59,,True,118,0.0716,0.0152
+yscvNCapzE8_seg029_ሴባ_hamer_motion,70,70,25.0,False,0.0,1,1-1,0,,1,,70,,True,140,0.1229,0.0259
+yscvNCapzE8_seg030_የእናንተ_hamer_motion,84,84,25.0,False,0.0,0,,0,,1,,84,,True,168,0.2594,0.052
+yscvNCapzE8_seg031_ገገር_hamer_motion,64,64,25.0,False,0.0,4,1-1 62-64,5,1-3 63-64,1,,64,,True,128,0.1291,0.0265
+yscvNCapzE8_seg032_ማሰብ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.1219,0.025
+yscvNCapzE8_seg033_ቀጭን_hamer_motion,79,79,25.0,False,0.0,0,,0,,0,,79,,True,158,0.0583,0.0107
+yscvNCapzE8_seg034_ሶስተኛ_hamer_motion,73,73,25.0,False,0.0,0,,0,,0,,73,,True,146,0.071,0.0159
+yscvNCapzE8_seg035_መጠማት_hamer_motion,89,89,25.0,False,0.0,11,79-89,8,82-89,0,,89,,True,178,0.1526,0.0308
+yscvNCapzE8_seg036_ቢሆንም_hamer_motion,48,48,25.0,False,0.0,2,1-1 48-48,0,,1,,48,,True,96,0.101,0.0204
+yscvNCapzE8_seg037_ሐሳብ_hamer_motion,107,107,25.0,False,0.0,0,,0,,0,,107,,True,214,0.2111,0.0423
+yscvNCapzE8_seg038_ከር_hamer_motion,67,67,25.0,False,0.0,0,,1,67-67,0,,67,8,True,134,0.1354,0.0259
+yscvNCapzE8_seg039_መቆጠብ_hamer_motion,77,77,25.0,False,0.0,0,,4,1-4,0,,77,,True,154,0.0681,0.0139
+yscvNCapzE8_seg040_ዙፋን_hamer_motion,81,81,25.0,False,0.0,0,,4,1-4,0,,81,,True,162,0.0935,0.0182
+yscvNCapzE8_seg041_በ_hamer_motion,53,53,25.0,False,0.0,7,47-53,4,50-53,0,,53,8 43 48,True,106,0.1646,0.0353
+yscvNCapzE8_seg042_ነጎድጓድ_hamer_motion,189,189,25.0,False,0.0,0,,0,,0,,189,93,True,378,0.1158,0.0231
+yscvNCapzE8_seg043_ትኬት_hamer_motion,73,73,25.0,False,0.0,0,,0,,0,,73,,True,146,0.1476,0.0287
+yscvNCapzE8_seg044_ክራባት_hamer_motion,69,69,25.0,False,0.0,0,,0,,0,,69,,True,138,0.1034,0.0224
+yscvNCapzE8_seg045_ነብር_hamer_motion,63,63,25.0,False,0.0,0,,0,,0,,63,,True,126,0.1328,0.0269
+yscvNCapzE8_seg046_ጊዜ_hamer_motion,77,77,25.0,False,0.0,0,,0,,0,,77,,True,154,0.1486,0.029
+yscvNCapzE8_seg047_ደከሞኝል_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.155,0.032
+yscvNCapzE8_seg048_ዛሬ_hamer_motion,61,61,25.0,False,0.0,10,1-3 55-61,0,,0,,61,,True,122,0.1048,0.0243
+yscvNCapzE8_seg049_አንድ_ላየ_hamer_motion,71,71,25.0,False,0.0,1,71-71,4,68-71,0,,71,,True,142,0.1329,0.0265
+yscvNCapzE8_seg050_የሽንት_ቤት_ወረቀት_hamer_motion,29,29,25.0,False,0.0,0,,1,29-29,0,,29,,True,58,0.1374,0.028
+yscvNCapzE8_seg051_የሽንት_ቤት_ወረቀት_hamer_motion,35,35,25.0,False,0.0,1,35-35,1,35-35,0,,35,,True,70,0.1882,0.0418
+yscvNCapzE8_seg052_ሽንት_ቤት_hamer_motion,75,75,25.0,False,0.0,4,1-4,1,75-75,0,,75,,True,150,0.1175,0.0246
+yscvNCapzE8_seg053_ቲማቲም_hamer_motion,95,95,25.0,False,0.0,1,95-95,0,,0,,95,,True,190,0.1125,0.0241
+yscvNCapzE8_seg054_ገገ_hamer_motion,70,70,25.0,False,0.0,3,1-3,1,1-1,1,,70,,True,140,0.1135,0.024
+yscvNCapzE8_seg055_ወደ_hamer_motion,93,93,25.0,False,0.0,4,1-1 91-93,4,90-93,0,,93,75,True,186,0.1673,0.0355
+yscvNCapzE8_seg056_ምላስ_hamer_motion,70,70,25.0,False,0.0,0,,0,,1,,70,,True,140,0.1139,0.0218
+yscvNCapzE8_seg057_የጥርስ_ሳሙና_hamer_motion(1),77,77,25.0,False,0.0,5,73-77,0,,0,,77,,True,154,0.1139,0.0241
+yscvNCapzE8_seg057_የጥርስ_ሳሙና_hamer_motion,77,77,25.0,False,0.0,5,73-77,0,,0,,77,,True,154,0.1139,0.0241
+yscvNCapzE8_seg058_ከላይ_hamer_motion,75,75,25.0,False,0.0,0,,0,,0,,75,,True,150,0.1016,0.0212
+yscvNCapzE8_seg059_መንካት_hamer_motion,71,71,25.0,False,0.0,3,69-71,0,,0,,71,,True,142,0.1203,0.0232
+yscvNCapzE8_seg060_ርጣ_hamer_motion,71,71,25.0,False,0.0,8,1-3 67-71,0,,0,,71,,True,142,0.1058,0.0273
+yscvNCapzE8_seg061_ንግድ_hamer_motion,69,69,25.0,False,0.0,0,,6,1-5 69-69,0,,69,,True,138,0.1227,0.0226
+yscvNCapzE8_seg062_ባቡር_ጣቢያ_hamer_motion,83,83,25.0,False,0.0,3,1-1 82-83,1,1-1,0,,83,,True,166,0.17,0.0341
+yscvNCapzE8_seg063_ባቡር_hamer_motion,55,55,25.0,False,0.0,11,1-5 50-55,1,55-55,0,,55,,True,110,0.1166,0.0229
+yscvNCapzE8_seg064_መተርጎም_hamer_motion,81,81,25.0,False,0.0,0,,0,,0,,81,,True,162,0.1063,0.0215
+yscvNCapzE8_seg065_ወጥመድ_hamer_motion,91,91,25.0,False,0.0,10,1-7 89-91,1,91-91,0,,91,,True,182,0.0969,0.0188
+yscvNCapzE8_seg066_ትራቫል_hamer_motion,76,76,25.0,False,0.0,1,76-76,2,75-76,1,,76,,True,152,0.1486,0.0303
+yscvNCapzE8_seg067_መንከባከቭ_hamer_motion,84,84,25.0,False,0.0,0,,0,,1,,84,,True,168,0.073,0.0149
+yscvNCapzE8_seg068_ዛፍ_hamer_motion,83,83,25.0,False,0.0,0,,0,,0,,83,,True,166,0.2038,0.0414
+yscvNCapzE8_seg069_ሙከራ_hamer_motion,85,85,25.0,False,0.0,0,,0,,0,,85,,True,170,0.1145,0.0228
+yscvNCapzE8_seg070_ሥላሴ_hamer_motion,79,79,25.0,False,0.0,1,1-1,0,,0,,79,13 51,True,158,0.1146,0.0236
+yscvNCapzE8_seg071_ሽልማት_hamer_motion,107,107,25.0,False,0.0,19,1-11 100-107,3,1-3,0,,107,,True,214,0.125,0.0258
+yscvNCapzE8_seg072_ሱሪ_ገ_hamer_motion,34,34,25.0,False,0.0,0,,0,,1,,34,,True,68,0.2462,0.0494
+yscvNCapzE8_seg073_ሱሪ_ገ_hamer_motion,60,60,25.0,False,0.0,3,58-60,0,,1,,60,,True,120,0.2646,0.0554
+yscvNCapzE8_seg074_እውነት_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.08,0.0171
+yscvNCapzE8_seg075_እመን_hamer_motion,105,105,25.0,False,0.0,0,,0,,0,,105,,True,210,0.1377,0.0275
+yscvNCapzE8_seg076_ሞክር_hamer_motion,93,93,25.0,False,0.0,0,,1,93-93,0,,93,,True,186,0.0554,0.0113
+yscvNCapzE8_seg077_ቲሸርት_hamer_motion,91,91,25.0,False,0.0,0,,0,,0,,91,,True,182,0.1017,0.0219
+yscvNCapzE8_seg078_ማከሰኞ_hamer_motion,62,62,25.0,False,0.0,5,58-62,3,60-62,1,,62,,True,124,0.0839,0.0173
+yscvNCapzE8_seg079_ዋሻ_hamer_motion,105,105,25.0,False,0.0,4,102-105,2,104-105,40,,105,,True,210,0.1611,0.0328
+yscvNCapzE8_seg080_የንግድ_ሥራ_hamer_motion,92,92,25.0,False,0.0,6,1-6,8,1-8,1,,92,,True,184,0.0992,0.0192
+yscvNCapzE8_seg081_ኤሊ_hamer_motion,103,103,25.0,False,0.0,0,,2,102-103,0,102-103,103,,True,204,0.1214,0.0235
+yscvNCapzE8_seg082_ቴሌቪዥን_hamer_motion,64,64,25.0,False,0.0,3,62-64,2,1-2,1,1-2,64,,True,126,0.1309,0.0242
+yscvNCapzE8_seg083_ሁለት_hamer_motion,92,92,25.0,False,0.0,0,,0,,1,,92,14 66,True,184,0.09,0.0175
+yscvNCapzE8_seg084_ከሁለት_ቀናት_በፊት_hamer_motion,76,76,25.0,False,0.0,1,1-1,1,1-1,1,,76,,True,152,0.1773,0.0366
+yscvNCapzE8_seg085_ተይብ_hamer_motion,65,65,25.0,False,0.0,0,,0,,0,,65,,True,130,0.1394,0.0279
+yscvNCapzE8_seg086_ጎማ_hamer_motion,83,83,25.0,False,0.0,0,,8,1-8,0,,83,,True,166,0.1632,0.0337
