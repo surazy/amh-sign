@@ -315,6 +315,9 @@ class AmharicSignApp:
         self.frame_cache: dict[str, tuple[list[bytes], float, bytes, str]] = {}
         self._local_lock = threading.Lock()
         self._local_bundle = None
+        self._qwen_lock = threading.Lock()
+        self._qwen_translator = None
+        self.use_qwen_var = tk.BooleanVar(value=bool(os.environ.get("AMH_SIGN_GLOSS_MODEL", "").strip()))
         self.ui_queue: queue.Queue = queue.Queue()
         self.poll_after = None
 
@@ -381,10 +384,12 @@ class AmharicSignApp:
         entry.bind("<Return>", lambda _e: self.on_animate_clicked())
 
         btn_row = ttk.Frame(left)
-        btn_row.pack(fill="x", pady=(0, 8))
+        btn_row.pack(fill="x", pady=(0, 6))
         ttk.Button(btn_row, text="Animate 3D", command=self.on_animate_clicked).pack(side="left", expand=True, fill="x", padx=(0, 4))
         self.kaggle_btn = ttk.Button(btn_row, text="Run on Kaggle", command=self.on_kaggle_clicked)
         self.kaggle_btn.pack(side="left", expand=True, fill="x")
+
+        ttk.Checkbutton(left, text="EthSL Gloss Rewrite (Qwen AI)", variable=self.use_qwen_var).pack(anchor="w", pady=(0, 6))
 
         ttk.Label(left, text="Search Vocabulary").pack(anchor="w")
         self.search_var = tk.StringVar()
@@ -479,8 +484,13 @@ class AmharicSignApp:
         return None
 
     def _segment_sentence(self, text: str) -> list[tuple[str, bytes, str]] | None:
-        tokens = norm_word(text).split()
-        if len(tokens) <= 1:
+        from gloss_translator import normalize_amharic_surface
+
+        cleaned = normalize_amharic_surface(text)
+        tokens = cleaned.split()
+        if len(tokens) < 1:
+            return None
+        if len(tokens) == 1 and cleaned == norm_word(text):
             return None
         parts: list[tuple[str, bytes, str]] = []
         i = 0
@@ -505,6 +515,11 @@ class AmharicSignApp:
             self._start_playback(w, frames, fps, npz_bytes, source_label)
             return
 
+        if self.use_qwen_var.get() and (" " in w or w not in self.vocab_index):
+            if self.has_qwen_adapter():
+                self.run_qwen_sentence(w)
+                return
+
         found = self._load_local_npz(w)
         if found is not None:
             npz_bytes, source_label = found
@@ -526,6 +541,49 @@ class AmharicSignApp:
         self.title_label.config(text=f"3D SMPL-X Sign Preview — {w}")
         self.status_label.config(text=f"Rendering 3D SMPL-X mesh for '{w}'...")
         self.renderer.submit(job_id, w, npz_bytes, source_label)
+
+    def has_qwen_adapter(self) -> bool:
+        if os.environ.get("AMH_SIGN_GLOSS_MODEL", "").strip():
+            return True
+        return (OUTPUT_DIR / "qwen-ethsl-lora" / "adapter_config.json").is_file()
+
+    def run_qwen_sentence(self, sentence: str):
+        w = norm_word(sentence)
+        self.active_job_id += 1
+        job_id = self.active_job_id
+        self.stop_playback()
+        self.kaggle_btn.config(state="disabled")
+        self.title_label.config(text=f"3D SMPL-X Sign Preview — {w}")
+        self.status_label.config(text=f"Translating '{w}' to EthSL glosses (Qwen AI)...")
+
+        def worker():
+            try:
+                adapter_src = os.environ.get("AMH_SIGN_GLOSS_MODEL", "").strip() or str(OUTPUT_DIR / "qwen-ethsl-lora")
+                with self._qwen_lock:
+                    if self._qwen_translator is None:
+                        from gloss_translator import QwenGlossTranslator
+                        self._qwen_translator = QwenGlossTranslator(adapter_src)
+                    ethsl_text, glosses = self._qwen_translator.translate(w)
+                units = glosses or ethsl_text.split()
+                self.ui_queue.put(("status", job_id, f"EthSL: '{ethsl_text}' -> signing {len(units)} units..."))
+                npz_parts: list[bytes] = []
+                for unit in units:
+                    found = self._load_local_npz(unit)
+                    if found is not None:
+                        npz_parts.append(found[0])
+                    elif self.has_local_model():
+                        npz_parts.append(self.predict_local_npz(unit))
+                if not npz_parts:
+                    raise RuntimeError("No sign units resolved from Qwen glosses")
+                blended = blend_sentence_motions(npz_parts)
+                if job_id != self.active_job_id:
+                    return
+                label = f"Qwen EthSL ({' + '.join(units)})"
+                self.renderer.submit(job_id, w, blended, label)
+            except Exception as exc:
+                self.ui_queue.put(("kaggle_error", job_id, f"Qwen gloss error: {exc}"))
+
+        threading.Thread(target=worker, daemon=True).start()
 
     def has_local_model(self) -> bool:
         return (CKPT_DIR / "settings.json").is_file() and (BASE_MODEL_DIR / "config.json").is_file()

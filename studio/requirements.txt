@@ -1,5 +1,7 @@
 torch>=2.3
 transformers>=4.49,<5
+peft>=0.13,<0.16
+accelerate>=0.34
 sentencepiece>=0.2
 safetensors>=0.4
 numpy>=1.26
